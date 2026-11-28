@@ -4365,7 +4365,7 @@
    "duration_s": 0.53,
    "pose": "ein Bein vorn gestreckt, eines untergeschlagen, Rumpf aufrecht/leicht zurück; Waffe beidhändig vor der Brust, Mündung vorn-unten ≈ −30 bis −40°",
    "kh": null,
-   "notes": "30/s, nur Form; Dauer nur Größenordnung Ein Beispiel, Glitch-Kamera, Typ unbekannt; Bestand H-NC zeigt beim Rutschen die Waffe verstaut.",
+   "notes": "30/s, nur Form; Dauer nur Größenordnung; Ein Beispiel, Glitch-Kamera, Typ unbekannt; Bestand H-NC zeigt beim Rutschen die Waffe verstaut.",
    "agent": "md3 (0.44 Vantage)"
   },
   {
@@ -4420,9 +4420,9 @@
    ],
    "duration_frames": null,
    "duration_s": null,
-   "pose": "Knie stark gebeugt, kurze Schritte, Rumpf leicht vor, Arme angewinkelt, Hände leer",
+   "pose": "Knie stark gebeugt, kurze Schritte, Rumpf leicht vor, Arme angewinkelt, Hände leer (Turm, Waffen verstaut)",
    "kh": null,
-   "notes": "Kamera ändert Abstand → keine KH; 30/s, kein Takt Aufgenommen im Turm (Sozialraum): Waffen dort stets verstaut – Hände leer/Waffe auf dem Rücken sagen nichts über geduckt Gehen im Einsatz (Richter 0.44).",
+   "notes": "Kamera ändert Abstand → keine KH; 30/s, kein Takt; Aufgenommen im Turm (Sozialraum): Waffen dort stets verstaut – Hände leer/Waffe auf dem Rücken sagen nichts über geduckt Gehen im Einsatz (Richter 0.44).",
    "agent": "md3 (0.44 Vantage)"
   },
   {
@@ -4615,7 +4615,7 @@
    "duration_s": null,
    "pose": "(1) läuft dabei in Deckung und hockt; Hände nicht sichtbar",
    "kh": null,
-   "notes": "ab Start 59/76/80 B; anderer Build als am Schießstand, Streuung ungeklärt duration_frames ab Start (59/76/80); ab letztem Schuss 65/86.",
+   "notes": "ab Start 59/76/80 B; anderer Build als am Schießstand, Streuung ungeklärt; ab letztem Schuss 65/86.",
    "agent": "wv3 (0.44 Vantage)"
   },
   {
