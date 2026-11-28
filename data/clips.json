@@ -3610,5 +3610,17 @@
     "clip": "https://www.youtube.com/watch?v=w2AvMW_0WS8",
     "source": "EK1 Gaming (YouTube), 2020-05-27, „THE DIVISION 2 - REGULUS AND DODGE CITY HOLSTER - HUGE DAMAGE“, 1080p ≈ 60/s",
     "timestamps": "n 12513–12600, 13340–13441"
+  },
+  {
+    "measurement": "REF 0.44 Vantage, Runde 3: Destiny-2-Titan von außen (Glitch, echt 30/s) – Hocke ≈ 0,78–0,85 KH, Aufstehen ≈ 20 Bilder, Titan-Lift Absprung → Landung ≈ 104 bzw. ≈ 160 Bilder (zwei Fälle), Power-Waffe letzter Schuss → voll 112 Bilder",
+    "clip": "https://www.youtube.com/watch?v=u6fV-y_PWHo",
+    "source": "JB3 (YouTube), 2018-09-27, „Destiny 2 | NEW 3rd Person Glitch for Titans“, 1080p, Container 60, echt ≈ 30/s",
+    "timestamps": "n 1540–1860 (Hocke), 1970–2140 und 4570–4740 (Lift), 3590–3710 (Nachladen)"
+  },
+  {
+    "measurement": "REF 0.44 Vantage, Runde 3: Destiny-2-Warlock mit Schwert im Gleit-Glitch – Hocke 0,65 KH bei fester Kamera, Stand → Hocke 9–11 Bilder, Hocke → Stand über Schwertschlag 5 Bilder",
+    "clip": "https://www.youtube.com/watch?v=WJra3bauUnk",
+    "source": "Rabbit (YouTube), 2023-03-29, „Destiny 2 - Funny Sliding Glitch“, 1080p ≈ 59–60/s, Normaltempo über die Missionsuhr belegt",
+    "timestamps": "n 440–560, 1180–1290, 1384–1411, 3395–3566"
   }
 ]}
