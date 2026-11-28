@@ -75,10 +75,11 @@ Reload-Wert sind unbekannt. Höhen in **Körperhöhen (KH)** der stehenden Figur
 
 - **REF 0.44 „Vantage“** ([7](#7-ref-044-vantage--neue-quellen-für-die-offenen-punkte)):
   - **Destiny 2 von außen am HUD:** [Raketenwerfer 169 Bilder](#v-d2-rl-nachladen) vom Schuss bis geladen, [Handkanone 100](#v-d2-hk-nachladen)
-    (Wechsel + Teilnachladen), Primärwaffen 51–59.
-  - **Destiny 2, Form bei 30/s:** [Rutschen mit der Feuerwaffe beidhändig vor der Brust](#v-d2-rutschen-waffe);
-    [geduckt Gehen mit leeren Händen, Waffe auf dem Rücken](#v-d2-geduckt). Hocke in KH bleibt offen.
-  - **Division, Pistole bei 60/s:** [93R leer 94 Bilder, teilweise ≈ 11 kürzer](#v-dv-93r-leer); [in Deckung waagrecht](#v-dv-93r-deckung),
+    (Wechsel + Teilnachladen), Primärwaffen 51–59 (Bestand H-CC 60–61, H-CT 72).
+  - **Destiny 2, Form bei 30/s:** [Rutschen mit der Feuerwaffe beidhändig vor der Brust](#v-d2-rutschen-waffe) – ein Beispiel, der Bestand H-NC zeigt beim
+    Rutschen die Waffe verstaut; [geduckt Gehen](#v-d2-geduckt) mit stark gebeugten Knien, aufgenommen im Turm (dort sind Waffen stets verstaut, die
+    Waffe beim geduckten Gehen im Einsatz bleibt offen). Hocke in KH bleibt offen.
+  - **Division, Pistole bei 60/s:** [93R ab Start leer 85–87, teilweise 74–76 Bilder](#v-dv-93r-leer) (leer ab letztem Schuss 94); [in Deckung waagrecht](#v-dv-93r-deckung),
     im Stand steil. [Seil klettern 240 Bilder](#v-dv-seil) mit den Waffen am Rucksack.
 
 ## 1. Quellen und Methode
@@ -161,8 +162,8 @@ Reload-Wert sind unbekannt. Höhen in **Körperhöhen (KH)** der stehenden Figur
 | Laufen | außen [M vorl.] Titan 3,41 / Warlock 3,2–3,3 Schritte/s (Bestand) | außen [M vorl.] ≈ 3,3 Schritte/s; Joggen im Prolog ≈ 42 Bilder je Zyklus |
 | Sprint | nicht trennbar vom Lauf (keine Eingabeanzeige) | Bestand: Gewehr tief vor dem Bauch −30 bis −45°; von Lauf nicht trennbar |
 | **Ducken (Stand)** | **von außen nicht gemessen** – nur Ducken-Spam im Super ([Hub 0,07 KH](#r-teabag)), Ausholhocke ([≤ 0,68 KH](#r-sentinel)) und eine Gegnerhocke in der Todeskamera ohne Maß ([O, Nachtrag](#r-d2-gegner-hocke)) | **kein freies Ducken** [O]; Hocke nur in Deckung ([0,64 KH](#r-dv-deckung)) |
-| **Geduckt gehen** | von außen nur Form ([O, 30/s, 0.44](#v-d2-geduckt): Hände leer, Waffe auf dem Rücken) | nur als geduckter Lauf zwischen Deckungen ([Rumpf ≈ 45° vor](#r-dv-geduckt), 0,83 KH beim Losgehen) |
-| **Rutschen** | außen [M] Bestand H-NC ≈ 33 Bilder; [von vorn mit Schwert](#r-rutschen-vorn) [O]; [mit Feuerwaffe vor der Brust](#v-d2-rutschen-waffe) [O, 0.44] | – (gibt es nicht als freie Bewegung; „Rutschen über die Motorhaube“ als Vault in Stimmen) |
+| **Geduckt gehen** | von außen nur Form ([O, 30/s, 0.44](#v-d2-geduckt): Knie stark gebeugt, Rumpf leicht vor; aufgenommen im Turm, Waffe dort verstaut) | nur als geduckter Lauf zwischen Deckungen ([Rumpf ≈ 45° vor](#r-dv-geduckt), 0,83 KH beim Losgehen) |
+| **Rutschen** | außen [M] Bestand H-NC ≈ 33 Bilder; [von vorn mit Schwert](#r-rutschen-vorn) [O]; [mit Feuerwaffe vor der Brust](#v-d2-rutschen-waffe) [O, ein Beispiel, 0.44] | – (gibt es nicht als freie Bewegung; „Rutschen über die Motorhaube“ als Vault in Stimmen) |
 | **Sprung** | außen [M] nur [Jäger mit Schwert und Luftangriff](#r-schwertsprung); Klassen-Sprünge (Lift, Gleiten, Dreifach) nur Bestand/Glitch [O] | kein freier Sprung; Sprung nur an Kanten ([Mauer](#r-dv-mauer), Geländer) |
 | Fall / Landung | außen [M] Bestand Titan ohne Abfanghocke 4–7 Bilder; [nach Luftangriff Hocke 8 Bilder](#r-schwertsprung) | außen [M] [Hocke +18 oder Abrollen +48](#r-dv-mauer); aus großer Höhe tiefe Hocke und Rolle [O, 30/s] |
 | Hochziehen / Klettern | Mantle im Spiel vorhanden, **von außen nicht gefunden** | Hochziehen an Mauerkrone [O, 30/s]; Vault mit senkrechter Waffe [O] |
@@ -328,7 +329,8 @@ Quelle: [OrcCorp-Showcases](#q-oc), Schießstand, Basiswaffen Stufe 30, Talente 
 |---|---|---|---|---|
 | Handkanone | Waffe senkrecht, Lauf am oberen Rand | Rutschen: ≈ 10 % nach unten rechts, geneigt (Bestand) | einhändig, Trommel links, 2,1–2,9 s | – (Bestand H-CF2, 30/s: beidhändig); Nachladen nur am HUD 92 Bilder (Nachtrag); [0.44](#v-d2-hk-koerper): senkrecht neben dem Kopf [O, Glitch] |
 | Seitenwaffe | senkrecht, ≈ 13° | – | senkrecht, Magazin unten links, 3,1 s | – |
-| Automatik/Impuls/Scout/MP | Gewehr quer unten Mitte, Lauf nach links unten; Impuls fast aus dem Bild | Rutschen: [beidhändig vor der Brust ≈ −30 bis −40°](#v-d2-rutschen-waffe) [O, 0.44] | Mündung steil hoch rechts, linke Hand unten, 1,8–3,4 s | Feuern und Lauf vorn an der rechten Schulter (Bestand H-CT, H-KW ≈ 32°), Nachladen senkrecht neben dem Kopf (Bestand), Tragen diagonal am Rücken |
+| Automatik/Impuls/Scout/MP | Gewehr quer unten Mitte, Lauf nach links unten; Impuls fast aus dem Bild | – | Mündung steil hoch rechts, linke Hand unten, 1,8–3,4 s | Feuern und Lauf vorn an der rechten Schulter (Bestand H-CT, H-KW ≈ 32°), Nachladen senkrecht neben dem Kopf (Bestand), Tragen diagonal am Rücken |
+| Langwaffe, Typ unbekannt (0.44) | – | Rutschen: [beidhändig vor der Brust ≈ −30 bis −40°](#v-d2-rutschen-waffe) [O, 30/s, ein Beispiel; Bestand H-NC: Waffe verstaut] | – | – |
 | Schrotflinte | fast aus dem Bild | – | ≈ 60° hoch, Hülsen von unten, Pumpen am Ende | – (auch 0.44 nicht gefunden) |
 | Scharfschütze | höher und mittiger, ≈ 30° links oben | Bestand unsicher | Magazin unten, senkrecht | Glitch: über dem Rücken (Bestand) |
 | MG | – | – | flach quer, Deckel/Seitenkasten, 4,2–5,5 s | Lauf mit MG an der rechten Schulter; am Rücken (Bestand) |
@@ -546,9 +548,10 @@ vier Kandidaten waren schon Bestand (D-HD, D-IGN, `fFRqOJsNYx4`, `tyaeI_vF-Ww`);
 
 | Kürzel | ID | Kanal \| Datum \| Titel | echte Rate | Art / Sicht | hier |
 |---|---|---|---|---|---|
-| <a id="q-v-ig"></a>MD3-IG (Bestand D-IGN) | [`HCI6oocEksk`](https://www.youtube.com/watch?v=HCI6oocEksk) | IGN \| 24.12.2017 \| How to Play Destiny 2 in Third Person | 58–60 in den Messfenstern | Dawning-Glitch (Warlock) | Raketenwerfer, Primärwaffe am HUD |
+| <a id="q-v-ig"></a>MD3-IG (Bestand D-IGN) | [`HCI6oocEksk`](https://www.youtube.com/watch?v=HCI6oocEksk) | IGN \| 24.12.2017 \| How to Play Destiny 2 in Third Person | 58–60 in den Messfenstern (n 4950–5020, 5440–5630); der Bestandswert 53/s gilt für f 3618–4056 | Dawning-Glitch (Warlock) | Raketenwerfer, Primärwaffe am HUD |
 | MD3-HD (Bestand D-HD) | [`gABu34ErU88`](https://www.youtube.com/watch?v=gABu34ErU88) | xHOUNDISHx \| 24.12.2017 \| THIRD PERSON GUN GLITCH | 60 im Messfenster | Dawning-Glitch (Warlock) | Handkanone am HUD und Körper |
 | MD3-LA | [`o2TuO8Zn2m0`](https://www.youtube.com/watch?v=o2TuO8Zn2m0) | LeoAlpha8 \| 05.09.2025 \| Destiny 2 3rd person mode | 59 | Bug (Warlock), dunkel | Primärwaffe am HUD |
+| MD3-MK | [`wAktjyymA7U`](https://www.youtube.com/watch?v=wAktjyymA7U) | Mickley \| 13.08.2017 \| Warlock doing Hunter's double jump [Destiny] | 22–32 | Bug, **Destiny 1** | nur Form eines Doppelsprungs |
 | MD3-DJ, MD3-GH | [`FImBONDORbY`](https://www.youtube.com/watch?v=FImBONDORbY), [`8xQiV78EcxQ`](https://www.youtube.com/watch?v=8xQiV78EcxQ) | DiabloJr_6668 \| 26.11.2021 \| Destiny 2 Hunter Slide vs A Titan; ItsGhostifyyy \| 08.06.2021 \| Why do guardians look so weird when we crouch walk | 30 | Glitch-Kamera (Jäger) | **nur Form:** Rutschen mit Waffe, geduckt Gehen |
 | MD3-DM | [`tZc-W3bgj4k`](https://www.youtube.com/watch?v=tZc-W3bgj4k) | Death by Misadventure \| 17.12.2022 \| What is that slide animation | ≈ 58 im Ausschnitt | Zuschauerkamera | Rutsch-Umriss eines Gegners |
 | MD3-CC | [`m6Pv1SEauU8`](https://www.youtube.com/watch?v=m6Pv1SEauU8) | kcinobro \| 07.11.2014 \| Destiny Animation Reel - Christopher Cox 2014 | 30 | Entwickler-Reel **[B], Destiny 1** | Waffe hochnehmen im Gehen |
@@ -558,7 +561,6 @@ vier Kandidaten waren schon Bestand (D-HD, D-IGN, `fFRqOJsNYx4`, `tyaeI_vF-Ww`);
 
 **Verworfen:**
 - `VslS2KhOH44`: **Halo Infinite**, nicht Destiny – der Titel nannte kein Spiel; am Bild erkannt (Bewegungsmelder, Waffe).
-- `wAktjyymA7U`: Destiny 1 (vor dem D2-Start, 22–32/s); nur Form eines Doppelsprungs.
 - `ZrI9N2-AKRg`: Mod-Kamera, dunkel, Zählersprünge ohne Nachladebild.
 - `DBH-G5gaetM`, `hiIXKOxZ1OU`: Ego, Mitspieler fern und dunkel – keine Hocke lesbar.
 - `zPBoCVDAAY8`: Seitenwaffen nur im Inventar.
@@ -569,14 +571,15 @@ vier Kandidaten waren schon Bestand (D-HD, D-IGN, `fFRqOJsNYx4`, `tyaeI_vF-Ww`);
 | Vorgang | Quelle, Bilder | Messung |
 |---|---|---|
 | **Raketenwerfer: Schuss → Zähler voll** [M HUD] <a id="v-d2-rl-nachladen"></a> | MD3-IG n 5452 → 5621 | **169 Bilder (2,82 s)** ±1, Pause vor der Eingabe möglich. Koordinator: Zähler rot bei n 5452, 0 bei 5454, 1 bei 5621 am Bild bestätigt. Ego-Katalog WD-NIS: 171 Bilder bis ruhig |
-| Raketenwerfer: Wechsel leer → geladen [M HUD] <a id="v-d2-rl-zieh"></a> | MD3-IG n 4529 → 4674; n 5252 → 5360 | **108 Bilder (1,80 s)**; ein zweiter Fall mit 145 Bildern enthält wohl eine Pause vor der Eingabe |
+| Raketenwerfer: Wechsel leer → geladen [M HUD] <a id="v-d2-rl-zieh"></a> | MD3-IG n 4529 → 4674; n 5252 → 5360 | **108 Bilder (1,80 s)** (n 5252 → 5360); der erste Fall (n 4529 → 4674) mit 145 Bildern enthält wohl eine Pause vor der Eingabe |
 | Raketenwerfer am Körper [O, **Glitch-Haltung**] | MD3-IG n 4770–4790, 5444–5622 | Rohr senkrecht vor der rechten Schulter, Mündung oben; zweite Langwaffe auf dem Rücken. Körperbeginn und -ende nicht abgrenzbar |
 | **Handkanone: Wechsel + Teilnachladen 2 → 13** [M HUD] <a id="v-d2-hk-nachladen"></a> | MD3-HD n 10636 → 10736 | **100 Bilder (1,67 s)** ±2, Fenster ohne Doppelbild. Zum Vergleich MD2-AN (leer): 92 Bilder |
 | Handkanone am Körper beim Nachladen [O, Glitch wahrscheinlich] <a id="v-d2-hk-koerper"></a> | MD3-HD n 10656–10770 | **senkrecht rechts neben dem Kopf (+80 bis +90°)**, rechter Arm hoch, vor dem Zählersprung; danach Arme vor dem Körper, die Primärwaffe liegt auf dem Rücken |
 | Primärwaffe Magazin 56 / 54: letzter Schuss → voll [M HUD] | MD3-IG n 4955 → 5014; MD3-LA n 710 → 761 | **59 bzw. 51 Bilder** (±1); MD3-LA mit unendlicher Reserve (Regeln unklar). Bestand H-CC 60–61, H-CT 72 |
-| **Rutschen mit Langwaffe in der Hand (Jäger)** [O, 30/s] <a id="v-d2-rutschen-waffe"></a> | MD3-DJ n 1336 → 1346 → 1350–1358 → 1362 | ein Bein vorn gestreckt, das andere untergeschlagen, Rumpf aufrecht; **Langwaffe beidhändig vor der Brust, Mündung ≈ −30 bis −40°**. Absenken → Aufrichten ≈ 0,53 s (Bestand H-NC 0,55 s). Erstes Bild einer Feuerwaffe in der Hand beim Rutschen |
+| **Rutschen mit Langwaffe in der Hand (Jäger)** [O, 30/s] <a id="v-d2-rutschen-waffe"></a> | MD3-DJ n 1336 → 1346 → 1350–1358 → 1362 | ein Bein vorn gestreckt, das andere untergeschlagen, Rumpf aufrecht; **Langwaffe beidhändig vor der Brust, Mündung ≈ −30 bis −40°**. Absenken → Aufrichten ≈ 0,53 s (Bestand H-NC 0,55 s). Erstes Bild einer Feuerwaffe in der Hand beim Rutschen – **ein Beispiel**, Glitch-Kamera, Typ unbekannt; der Bestand H-NC zeigt beim Rutschen die Hand leer und die Waffe verstaut |
 | Rutsch-Spreizlage eines Gegners [O] <a id="v-d2-rutschen-umriss"></a> | MD3-DM n 92–108 | Rumpf tief, Beine weit vor und zurück, fast waagrecht; Beginn verdeckt, keine Dauer, keine KH |
-| **Geduckt Gehen (Jäger)** [O, 30/s] <a id="v-d2-geduckt"></a> | MD3-GH n 126 → 140–152 | Knie stark gebeugt, kurze Schritte, Rumpf ≈ 15–25° vorgeneigt (Schätzung), Arme angewinkelt, **Hände leer, Langwaffe auf dem Rücken**. Übergang ≈ 14 Bilder bei 30/s (Größenordnung). Keine KH: die Kamera ändert beim Ducken den Abstand |
+| **Geduckt Gehen (Jäger, im Turm)** [O, 30/s] <a id="v-d2-geduckt"></a> | MD3-GH n 126 → 140–152 | Knie stark gebeugt, kurze Schritte, Rumpf ≈ 15–25° vorgeneigt (Schätzung), Arme angewinkelt. **Aufgenommen im Turm** (Sozialraum, „Exotic Archive“ eingeblendet): dort sind Waffen stets verstaut – Hände leer und Langwaffe auf dem Rücken sagen nichts über das geduckte Gehen im Einsatz. Übergang ≈ 14 Bilder bei 30/s (Größenordnung). Keine KH: die Kamera ändert beim Ducken den Abstand |
+| Doppelsprung (Warlock mit Jägersprung, Bug, **Destiny 1**) [O] | MD3-MK n 736–800 (≈ 31/s) | Knie zur Brust, dann ein Bein nach hinten gestreckt, wieder gehockt, gestreckt im Fall; Scharfschützengewehr bleibt in der rechten Hand, Mündung schräg unten. Nur Form |
 | Waffe hochnehmen im Gehen (Destiny 1, Entwickler-Reel) [O/B] | MD3-CC n 1452–1500 | Gewehr hängt an der Hüfte (≈ −80°), schwingt aus, steht senkrecht neben dem Kopf, dann ≈ +55° an der Schulter; ≈ 28 Bilder bei 30/s |
 | Waffenwechsel am Körper [O] | MD3-HD n 10632–10656; MD3-IG n 4527–4560; MD3-LA n 392–396 | am HUD 3–4 Bilder Blende; am Körper nicht abgrenzbar (dunkel bzw. von hinten) |
 
@@ -596,18 +599,20 @@ vier Kandidaten waren schon Bestand (D-HD, D-IGN, `fFRqOJsNYx4`, `tyaeI_vF-Ww`);
 
 ### 7.4 Muster (Beobachtung)
 
-1. **Destiny-Nachladen von außen am HUD liegt nahe am Ego-Katalog:** Raketenwerfer 169 gegen 171 Bilder, Primärwaffen 51–61 Bilder vom letzten Schuss bis voll.
+1. **Destiny-Nachladen von außen am HUD liegt nahe am Ego-Katalog:** Raketenwerfer 169 gegen 171 Bilder (verschiedene Marker: HUD-Zähler mit Reaktionszeit gegen Beginn → ruhig), Primärwaffen 51–72 Bilder vom letzten Schuss bis voll (0.44 51–59, Bestand H-CC 60–61, H-CT 72).
    Der Körper ist in allen Quellen nur in der Dawning-Glitch-Haltung oder verdeckt zu sehen; die Handkanone steht dabei senkrecht neben dem Kopf wie die Langwaffe
    ([Bestand](aussenansicht.md#a-h-nachladen)).
-2. **Destiny zeigt Ducken und Rutschen von außen nur bei 30/s oder ohne Maßstab.** Das neue Bild: Beim Rutschen bleibt die Feuerwaffe beidhändig vor der
-   Brust; beim geduckten Gehen sind die Hände leer und die Waffe liegt auf dem Rücken (Glitch-Kamera).
-3. **Division-Pistole: im Stand steil, in Deckung waagrecht.** Leer 94 Bilder, teilweise ≈ 11 Bilder kürzer; Bewegung in der Deckung verlängert nichts.
+2. **Destiny zeigt Ducken und Rutschen von außen nur bei 30/s oder ohne Maßstab.** Neu ist ein Beispiel, in dem die Feuerwaffe beim Rutschen beidhändig vor
+   der Brust bleibt; der Bestand H-NC zeigt die Waffe dabei verstaut – keine Regel. Das geduckte Gehen ist nur im Turm zu sehen, wo die Waffen stets verstaut sind.
+3. **Division-Pistole: im Stand steil, in Deckung waagrecht.** Ab Start leer 85–87, teilweise 74–76 Bilder (leer ab letztem Schuss 94); Bewegung in der Deckung verlängert nichts.
 4. **Division klettert mit freien Händen** – Seil wie Mauer und Rolle: die Langwaffen bleiben am Rucksack.
 
 ### 7.5 Prüfung und Zählung
 
 - **Messagenten:** zwei (Opus, high): Destiny `md3/`, Division `wv3/` im Arbeitsordner `~/Library/Caches/CubeEscape/reference/aussenansicht/vantage/`.
+- **Richter Runde 1:** Nachbessern – das geduckte Gehen stammt aus dem Turm (Waffen dort verstaut; Deutung „Hände leer“ gestrichen), das Rutschen mit Waffe ist
+  ein Beispiel gegen den Bestand H-NC, `wAktjyymA7U` stand zugleich unter „Verworfen“ und im JSON; dazu Zählweisen und Reihenfolgen.
 - **Nachmessung des Koordinators: 5 Stellen, 5 bestätigt** (Raketenwerfer-Zähler, 93R-Zähler, 93R-Lage in Deckung, Seil n 596–844, Halo-Erkennung).
   Ein Auftragsfehler des Koordinators: `VslS2KhOH44` stand nach dem Titel als Destiny im Auftrag; der Agent erkannte Halo.
-- **Übernommen:** alle Mess- und Sichtzeilen beider Agenten außer den verworfenen Quellen; im JSON 21 Einträge (Feld `agent` „md3/wv3 (0.44 Vantage)“), `examples` gesamt 170; `clips.json` + 5.
-- **Zählung:** 16 Downloads (9 Destiny, 4 Division, 3 nur Form), davon 2 Bestand mit neuer Größe; 25 Metadaten-Abfragen; 18 Suchen.
+- **Übernommen:** alle Mess- und Sichtzeilen beider Agenten außer den verworfenen Quellen (Destiny 1 nur als Form); im JSON 21 Einträge (Feld `agent` „md3/wv3 (0.44 Vantage)“), `examples` gesamt 170; `clips.json` + 5.
+- **Zählung:** 16 Downloads – 12 Destiny-Kandidaten (davon 1 Halo, 1 Destiny 1, 3 nur Form bei 30/s), 4 Division; 2 davon Bestand mit neuer Größe; 25 Metadaten-Abfragen; 18 Suchen.

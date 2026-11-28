@@ -3,8 +3,8 @@
 ## 0.44.0 „Vantage“ – neue Quellen für die offenen Posen- und Nachladepunkte (Destiny 2, The Division 2)
 
 - **Neu:** [repertoire.md › 7](docs/repertoire.md#7-ref-044-vantage--neue-quellen-für-die-offenen-punkte) – Destiny 2 von außen am HUD: Raketenwerfer 169 Bilder
-  vom Schuss bis geladen, Handkanone 100 (Wechsel + Teilnachladen), Primärwaffen 51–59; Form bei 30/s: Rutschen mit Feuerwaffe beidhändig vor der Brust, geduckt
-  Gehen mit leeren Händen. The Division 2: Pistole 93R bei 60/s leer 94 Bilder, teilweise ≈ 11 kürzer, in Deckung waagrecht, im Stand steil; Seil klettern 240 Bilder.
+  vom Schuss bis geladen, Handkanone 100 (Wechsel + Teilnachladen), Primärwaffen 51–59; Form bei 30/s: ein Beispiel für Rutschen mit Feuerwaffe vor der Brust (Bestand: Waffe verstaut),
+  geduckt Gehen nur im Turm. The Division 2: Pistole 93R bei 60/s ab Start leer 85–87, teilweise 74–76 Bilder, in Deckung waagrecht, im Stand steil; Seil klettern 240 Bilder.
 - **Offen bleiben:** Hocke in KH und Klassensprünge in Destiny bei 60/s, Schrot und Scharfschütze von außen, Ziehen/Wegstecken in Division bei 60/s.
 - **Daten:** `data/repertoire.json` 170 Beispiele (+21), `data/clips.json` + 5.
 - Bericht: [versions/0.md › 0.44.0](docs/versions/0.md#0440-vantage--2026-11-28).

@@ -4365,7 +4365,7 @@
    "duration_s": 0.53,
    "pose": "ein Bein vorn gestreckt, eines untergeschlagen, Rumpf aufrecht/leicht zurück; Waffe beidhändig vor der Brust, Mündung vorn-unten ≈ −30 bis −40°",
    "kh": null,
-   "notes": "30/s, nur Form; Dauer nur Größenordnung",
+   "notes": "30/s, nur Form; Dauer nur Größenordnung Ein Beispiel, Glitch-Kamera, Typ unbekannt; Bestand H-NC zeigt beim Rutschen die Waffe verstaut.",
    "agent": "md3 (0.44 Vantage)"
   },
   {
@@ -4422,7 +4422,7 @@
    "duration_s": null,
    "pose": "Knie stark gebeugt, kurze Schritte, Rumpf leicht vor, Arme angewinkelt, Hände leer",
    "kh": null,
-   "notes": "Kamera ändert Abstand → keine KH; 30/s, kein Takt",
+   "notes": "Kamera ändert Abstand → keine KH; 30/s, kein Takt Aufgenommen im Turm (Sozialraum): Waffen dort stets verstaut – Hände leer/Waffe auf dem Rücken sagen nichts über geduckt Gehen im Einsatz (Richter 0.44).",
    "agent": "md3 (0.44 Vantage)"
   },
   {
@@ -4451,7 +4451,7 @@
    "duration_s": null,
    "pose": "Knie zur Brust, ein Bein hinten gestreckt, Waffe bleibt in der rechten Hand",
    "kh": null,
-   "notes": "Destiny 1 (Karte Rusted Lands, kein HUD, vor D2-Start), nur Form Destiny 1 (Upload vor dem D2-Start), nur Form.",
+   "notes": "Destiny 1 (Karte Rusted Lands, kein HUD, vor D2-Start), nur Form.",
    "agent": "md3 (0.44 Vantage)"
   },
   {
@@ -4608,14 +4608,14 @@
     ]
    },
    "duration_frames": [
-    65,
-    86,
-    null
+    59,
+    76,
+    80
    ],
    "duration_s": null,
    "pose": "(1) läuft dabei in Deckung und hockt; Hände nicht sichtbar",
    "kh": null,
-   "notes": "ab Start 59/76/80 B; anderer Build als am Schießstand, Streuung ungeklärt",
+   "notes": "ab Start 59/76/80 B; anderer Build als am Schießstand, Streuung ungeklärt duration_frames ab Start (59/76/80); ab letztem Schuss 65/86.",
    "agent": "wv3 (0.44 Vantage)"
   },
   {

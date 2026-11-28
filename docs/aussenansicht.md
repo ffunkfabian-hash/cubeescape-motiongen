@@ -188,7 +188,7 @@ Kampf in dritter Person bleibt.
 
 **Verworfen:** `8yDEmTnyFYg` (JB3, echt 30/s, Figur ≈ 10 % H), `Co5WWqod3Ic` (Miurablade, ≈ 52/s, Sozialraum, Figur zu klein),
 `_5qNjWRIypQ` (Ambiguous Duck, fast nur Ego), `UekwmBdY39E` (MasonAd, Figur 10–15 % H). Weitere Suchtreffer ohne Download (Destiny 1, 720p30-Anleitungen)
-stehen in den Suchlisten im Arbeitsordner. Geladen, aber nicht ausgewertet: `gABu34ErU88` (xHOUNDISHx, Dawning-Glitch; schon 0.33 als D-HD).
+stehen in den Suchlisten im Arbeitsordner. Geladen, aber nicht ausgewertet: `gABu34ErU88` (xHOUNDISHx, Dawning-Glitch; schon 0.33 als D-HD) – ausgewertet in [repertoire › 7](repertoire.md#v-d2-hk-nachladen) (0.44).
 
 ## 2. Ziel 1 – Körperbewegung von außen
 
@@ -658,7 +658,7 @@ Vollständige Liste mit Datum, Sprecher, Zustimmung und Gegenstimmen in `data/au
   `IcXGMpYi1ps`, `9l4O0VvfsQk`, `g-ONoIEX48M`; Warframe `VpoyL3nZcGA`, `CybLkZ5jhi4`, `Zb_IHDN-YJs`; Twitch-Kampagnen-VODs 2913345452,
   2912894989 („Blood and Rust“, „The Beacon“).
 - **Aim-Offset als Gierwinkel** (Beine quer, Oberkörper zum Ziel): in keinem Clip vorgekommen; Division-Beispiel zeigt nur Neigung.
-  Kandidaten: Destiny `gABu34ErU88` (Snowball-Glitch), Division `Pi1-s4NYdOk`, `W4bsMcsp_P0`.
+  Kandidaten: Destiny `gABu34ErU88` (Snowball-Glitch; ausgewertet in [repertoire › 7](repertoire.md#v-d2-hk-nachladen), 0.44), Division `Pi1-s4NYdOk`, `W4bsMcsp_P0`.
 - **Feuern mit sichtbarem Rückstoß, Nachladen und Waffenwechsel von außen:** nicht belegt. Kandidaten: Titanfall `wmo_Fd9O-ps` (alle
   Nachladeanimationen in dritter Person), Division `vHMvNFzeC0g`, `NOeeQJrEbDk`, Gears `LoG8BimP61E`, `-KCBlBbeSO4`, `I7pTinIl0vg`.
 - **Ego-Gegenwert der Hand an derselben Waffe (F5):** in Ego läuft die Waffe über den Bildrand – mit Rasterbildern nicht messbar; nur mit
@@ -727,7 +727,7 @@ Vollständige Liste mit Datum, Sprecher, Zustimmung und Gegenstimmen in `data/au
   (aktive Waffe senkrecht in der Hand, schwere zugleich hinten), Rückenwaffe H-CC n 2460 (Lage, keine Hand an der Waffe), Gun-Flip H-GF n 3536
   (einhändig, ≈ 25°), Menü-Pose H-KW 112 s (Faust am Pistolengriff, ≈ 54°), Ego H-HK n 3701/4484/5412 (Lage der linken Hand; Fingerform nur [O]),
   Handkanone beidhändig H-CF2 n 120. Zeiten aus dem Munitionszähler nicht selbst nachgezählt (Agenten bildgenau, je zwei Marker).
-- **Quellen:** 38 Videos per yt-dlp geprüft (Kanal, Datum, Titel, Format), 26 geladen, 20 ausgewertet, 1 nur gesichtet (H-UN), 4 verworfen, 1 nicht ausgewertet (`gABu34ErU88`) ([1.3](#13-quellen-ref-041-youtube-mac)).
+- **Quellen:** 38 Videos per yt-dlp geprüft (Kanal, Datum, Titel, Format), 26 geladen, 20 ausgewertet, 1 nur gesichtet (H-UN), 4 verworfen, 1 nicht ausgewertet (`gABu34ErU88`, seit 0.44 in [repertoire › 7](repertoire.md#v-d2-hk-nachladen)) ([1.3](#13-quellen-ref-041-youtube-mac)).
   Spieler- und Fachquellen: 11 bzw. 4 vom Agenten per curl (HTTP 200; Q22 = P10, im JSON 10 neue Stimmen); **4 davon selbst nachgeladen** (Q16, Q17, P10/Q22, W10 – Titel und Stichwort passen).
 - **Übernommen / nicht übernommen:** übernommen 75 Tabellenzeilen der Zuarbeiten (A 13, B 13, C 35, D 14), im JSON als 69 Einträge in `weapon_body` (A 13, B 13, C 35,
   D 8; Feld `view`: outside/ego/inspect); **korrigiert 2** (Gewehrzahl im Ego 13 → 11, Q16 → Q21 als Beleg für „sieht gut aus“); nicht übernommen: die Deutung
