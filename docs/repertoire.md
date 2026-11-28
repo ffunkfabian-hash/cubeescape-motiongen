@@ -81,6 +81,9 @@ Reload-Wert sind unbekannt. Höhen in **Körperhöhen (KH)** der stehenden Figur
     Waffe beim geduckten Gehen im Einsatz bleibt offen). Hocke in KH bleibt offen.
   - **Division, Pistole bei 60/s:** [93R ab Start leer 85–87, teilweise 74–76 Bilder](#v-dv-93r-leer) (leer ab letztem Schuss 94); [in Deckung waagrecht](#v-dv-93r-deckung),
     im Stand steil. [Seil klettern 240 Bilder](#v-dv-seil) mit den Waffen am Rucksack.
+  - **Runde 2:** Division [Ziehen 19](#v-dv-zieh-rev) und [Wegstecken 22–24 Bilder](#v-dv-weg-rev) bei 60/s am Körper; Revolver
+    [Diceros 64](#v-dv-diceros-leer), [Regulus 60–88 Bilder](#v-dv-regulus-leer) ab Start. Destiny: [Granatwerfer 58–73](#v-d2-gl-zieh);
+    [Schrot ≈ 27 Bilder je Hülse](#v-d2-schrot-huelse) (Ego); [Zähler springt 9–13 Bilder vor Ende der steilen Nachladehaltung](#v-d2-nachladen-steil).
 
 ## 1. Quellen und Methode
 
@@ -359,6 +362,9 @@ Quelle: [OrcCorp-Showcases](#q-oc), Schießstand, Basiswaffen Stufe 30, Talente 
 | Gehen mit gezogenem Revolver | hängend an der rechten Hüfte | ≈ −90° [O] | rechte Hand | V-TB n 1200 |
 | Nachladen Pistole in niedriger Deckung | waagrecht vor der Brust bzw. tief am Oberschenkel | **≈ +4°** bzw. ≈ −10° | eine Hand unten am Griff | [0.44](#v-dv-93r-deckung) |
 | Nachladen Pistole im Stand | steil neben Schulter und Kopf | ≈ +67° [O] | – | [0.44](#v-dv-sb-pose) |
+| Nachladen Revolver (Diceros, Regulus) | aufrecht bzw. steil vor der rechten Schulter | ≈ +70 bis +90° [O] | – | [0.44](#v-dv-regulus-leer) |
+| Ziehen Revolver | Hand an die rechte Hüfte, Revolver tief vor dem Bauch nach vorn, dann Anschlag | – | rechte Hand | [0.44, 19 Bilder](#v-dv-zieh-rev) |
+| Wegstecken Revolver | Revolver ins Holster, dann Langwaffe vom Rücken nach vorn | – | rechte Hand zuerst leer | [0.44, 22–24 Bilder](#v-dv-weg-rev) |
 | Seil klettern | **keine Waffe in der Hand**, Langwaffen am Rucksack | – | beide über dem Kopf | [0.44](#v-dv-seil) |
 | Nachladen in niedriger Deckung | tief, kniend | ≈ −30° [O] | – | V-SW |
 | Zielen im Laufen | angelegt | −15 bis −20° | beidhändig | Bestand V-DZ |
@@ -460,14 +466,16 @@ Mit Grund – nicht mit denselben Quellen wiederholen:
     (keiner dieser Zustände), MD2-AN grob; die einzige Hocke von außen ist ein Gegner in der Todeskamera ohne festen Maßstab.
   - **Weg:** Sicht eines zweiten Spielers (Crucible-Clips mit Ducken von vorn, Twitch), Beta-Vergleiche nur für Form (`wXqpcJXcK_k`, `5JTOhdfcC_c`, 30/s)
     oder eigener Mitschnitt.
-- **Destiny 2, Nachladen von außen je Typ:** Schrot und Scharfschütze sind von außen nicht gefunden (auch nicht in 0.44). Raketenwerfer und Handkanone
+- **Destiny 2, Nachladen von außen je Typ:** Schrot und Scharfschütze sind von außen nicht gefunden (auch nicht in 0.44; `eFXF-P8dtPQ` lückenlos geprüft:
+  nur MG, Handkanone, Granatwerfer; Schrot je Hülse nur Ego). Raketenwerfer und Handkanone
   gibt es seit 0.44 am HUD, den Körper nur in der Dawning-Glitch-Haltung. Die Bug-Videos zeigen den Vorgang
   verdeckt oder zu klein, Suchen nach „both viewpoints“ treffen Destiny 1 oder 30/s. Dass es eigene Außenanimationen gibt, belegt K5.
 - **Destiny 2, Untertypen im Nachladekatalog** (Automatik/Impuls/Scout/MP, Handkanone/Seitenwaffe): Das Video blendet keine Namen ein. Weg: Ultraclocked-Einzelshowcases
   mit Menübild.
 - **Destiny 2, Waffenhaltung im Rutschen und Sprung je Typ (Ego):** Showcases bewegen sich nicht.
-- **The Division 2, Pistole/Revolver:** Nachladen der Pistole seit 0.44 bei 60/s ([93R](#v-dv-93r-leer)); offen bleiben Ziehen und Wegstecken bei 60/s,
-  Revolver bei 60/s und die Waffennamen der 13 Showcase-Vorgänge (V-SB, 30/s).
+- **The Division 2, Pistole/Revolver:** seit 0.44 bei 60/s gemessen: Pistole ([93R](#v-dv-93r-leer)), Revolver ([Diceros, Regulus](#v-dv-regulus-leer)),
+  [Ziehen](#v-dv-zieh-rev) und [Wegstecken](#v-dv-weg-rev). Offen: Weg der Langwaffe beim Ziehen (vor dem Körper verdeckt), Wirkung des Holster-Talents,
+  Streuung 60/88 beim Regulus, Waffennamen der 13 Showcase-Vorgänge (V-SB, 30/s).
 - **The Division 2, Ende der Körperanimation beim Nachladen:** in allen Showcases verdeckt. Halbautomatisches Präzisionsgewehr: die SVD wird im Showcase
   nicht nachgeladen, die SR-1 ist ein Repetierer – ein Halbautomat von außen fehlt weiter.
 - **The Division 2, Nachladen in hoher Deckung, links/rechts, im Laufen, Sprint, Vault oder Rolle je Klasse:** nicht gefunden (Schießstand). Ob sich der Ablauf in Deckung
@@ -557,6 +565,8 @@ vier Kandidaten waren schon Bestand (D-HD, D-IGN, `fFRqOJsNYx4`, `tyaeI_vF-Ww`);
 | MD3-CC | [`m6Pv1SEauU8`](https://www.youtube.com/watch?v=m6Pv1SEauU8) | kcinobro \| 07.11.2014 \| Destiny Animation Reel - Christopher Cox 2014 | 30 | Entwickler-Reel **[B], Destiny 1** | Waffe hochnehmen im Gehen |
 | <a id="q-v-df"></a>V-DF | [`_iBCjbCOm3Q`](https://www.youtube.com/watch?v=_iBCjbCOm3Q) | DADEFUYE \| 27.06.2020 \| NEWLY BUFFED 93R PISTOL (93R Sidearm) / DIVISION 2 | 59–60 in den Messfenstern | retail, Schießstand und Mission / außen | Pistole bei 60/s |
 | V-SB | [`FaAZPqJZuTg`](https://www.youtube.com/watch?v=FaAZPqJZuTg) | ScereBro PSNU \| 21.03.2019 \| The Division 2 - ALL WEAPONS (Gameplay/Showcase/Gun Sounds) | Container 60, **echt 29–32** | Showcase / außen | 13 Seitenwaffen, **nur [O]** |
+| MD4-AN (Bestand MD2-AN), MD4-JB, MD4-SS (Runde 2) | [`eFXF-P8dtPQ`](https://www.youtube.com/watch?v=eFXF-P8dtPQ), [`NjnDNhS4DZQ`](https://www.youtube.com/watch?v=NjnDNhS4DZQ), [`XeDgey8lFPw`](https://www.youtube.com/watch?v=XeDgey8lFPw) | ANDI \| 12.02.2025 \| Destiny 2 3rd person all weapons glitch??; JB3 \| 08.12.2017 \| Destiny 2 \| 3rd Person Glitch (NEW); ShellShock4D \| 25.03.2023 \| 3rd Person Glitch \| Destiny 2 | 60; **JB3 echt 26–38**; 60 | Glitch: Titan „The Nether“ (außen nur n 0–1440); Warlock Merkur (kein Turm); Raid, Ego bis n 1060 | Werfer, Nachladeform, Scharfschütze in der Hand, Schrot je Hülse (Ego) |
+| <a id="q-v-ds"></a>V-DS2–DS6, V-EK (Runde 2) | [`T1WrMf5IzhI`](https://www.youtube.com/watch?v=T1WrMf5IzhI), [`e_JY98srRHY`](https://www.youtube.com/watch?v=e_JY98srRHY), [`w_VLFjI5BIQ`](https://www.youtube.com/watch?v=w_VLFjI5BIQ), [`WDe_gD-i_Zc`](https://www.youtube.com/watch?v=WDe_gD-i_Zc), [`Rw3jENGwQaQ`](https://www.youtube.com/watch?v=Rw3jENGwQaQ); [`w2AvMW_0WS8`](https://www.youtube.com/watch?v=w2AvMW_0WS8) | Dan Silverhound \| 27.06.2019–13.03.2020 \| Gunslinger-Build (Diceros-Revolver, Dodge City Holster = DCH); EK1 Gaming \| 27.05.2020 \| THE DIVISION 2 - REGULUS AND DODGE CITY HOLSTER - HUGE DAMAGE | ≈ 60 in den Messfenstern (Rw3jENGwQaQ 0 Doppelbilder); V-EK Normaltempo über die TTK-Uhr des Schießstands belegt | retail / außen | **Ziehen und Wegstecken bei 60/s**, Revolver nachladen |
 | V-HC | [`zfl1iTPvM-8`](https://www.youtube.com/watch?v=zfl1iTPvM-8) | [HOS] HOSTILES CLAN \| 04.10.2022 \| The Division 2 PVP: Synchronized Rope Climb | 60 ab 7,9 s (davor 14–34) | retail PvP / außen | Seil klettern |
 
 **Verworfen:**
@@ -564,6 +574,8 @@ vier Kandidaten waren schon Bestand (D-HD, D-IGN, `fFRqOJsNYx4`, `tyaeI_vF-Ww`);
 - `ZrI9N2-AKRg`: Mod-Kamera, dunkel, Zählersprünge ohne Nachladebild.
 - `DBH-G5gaetM`, `hiIXKOxZ1OU`: Ego, Mitspieler fern und dunkel – keine Hocke lesbar.
 - `zPBoCVDAAY8`: Seitenwaffen nur im Inventar.
+- Runde 2: `lnXfyBJUuR4` (Ego, Schrot ohne Hände); `yQaeKi9LK9o`, `rx4YoiefZWs`, `OSDQU1D2jb4`, `umhhT0hSkQs`, `zTo5IvDfdoo` (24–30/s, nicht geladen);
+  Bestand und nicht wiederholt: `vHMvNFzeC0g` (V-MB), `NOeeQJrEbDk` (V-DS).
 - `9svKZX6EFLw`, `T3g3ZWr37mE`, `GK6z-rNSOFY`, `zqhT1d41moY`, `-Tg2FdKs6YY`, `HPSjIRGNmvw`, `nhwIDdoon_Q`, `Kjt1AwPpRIo`, `MmvyG_ffdxM`, `lAoIpgMUcfE`: nur 30/s, nicht geladen.
 
 ### 7.2 Destiny 2 – Messzeilen
@@ -581,6 +593,12 @@ vier Kandidaten waren schon Bestand (D-HD, D-IGN, `fFRqOJsNYx4`, `tyaeI_vF-Ww`);
 | **Geduckt Gehen (Jäger, im Turm)** [O, 30/s] <a id="v-d2-geduckt"></a> | MD3-GH n 126 → 140–152 | Knie stark gebeugt, kurze Schritte, Rumpf ≈ 15–25° vorgeneigt (Schätzung), Arme angewinkelt. **Aufgenommen im Turm** (Sozialraum, „Exotic Archive“ eingeblendet): dort sind Waffen stets verstaut – Hände leer und Langwaffe auf dem Rücken sagen nichts über das geduckte Gehen im Einsatz. Übergang ≈ 14 Bilder bei 30/s (Größenordnung). Keine KH: die Kamera ändert beim Ducken den Abstand |
 | Doppelsprung (Warlock mit Jägersprung, Bug, **Destiny 1**) [O] | MD3-MK n 736–800 (≈ 31/s) | Knie zur Brust, dann ein Bein nach hinten gestreckt, wieder gehockt, gestreckt im Fall; Scharfschützengewehr bleibt in der rechten Hand, Mündung schräg unten. Nur Form |
 | Waffe hochnehmen im Gehen (Destiny 1, Entwickler-Reel) [O/B] | MD3-CC n 1452–1500 | Gewehr hängt an der Hüfte (≈ −80°), schwingt aus, steht senkrecht neben dem Kopf, dann ≈ +55° an der Schulter; ≈ 28 Bilder bei 30/s |
+| **Granatwerfer (Magazin 1): Wechsel leer → geladen, außen** [M HUD] <a id="v-d2-gl-zieh"></a> | MD4-AN n 278 → 351; n 1004 → 1062 | **73 bzw. 58 Bilder** (±1; der erste mit Pause vor der Eingabe möglich), Typ nur am HUD-Symbol. Ego (Glitch) n 6963 → 7020: 57; Handkanone Ego Wechsel leer → voll 102 (n 3146 → 3248). Raketenwerfer zum Vergleich 108 ([oben](#v-d2-rl-zieh)). Koordinator: Werfer 0 bei n 1005 und 1061, 1 bei 1063 am Bild |
+| Granatwerfer am Körper [O] <a id="v-d2-gl-koerper"></a> | MD4-AN n 278–362 | dunkle Waffe ≈ waagrecht an der rechten Seite auf Brusthöhe, keine steile Phase sichtbar; Kopf und Hände hinter Namensschildern – Ablauf nicht lesbar |
+| **Langwaffe nachladen von außen: steile Phase gegen Zähler** [O, 30/s] <a id="v-d2-nachladen-steil"></a> | MD4-JB n ≈ 3432 → 3506 (Zähler 35 → 50 bei n 3497); n ≈ 4000 → 4052 (15 → 33 bei n 4039) | Waffe **steil rechts neben dem Kopf (≈ +75 bis +85°)**, ≈ 1,23 bzw. 0,87 s; **der Zähler springt 9–13 Bilder vor dem Ende der steilen Phase** – „Zähler voll“ ist nicht das Ende der Körperanimation. Merkur, Mission (kein Turm), Warlock |
+| Scharfschützengewehr in der Hand von außen [O, 30/s] <a id="v-d2-sniper-hand"></a> | MD4-JB n 4291–4700 | an der rechten Schulter, Mündung vorn-oben; Schuss n 4555; **kein Nachladen**. Daneben n 2644–2956 Waffe quer vor dem Hals mit ausgebreiteten Armen – Stormcaller-Glitch, keine Haltung |
+| Schrotflinte Hülse für Hülse [M HUD, **Ego**] <a id="v-d2-schrot-huelse"></a> | MD4-SS n 53–108; n 607–690 | **≈ 27 Bilder (0,45 s) je Hülse** (28 / 26 / 28 / 26 / 28, ±2), Pumpflinte. Ego mit Waffe ohne Arme (Glitch) – Form von außen weiter nicht gefunden |
+| Landung aus dem Super in tiefe Hocke [O] | MD4-SS n 1092 → ≈ 1136 | Hocke ≈ 44–45 Bilder bis aufrecht (±4); keine KH (Kamera ändert den Abstand), keine Ducktaste |
 | Waffenwechsel am Körper [O] | MD3-HD n 10632–10656; MD3-IG n 4527–4560; MD3-LA n 392–396 | am HUD 3–4 Bilder Blende; am Körper nicht abgrenzbar (dunkel bzw. von hinten) |
 
 ### 7.3 The Division 2 – Messzeilen
@@ -595,7 +613,12 @@ vier Kandidaten waren schon Bestand (D-HD, D-IGN, `fFRqOJsNYx4`, `tyaeI_vF-Ww`);
 | Seitenwaffen im Showcase, 13 Vorgänge [O] <a id="v-dv-sb-seiten"></a> | V-SB n 61454–65308 | Start → bereit 100–116 Bilder bei Magazinen von 7 bis 20 Schuss; Waffennamen nicht eingeblendet; 30/s |
 | Pistole beim Nachladen im Stand [O] <a id="v-dv-sb-pose"></a> | V-SB n 62190 | **steil rechts neben Schulter und Kopf ≈ +67°**; die senkrechte Form daneben ist die verstaute Langwaffe. Im Stand kippen Seitenwaffen steil, in Deckung bleiben sie waagrecht oder tief |
 | **Seil klettern** [M Dauer ±6, O Form] <a id="v-dv-seil"></a> | V-HC n 604 → 768 → 844 | Arme hoch, Abheben **n ≈ 604**, Hände über dem Kopf, Beine angezogen; Hand an der Kante n ≈ 764–772, Hochziehen n 812–840, **auf dem Dach n ≈ 844 → 240 Bilder (4,0 s)**, bis zur Kante ≈ 2,7 s; **beide Langwaffen bleiben am Rucksack**. Fußhübe 16–32 Bilder ohne festen Takt (vorläufig). Koordinator: n 596/610/768/844 am Bild bestätigt |
-| Ziehen / Wegstecken bei 60/s | V-DF, V-SB, V-OB | **nicht gefunden** – Bestand bleibt V-DS ≥ 18 und 0.43 Kard ≈ 18–20 Bilder [O] |
+| **Ziehen: Langwaffe → Revolver, aus dem Anschlag in niedriger Deckung** [M] <a id="v-dv-zieh-rev"></a> | V-DS6 n 193 → 196–203 → 212 | Start (Unterarm senkt sich) n 193 ±1, **Hand an der rechten Hüfte n 196–203**, Hand kommt tief vor dem Bauch nach vorn, **Arm wieder im Anschlag n 212 → 19 Bilder (0,32 s)**. HUD ∞ nach 7, Magazinzahl nach 17 Bildern. Bestätigt V-DS ≥ 18 und Kard ≈ 18–20. Holster nicht genannt. Koordinator: n 190/199/212 am Bild bestätigt |
+| **Wegstecken: Revolver → Langwaffe im Gehen** [M] <a id="v-dv-weg-rev"></a> | V-DS6 n 318 → 322 → 330–332 → 340–342 | Start n 318 ±2, **Hand leer n 322** (Revolver im Holster), **Langwaffe kippt vom Rücken n 330–332**, im Anschlag n 340–342 → **22–24 Bilder (≈ 0,38 s)**: erst Revolver weg, dann Langwaffe vom Rücken. Koordinator: n 318/326/341 am Bild bestätigt |
+| Wechsel Revolver (leer) → Langwaffe, Nachladen abgebrochen (DCH) [M Zeit, O Form] <a id="v-dv-weg-abbruch"></a> | V-DS3 n 12258–12293 | Revolver steil über der rechten Schulter (Nachladehaltung), dann Wechsel; vom Verschwinden des Revolvers bis Langwaffe im Anschlag ≈ 12 Bilder |
+| Ziehen im geduckten Lauf, in Deckung, im Innenraum (DCH) [O] <a id="v-dv-zieh-lauf"></a> | V-DS3 n 16200–16248, 11952–11990, 18376–18402 | im Lauf rechter Arm vorn in Schulterhöhe, Langwaffe senkrecht am Rücken (≤ 9 Bilder, Beginn verdeckt); in Deckung Arm tief ≈ waagrecht; HUD-Übergänge 6–10 Bilder (V-DS4) |
+| **Revolver Diceros, leer** (DCH) [M] <a id="v-dv-diceros-leer"></a> | V-DS2 n 746 → 761 → 825 → 832 | **Start → Füllung 64 Bilder (1,07 s)**, Start → hell 71, letzter Schuss → Füllung 79 |
+| **Revolver Regulus, leer** (DCH) [M] <a id="v-dv-regulus-leer"></a> | V-EK n 12531 → 12591; n 13353 → 13441 | **Start → Füllung 60 bzw. 88 Bilder** bei derselben Waffe und Stelle (Ursache nicht sichtbar); letzter Schuss → Füllung 78 bzw. 101 (0.43 Regulus [O] ≤ 92). Normaltempo über die TTK-Uhr belegt (1,30 s in 76 Bildern). Haltung [O]: aufrecht bzw. steil vor der rechten Schulter ≈ 70–90° |
 
 ### 7.4 Muster (Beobachtung)
 
@@ -606,6 +629,10 @@ vier Kandidaten waren schon Bestand (D-HD, D-IGN, `fFRqOJsNYx4`, `tyaeI_vF-Ww`);
    der Brust bleibt; der Bestand H-NC zeigt die Waffe dabei verstaut – keine Regel. Das geduckte Gehen ist nur im Turm zu sehen, wo die Waffen stets verstaut sind.
 3. **Division-Pistole: im Stand steil, in Deckung waagrecht.** Ab Start leer 85–87, teilweise 74–76 Bilder (leer ab letztem Schuss 94); Bewegung in der Deckung verlängert nichts.
 4. **Division klettert mit freien Händen** – Seil wie Mauer und Rolle: die Langwaffen bleiben am Rucksack.
+5. **Division wechselt in ≈ 0,3–0,4 s, in fester Reihenfolge** (Runde 2): Ziehen 19 Bilder (Hand an die Hüfte, Revolver nach vorn), Wegstecken 22–24 (erst Revolver
+   ins Holster, dann Langwaffe vom Rücken). Revolver laden mit 60–88 Bildern ab Start kürzer als die Pistole 93R (85–87).
+6. **Destiny: Der Zähler ist nicht das Ende** (Runde 2, 30/s): Die steile Nachladehaltung dauert 9–13 Bilder über den Zählersprung hinaus – HUD-Zeiten
+   unterschätzen die Körperanimation.
 
 ### 7.5 Prüfung und Zählung
 
@@ -614,5 +641,8 @@ vier Kandidaten waren schon Bestand (D-HD, D-IGN, `fFRqOJsNYx4`, `tyaeI_vF-Ww`);
   ein Beispiel gegen den Bestand H-NC, `wAktjyymA7U` stand zugleich unter „Verworfen“ und im JSON; dazu Zählweisen und Reihenfolgen.
 - **Nachmessung des Koordinators: 5 Stellen, 5 bestätigt** (Raketenwerfer-Zähler, 93R-Zähler, 93R-Lage in Deckung, Seil n 596–844, Halo-Erkennung).
   Ein Auftragsfehler des Koordinators: `VslS2KhOH44` stand nach dem Titel als Destiny im Auftrag; der Agent erkannte Halo.
-- **Übernommen:** alle Mess- und Sichtzeilen beider Agenten außer den verworfenen Quellen (Destiny 1 nur als Form); im JSON 21 Einträge (Feld `agent` „md3/wv3 (0.44 Vantage)“), `examples` gesamt 170; `clips.json` + 5.
+- **Übernommen:** alle Mess- und Sichtzeilen beider Agenten außer den verworfenen Quellen (Destiny 1 nur als Form); im JSON 21 Einträge (Feld `agent` „md3/wv3 (0.44 Vantage)“) und 17 aus Runde 2 („md4/wv4 …, Runde 2“), `examples` gesamt 187; `clips.json` + 10.
+- **Runde 2 (nach „weitermachen“ des Nutzers):** 12 weitere Suchen, 14 Metadaten, 10 Downloads (davon `eFXF-P8dtPQ` erneut); zwei Messagenten (`md4/`, `wv4/`).
+  Koordinator: 3 Stellen am Einzelbild, 3 bestätigt (Werfer n 1003–1063, Ziehen n 190–212, Wegstecken n 318–341). Beim Laden liefen kurz zwei Lader zugleich
+  (der alte ignorierte das Stoppsignal); alle Clips sind vollständig (Bildzahl = Dauer × 60), der Lader ist korrigiert.
 - **Zählung:** 16 Downloads – 12 Destiny-Kandidaten (davon 1 Halo, 1 Destiny 1, 3 nur Form bei 30/s), 4 Division; 2 davon Bestand mit neuer Größe; 25 Metadaten-Abfragen; 18 Suchen.

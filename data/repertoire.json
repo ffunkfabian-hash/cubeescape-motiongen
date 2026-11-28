@@ -4832,6 +4832,555 @@
    "kh": null,
    "notes": "Marker ±6; Höhe unbekannt; Fußhübe n 660/680/696/722/754 (Abstände 16–32 B) vorläufig, kein Takt",
    "agent": "wv3 (0.44 Vantage)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Granatwerfer (Spezial, Magazin 1) ziehen leer und laden, HUD",
+   "category": "reload",
+   "class_or_weapon": "Titan, Granatwerfer vermutlich Hinterlader (HUD-Symbol, Magazin 1, Spezialmunition)",
+   "view": "outside",
+   "capture": "bug",
+   "status": "M",
+   "source_id": "eFXF-P8dtPQ",
+   "source_url": "https://www.youtube.com/watch?v=eFXF-P8dtPQ",
+   "channel": "ANDI",
+   "upload_date": "2025-02-12",
+   "fps_real": 60.0,
+   "timestamp": 4.63,
+   "frames": [
+    278,
+    351,
+    1004,
+    1062
+   ],
+   "duration_frames": 58,
+   "duration_s": 0.97,
+   "pose": "[O] Waffe ≈ waagrecht rechts auf Brusthöhe, Ablauf verdeckt",
+   "kh": null,
+   "notes": "erstes Werfer-Bild → Zähler 1; zweites Beispiel 73 Bilder (Pause wahrscheinlich); enthält Ziehen; Typ nur am Symbol; ±1",
+   "agent": "md4 (0.44 Vantage, Runde 2)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Granatwerfer ziehen leer und laden, HUD, Ego",
+   "category": "reload",
+   "class_or_weapon": "Titan, Granatwerfer (Magazin 1)",
+   "view": "ego",
+   "capture": "bug",
+   "status": "M",
+   "source_id": "eFXF-P8dtPQ",
+   "source_url": "https://www.youtube.com/watch?v=eFXF-P8dtPQ",
+   "channel": "ANDI",
+   "upload_date": "2025-02-12",
+   "fps_real": 60.0,
+   "timestamp": 116.05,
+   "frames": [
+    6963,
+    6988,
+    7012,
+    7020
+   ],
+   "duration_frames": 57,
+   "duration_s": 0.95,
+   "pose": "Mündung steil hoch, linke Hand oben am Gehäuse",
+   "kh": null,
+   "notes": "Ego mit verzerrten Modellen, Ende nicht abgrenzbar; ±1",
+   "agent": "md4 (0.44 Vantage, Runde 2)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Handkanone ziehen leer und voll laden, HUD, Ego",
+   "category": "reload",
+   "class_or_weapon": "Titan, Handkanone (Magazin 24)",
+   "view": "ego",
+   "capture": "bug",
+   "status": "M",
+   "source_id": "eFXF-P8dtPQ",
+   "source_url": "https://www.youtube.com/watch?v=eFXF-P8dtPQ",
+   "channel": "ANDI",
+   "upload_date": "2025-02-12",
+   "fps_real": 60.0,
+   "timestamp": 52.43,
+   "frames": [
+    3146,
+    3248,
+    5497,
+    5607
+   ],
+   "duration_frames": 102,
+   "duration_s": 1.7,
+   "pose": "Ego, Modelle verzerrt",
+   "kh": null,
+   "notes": "Teilfall 15→24 nach Wechsel 110 Bilder; ±1",
+   "agent": "md4 (0.44 Vantage, Runde 2)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Langwaffe nachladen von außen, steile Phase und Zählerwechsel",
+   "category": "reload",
+   "class_or_weapon": "Warlock, Langwaffe (Magazin 50)",
+   "view": "outside",
+   "capture": "glitch",
+   "status": "O",
+   "source_id": "NjnDNhS4DZQ",
+   "source_url": "https://www.youtube.com/watch?v=NjnDNhS4DZQ",
+   "channel": "JB3",
+   "upload_date": "2017-12-08",
+   "fps_real": 30.0,
+   "timestamp": 57.2,
+   "frames": [
+    3432,
+    3497,
+    3506,
+    4000,
+    4039,
+    4052
+   ],
+   "duration_frames": 74,
+   "duration_s": 1.23,
+   "pose": "steil rechts neben dem Kopf, Mündung oben ≈ +75 bis +85°; Rückenwaffe diagonal",
+   "kh": null,
+   "notes": "30/s; Zähler 9 bzw. 13 Bilder vor Ende der steilen Phase; zweites Beispiel (Magazin 33) ≈ 52 Bilder",
+   "agent": "md4 (0.44 Vantage, Runde 2)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Scharfschützengewehr in der Hand, Schuss",
+   "category": "fire_pose",
+   "class_or_weapon": "Warlock, Scharfschützengewehr (Magazin 2)",
+   "view": "outside",
+   "capture": "glitch",
+   "status": "O",
+   "source_id": "NjnDNhS4DZQ",
+   "source_url": "https://www.youtube.com/watch?v=NjnDNhS4DZQ",
+   "channel": "JB3",
+   "upload_date": "2017-12-08",
+   "fps_real": 30.0,
+   "timestamp": 75.92,
+   "frames": [
+    4291,
+    4450,
+    4555
+   ],
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "an der rechten Schulter, Mündung vorn-oben",
+   "kh": null,
+   "notes": "30/s; Figur angeschnitten; kein Nachladen",
+   "agent": "md4 (0.44 Vantage, Runde 2)",
+   "body_pose": "Stand"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Waffe quer über den Schultern, Arme ausgebreitet (Glitch)",
+   "category": "hold_pose",
+   "class_or_weapon": "Warlock, Langwaffe",
+   "view": "outside",
+   "capture": "glitch",
+   "status": "O",
+   "source_id": "NjnDNhS4DZQ",
+   "source_url": "https://www.youtube.com/watch?v=NjnDNhS4DZQ",
+   "channel": "JB3",
+   "upload_date": "2017-12-08",
+   "fps_real": 30.0,
+   "timestamp": 47.47,
+   "frames": [
+    2848,
+    2872
+   ],
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "waagrecht vor dem Hals, Arme seitlich gestreckt",
+   "kh": null,
+   "notes": "Stormcaller-Glitch, keine Haltung",
+   "agent": "md4 (0.44 Vantage, Runde 2)",
+   "body_pose": "Stand"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Schrotflinte Hülse für Hülse, HUD",
+   "category": "reload",
+   "class_or_weapon": "Pumpflinte (Solar, Magazin 6)",
+   "view": "ego",
+   "capture": "glitch",
+   "status": "M",
+   "source_id": "XeDgey8lFPw",
+   "source_url": "https://www.youtube.com/watch?v=XeDgey8lFPw",
+   "channel": "ShellShock4D",
+   "upload_date": "2023-03-25",
+   "fps_real": 60.0,
+   "timestamp": 10.13,
+   "frames": [
+    54,
+    82,
+    108,
+    608,
+    636,
+    662,
+    690
+   ],
+   "duration_frames": 27,
+   "duration_s": 0.45,
+   "pose": "Waffe steil ≈ 60° hoch, Arme unsichtbar",
+   "kh": null,
+   "notes": "Abstände 28/26 und 28/26/28 Bilder je Hülse; Perks unbekannt; ±2",
+   "agent": "md4 (0.44 Vantage, Runde 2)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Landung aus dem Super in tiefe Hocke, dann Stand",
+   "category": "fall_land",
+   "class_or_weapon": "Klasse unbekannt (Void-Super), Schrot in Hand",
+   "view": "outside",
+   "capture": "glitch",
+   "status": "O",
+   "source_id": "XeDgey8lFPw",
+   "source_url": "https://www.youtube.com/watch?v=XeDgey8lFPw",
+   "channel": "ShellShock4D",
+   "upload_date": "2023-03-25",
+   "fps_real": 60.0,
+   "timestamp": 18.2,
+   "frames": [
+    1088,
+    1092,
+    1108,
+    1132,
+    1136
+   ],
+   "duration_frames": 44,
+   "duration_s": 0.73,
+   "pose": "tief gehockt, dann aufrecht",
+   "kh": null,
+   "notes": "Kamera ändert Abstand, Kopf verdeckt → keine KH; ±4",
+   "agent": "md4 (0.44 Vantage, Runde 2)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Ziehen Langwaffe → Revolver",
+   "category": "draw",
+   "class_or_weapon": "Revolver (Seitenwaffe), Wechsel von Langwaffe; Holster nicht genannt",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "Rw3jENGwQaQ",
+   "source_url": "https://www.youtube.com/watch?v=Rw3jENGwQaQ",
+   "channel": "Dan Silverhound",
+   "upload_date": "2020-03-13",
+   "fps_real": 60,
+   "timestamp": 3.22,
+   "frames": {
+    "file": "Rw3jENGwQaQ",
+    "start": 193,
+    "hand_at_hip": [
+     196,
+     203
+    ],
+    "hand_forward_low": [
+     204,
+     207
+    ],
+    "aim": 212,
+    "hud_reserve_to_inf": 200,
+    "hud_mag": 210
+   },
+   "duration_frames": 19,
+   "duration_s": 0.32,
+   "pose": "aus dem Anschlag hinter niedriger Deckung: Unterarm senkt sich, Hand zur rechten Hüfte (Holster), tief nach vorn, Arm hoch in den Anschlag",
+   "kh": null,
+   "notes": "Start → Anschlag ±2; HUD ∞ +7, Magazinzahl +17; Langwaffe vor dem Körper verdeckt; Bestand V-DS ≥18 B passt; Fenster 60/s ohne Doppelbild",
+   "agent": "wv4 (0.44 Vantage, Runde 2)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Wegstecken Revolver → Langwaffe",
+   "category": "draw",
+   "class_or_weapon": "Revolver → Langwaffe mit Holzschaft (vermutlich 1886)",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "Rw3jENGwQaQ",
+   "source_url": "https://www.youtube.com/watch?v=Rw3jENGwQaQ",
+   "channel": "Dan Silverhound",
+   "upload_date": "2020-03-13",
+   "fps_real": 60,
+   "timestamp": 5.3,
+   "frames": {
+    "file": "Rw3jENGwQaQ",
+    "start": 318,
+    "hand_empty": 322,
+    "long_gun_off_back": [
+     330,
+     332
+    ],
+    "long_gun_in_hand": 334,
+    "aim": [
+     340,
+     342
+    ],
+    "hud_inf_to_reserve": 320,
+    "hud_mag": 327
+   },
+   "duration_frames": [
+    22,
+    24
+   ],
+   "duration_s": 0.38,
+   "pose": "im Gehen: Revolver hängt rechts, Arm zur Hüfte, Hand leer, dann Langwaffe vom Rücken, beidhändig in den Anschlag",
+   "kh": null,
+   "notes": "erst Revolver ins Holster (≈4 B), dann Langwaffe vom Rücken bis Anschlag (≈10 B); HUD +2/+9; Start ±2; 60/s ohne Doppelbild",
+   "agent": "wv4 (0.44 Vantage, Runde 2)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Wechsel Revolver (leer) → Langwaffe, Nachladen abgebrochen",
+   "category": "draw",
+   "class_or_weapon": "Revolver (Diceros) → Langwaffe, Dodge City Gunslinger's Holster laut Titel",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "e_JY98srRHY",
+   "source_url": "https://www.youtube.com/watch?v=e_JY98srRHY",
+   "channel": "Dan Silverhound",
+   "upload_date": "2019-07-02",
+   "fps_real": 60,
+   "timestamp": 204.47,
+   "frames": {
+    "file": "e_JY98srRHY",
+    "revolver_up": [
+     12268,
+     12273
+    ],
+    "revolver_gone": 12274,
+    "long_gun_in_front": 12276,
+    "aim": [
+     12285,
+     12287
+    ],
+    "hud_old_until": 12268,
+    "hud_new_from": 12285
+   },
+   "duration_frames": 12,
+   "duration_s": 0.2,
+   "pose": "geduckt hinter Auto: Revolver steil über der rechten Schulter (Nachladehaltung), dann Langwaffe diagonal vor dem Körper, waagrecht in den Anschlag",
+   "kh": null,
+   "notes": "Zeit [M] Revolver weg → Langwaffe im Anschlag; Form [O] (dicht, unscharf); DCH-Wirkung nicht geprüft [C]",
+   "agent": "wv4 (0.44 Vantage, Runde 2)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Ziehen Langwaffe → Revolver im geduckten Lauf",
+   "category": "draw",
+   "class_or_weapon": "Langwaffe → Revolver (Diceros), DCH laut Titel",
+   "view": "outside",
+   "capture": "retail",
+   "status": "O",
+   "source_id": "e_JY98srRHY",
+   "source_url": "https://www.youtube.com/watch?v=e_JY98srRHY",
+   "channel": "Dan Silverhound",
+   "upload_date": "2019-07-02",
+   "fps_real": 60,
+   "timestamp": 270.38,
+   "frames": {
+    "file": "e_JY98srRHY",
+    "hud_switch": [
+     16222,
+     16223
+    ],
+    "long_gun_on_back": 16224,
+    "arm_forward": 16226,
+    "possible_start": 16217
+   },
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "geduckter Lauf von der Kamera weg, rechter Arm vorn in Schulterhöhe, Langwaffe senkrecht am Rücken",
+   "kh": null,
+   "notes": "Beginn verdeckt; HUD → Arm vorn 3 B, ganzer Wechsel ≤9 B nur Untergrenze; Kamera zoomt zugleich (Zielen)",
+   "agent": "wv4 (0.44 Vantage, Runde 2)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "HUD-Übergang Seitenwaffe ↔ Langwaffe",
+   "category": "draw",
+   "class_or_weapon": "Diceros ↔ 1886, DCH laut Titel",
+   "view": "outside",
+   "capture": "retail",
+   "status": "O",
+   "source_id": "w_VLFjI5BIQ",
+   "source_url": "https://www.youtube.com/watch?v=w_VLFjI5BIQ",
+   "channel": "Dan Silverhound",
+   "upload_date": "2020-01-16",
+   "fps_real": 60,
+   "timestamp": 107.73,
+   "frames": {
+    "file": "w_VLFjI5BIQ",
+    "events": [
+     {
+      "to": "long",
+      "old_until": 6464,
+      "new_from": 6470
+     },
+     {
+      "to": "long",
+      "old_until": 9504,
+      "new_from": 9512
+     },
+     {
+      "to": "sidearm",
+      "old_until": 11506,
+      "new_from": 11514
+     }
+    ]
+   },
+   "duration_frames": [
+    6,
+    8,
+    8
+   ],
+   "duration_s": null,
+   "pose": "Figur dunkel, nicht lesbar",
+   "kh": null,
+   "notes": "nur HUD; Fenster 55–60/s",
+   "agent": "wv4 (0.44 Vantage, Runde 2)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Nachladen Revolver leer",
+   "category": "reload",
+   "class_or_weapon": "Revolver Diceros (6), DCH laut Titel",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "T1WrMf5IzhI",
+   "source_url": "https://www.youtube.com/watch?v=T1WrMf5IzhI",
+   "channel": "Dan Silverhound",
+   "upload_date": "2019-06-27",
+   "fps_real": 60,
+   "timestamp": 12.45,
+   "frames": {
+    "file": "T1WrMf5IzhI",
+    "last_shot": 746,
+    "start": 761,
+    "mag_full": 825,
+    "bright": 832
+   },
+   "duration_frames": 64,
+   "duration_s": 1.07,
+   "pose": "hinter Absperrung, Revolver aufrecht ≈+70 bis +90° vor der rechten Schulter in der rechten Hand (O)",
+   "kh": null,
+   "notes": "Start → Füllung 64, → hell 71, letzter Schuss → Füllung 79; Fenster ≈60/s; Container 59,94",
+   "agent": "wv4 (0.44 Vantage, Runde 2)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Nachladen Revolver teilweise",
+   "category": "reload",
+   "class_or_weapon": "Revolver Diceros (6), DCH laut Titel",
+   "view": "outside",
+   "capture": "retail",
+   "status": "O",
+   "source_id": "T1WrMf5IzhI",
+   "source_url": "https://www.youtube.com/watch?v=T1WrMf5IzhI",
+   "channel": "Dan Silverhound",
+   "upload_date": "2019-06-27",
+   "fps_real": 60,
+   "timestamp": 28.31,
+   "frames": {
+    "file": "T1WrMf5IzhI",
+    "start_max": 1637,
+    "mag_full": 1697,
+    "bright": 1706,
+    "from": 2
+   },
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "–",
+   "kh": null,
+   "notes": "HUD n 1621–1636 verdeckt; Füllung → hell 9 B; ±2",
+   "agent": "wv4 (0.44 Vantage, Runde 2)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Nachladen Revolver leer",
+   "category": "reload",
+   "class_or_weapon": "Revolver Regulus (6), DCH laut Titel",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "w2AvMW_0WS8",
+   "source_url": "https://www.youtube.com/watch?v=w2AvMW_0WS8",
+   "channel": "EK1 Gaming",
+   "upload_date": "2020-05-27",
+   "fps_real": 60,
+   "timestamp": 208.55,
+   "frames": {
+    "file": "w2AvMW_0WS8",
+    "events": [
+     {
+      "last_shot": 12513,
+      "start": 12531,
+      "bright": 12588,
+      "mag_full": 12591
+     },
+     {
+      "last_shot": 13340,
+      "start": 13353,
+      "bright": 13434,
+      "mag_full": 13441
+     }
+    ]
+   },
+   "duration_frames": [
+    60,
+    88
+   ],
+   "duration_s": [
+    1.0,
+    1.47
+   ],
+   "pose": "Stand am Schießstand, Revolver steil vor der rechten Schulter (O, Kamera dicht)",
+   "kh": null,
+   "notes": "Start → Füllung; letzter Schuss → Füllung 78/101; Normaltempo per TTK-Uhr (1,30 s in 76 B); Streuung 28 B ungeklärt",
+   "agent": "wv4 (0.44 Vantage, Runde 2)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Haltung Revolver",
+   "category": "hold_pose",
+   "class_or_weapon": "Revolver (Diceros)",
+   "view": "outside",
+   "capture": "retail",
+   "status": "O",
+   "source_id": "Rw3jENGwQaQ",
+   "source_url": "https://www.youtube.com/watch?v=Rw3jENGwQaQ",
+   "channel": "Dan Silverhound",
+   "upload_date": "2020-03-13",
+   "fps_real": 60,
+   "timestamp": 5.07,
+   "frames": {
+    "file": "Rw3jENGwQaQ",
+    "n": [
+     304,
+     316
+    ],
+    "also": {
+     "file": "e_JY98srRHY",
+     "run": [
+      16226,
+      16248
+     ],
+     "low_cover": [
+      11982,
+      11990
+     ]
+    }
+   },
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "Gehen: hängt rechts (≈−90°); geduckter Lauf: Arm vorn in Schulterhöhe; niedrige Deckung: Arm tief auf Hüfthöhe gestreckt ≈0°",
+   "kh": null,
+   "notes": "zweite Quelle e_JY98srRHY (2019-07-02, DCH); Winkel geschätzt ±10°",
+   "agent": "wv4 (0.44 Vantage, Runde 2)",
+   "body_pose": "Gehen; geduckter Lauf; niedrige Deckung"
   }
  ],
  "player_voices": [
@@ -5348,7 +5897,7 @@
  "open": [
   "Destiny 2: Ducken/Hocke in KH, Übergang Stand ↔ Hocke, geduckt Gehen bei 60/s (0.44 nur Form bei 30/s), Klassensprünge ohne Schwert (0.44 nur Destiny 1), Hochziehen, Ausweichen, Sprint von außen",
   "Destiny 2: Nachladen von außen am Körper je Typ außerhalb der Dawning-Glitch-Haltung; Schrot und Scharfschütze auch am HUD nicht gefunden; Untertypen im Nachladekatalog",
-  "The Division 2: Ziehen/Wegstecken und Revolver bei 60/s; Namen der 13 Seitenwaffen-Showcase-Vorgänge (30/s); halbautomatisches Präzisionsgewehr von außen; Ende der Nachladeanimation; Nachladen in Deckung/Bewegung je Klasse außer Pistole",
+  "The Division 2: Weg der Langwaffe beim Ziehen, Wirkung des Holster-Talents, Streuung beim Regulus (60/88), Namen der 13 Seitenwaffen-Showcase-Vorgänge (30/s); halbautomatisches Präzisionsgewehr von außen; Ende der Nachladeanimation; Nachladen in Deckung/Bewegung je Klasse außer Pistole",
   "The Division 2: Leiter, Abseilen, Kriechen, Wiederbeleben, Granate/Fähigkeit, Blindfeuer bei 60/s (Seil klettern seit 0.44 gemessen); Sprint gegen Laufen",
   "Normaltempo der Showcases außer nis07-5BXuo nicht über eine Uhr belegt"
  ]
