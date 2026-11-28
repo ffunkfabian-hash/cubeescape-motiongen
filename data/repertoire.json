@@ -5163,7 +5163,7 @@
    "duration_s": 0.2,
    "pose": "geduckt hinter Auto: Revolver steil über der rechten Schulter (Nachladehaltung), dann Langwaffe diagonal vor dem Körper, waagrecht in den Anschlag",
    "kh": null,
-   "notes": "Zeit [M] Revolver weg → Langwaffe im Anschlag; Form [O] (dicht, unscharf); DCH-Wirkung nicht geprüft [C]",
+   "notes": "Zeit [M] Revolver weg → Langwaffe im Anschlag; Form [O] (dicht, unscharf); DCH-Wirkung nicht geprüft (Angabe des Auftrags, ungeprüft)",
    "agent": "wv4 (0.44 Vantage, Runde 2)"
   },
   {
@@ -5378,7 +5378,7 @@
    "duration_s": null,
    "pose": "Gehen: hängt rechts (≈−90°); geduckter Lauf: Arm vorn in Schulterhöhe; niedrige Deckung: Arm tief auf Hüfthöhe gestreckt ≈0°",
    "kh": null,
-   "notes": "zweite Quelle e_JY98srRHY (2019-07-02, DCH); Winkel geschätzt ±10°",
+   "notes": "zweite Quelle e_JY98srRHY (2019-07-02, DCH); Winkel geschätzt ±10°; zweite Quelle: e_JY98srRHY (https://www.youtube.com/watch?v=e_JY98srRHY), Haltungen im geduckten Lauf und in Deckung.",
    "agent": "wv4 (0.44 Vantage, Runde 2)",
    "body_pose": "Gehen; geduckter Lauf; niedrige Deckung"
   }
