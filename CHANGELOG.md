@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.47.0 „Prowl“ – zwei Glitch-Clips bei 60/s: steile Nachladephase ganz, Titan-Lift-Zündung, Spezialwaffen ohne Reserve
+
+- **Neu:** [repertoire.md › 9](docs/repertoire.md#9-ref-047-prowl--zwei-glitch-clips-bei-60s) – die zwei in 0.46 notierten 60/s-Clips ganz gesichtet. Destiny 2: **steile Nachladephase
+  rechts neben dem Kopf mit Beginn und Ende** (101 Bilder senkrecht, 108 mit Heben und Senken, Zähler 36 Bilder vor dem Ende), leer nachladen am HUD 101 Bilder mit möglicher Pause,
+  Teilnachladen 79 Bilder, Titan-Lift-Zündung zweimal am Einzelbild (Absprung → Zündung ≈ 11–13 Bilder [O]), Wechsel-Blende 4–7 Bilder, Warlock-Sprungform [O].
+- **Nicht in den Clips:** Hocke, geduckt Gehen, Rutschen, Hochziehen, Ausweichen; Schrot und Scharfschütze werden nicht nachgeladen (Spezialwaffen ohne Reserve).
+- **Beschreibungen:** [animationen.md](docs/animationen.md) D06, D07, D11 (Phasentabelle PR-LS) und D18 ergänzt.
+- **Daten:** `data/repertoire.json` 250 Beispiele (+17), `data/clips.json` + 2, `data/animationen.json` 0.47.0.
+- Bericht: [versions/0.md › 0.47.0](docs/versions/0.md#0470-prowl--2026-11-29).
+
 ## 0.46.0 „Killcam“ – Todeskamera, Fishing-Glitch und Twitch: Hocke ohne Glitch, Nachladen von außen, Division am Boden
 
 - **Neu:** [repertoire.md › 8](docs/repertoire.md#8-ref-046-killcam--todeskamera-fishing-glitch-und-twitch) – Destiny 2 **Hocke ohne Glitch** an einem Warlock-Gegner in der

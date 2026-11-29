@@ -96,6 +96,9 @@ Reload-Wert sind unbekannt. Höhen in **Körperhöhen (KH)** der stehenden Figur
   - **Destiny 2, Nachladen von außen:** Primärwaffe [65](#v-d2-kc-jb-nachladen) und [72 Bilder](#v-d2-kc-tb-nachladen-leer) am HUD, [steil rechts neben dem Kopf](#v-d2-kc-tb-steil) [O];
     [Wechsel-Blende 4–6 Bilder](#v-d2-kc-tb-wechsel-hud); [Titan-Lift bei 60/s](#v-d2-kc-jb-lift2) [O].
   - **Division:** [Wiederbeleben ohne knienden Helfer 391 Bilder](#v-dv-kc-wiederbeleben), [Unterhebel-Langwaffe kopfüber am Rucksack](#v-dv-kc-ruecken); [kein Langwaffen-Wechsel](#v-dv-kc-kein-wechsel) im Kandidaten.
+- **REF 0.47 „Prowl“** ([9](#9-ref-047-prowl--zwei-glitch-clips-bei-60s)): zwei Glitch-Clips bei 60/s ganz gesichtet – [steile Nachladephase rechts neben dem Kopf mit Beginn und Ende](#v-d2-pr2-steil)
+  (101 Bilder senkrecht, Zähler 36 Bilder vor dem Ende), [leer nachladen am HUD 101 Bilder](#v-d2-pr1-nachladen) mit möglicher Pause, [Titan-Lift-Zündung am Einzelbild](#v-d2-pr1-lift),
+  [Warlock-Sprungform](#v-d2-pr2-sprung) [O]. Hocke, geduckt Gehen, Schrot und Scharfschütze von außen: nicht in den Clips (Spezialwaffen ohne Reserve).
 
 ## 1. Quellen und Methode
 
@@ -480,13 +483,15 @@ Mit Grund – nicht mit denselben Quellen wiederholen:
     Stand → Hocke 9–11 Bilder, Titan-Lift [O]. **Weiter offen:** Hocke ohne Glitch bei 60/s, geduckt Gehen bei 60/s (Runde 3 nur Titan [O] 30/s), Aufstehen ohne
     Angriff (im Gleit-Glitch nur über einen Schwertschlag), Lift, Gleiten und Dreifachsprung bei 60/s, Hochziehen, Ausweichen, Waffenwinkel im Sprint. Entwickler-Reels (Final Shape, 60/s) zeigen keine Spielerfigur.
   - **Seit 0.46:** [Hocke ohne Glitch](#v-d2-kc-hocke-kh) und [Aufstehen ohne Angriff](#v-d2-kc-auf) bei 60/s an einem Warlock-Gegner (Todeskamera); [Titan-Lift bei 60/s](#v-d2-kc-jb-lift2) nur [O] im Glitch.
-    **Weiter offen:** geduckt Gehen bei 60/s, Hocke anderer Klassen ohne Glitch, Klassensprünge ohne Glitch, Hochziehen, Ausweichen. Weg: Todeskamera-Clips aus Trials ab 2023,
-    `z0J5M45t_gM` und `G0strqKKb7I` (60/s, nicht gemessen).
+    **Weiter offen:** geduckt Gehen bei 60/s, Hocke anderer Klassen ohne Glitch, Klassensprünge ohne Glitch, Hochziehen, Ausweichen. Weg: Todeskamera-Clips aus Trials ab 2023.
+  - **Seit 0.47:** `z0J5M45t_gM` und `G0strqKKb7I` ganz gesichtet ([9](#9-ref-047-prowl--zwei-glitch-clips-bei-60s)) – keiner der offenen Zustände; nur [Titan-Lift-Zündung](#v-d2-pr1-lift) am Einzelbild
+    und eine [Warlock-Sprungform](#v-d2-pr2-sprung) [O], beides im Glitch.
   - **Weg:** Sicht eines zweiten Spielers (Crucible-Clips mit Ducken von vorn, Twitch), Beta-Vergleiche nur für Form (`wXqpcJXcK_k`, `5JTOhdfcC_c`, 30/s)
     oder eigener Mitschnitt.
 - **Destiny 2, Nachladen von außen je Typ:** Schrot und Scharfschütze sind von außen nicht gefunden (auch nicht in 0.44; `eFXF-P8dtPQ` lückenlos geprüft:
   nur MG, Handkanone, Granatwerfer; Schrot je Hülse nur Ego; Runde 3: [Power-Waffe Magazin 3](#v-d2-power-nachladen) nur am Symbol, Typ offen). Raketenwerfer und Handkanone
-  gibt es seit 0.44 am HUD, den Körper nur in der Dawning-Glitch-Haltung. Die Bug-Videos zeigen den Vorgang
+  gibt es seit 0.44 am HUD, den Körper nur in der Dawning-Glitch-Haltung. 0.47: in beiden gesichteten Glitch-Clips haben die Spezialwaffen keine Reserve – kein Nachladen ([9.2](#v-d2-pr1-keine-reserve)).
+  Die steile Phase der Primärwaffe ist seit 0.47 einmal [ganz bei 60/s](#v-d2-pr2-steil) belegt. Die Bug-Videos zeigen den Vorgang
   verdeckt oder zu klein, Suchen nach „both viewpoints“ treffen Destiny 1 oder 30/s. Dass es eigene Außenanimationen gibt, belegt K5.
 - **Destiny 2, Untertypen im Nachladekatalog** (Automatik/Impuls/Scout/MP, Handkanone/Seitenwaffe): Das Video blendet keine Namen ein. Weg: Ultraclocked-Einzelshowcases
   mit Menübild.
@@ -719,7 +724,7 @@ die Vormessung steht je Zeile als Zweitablesung. YouTube lief nur über den eine
 | <a id="q-kc-v1"></a>V-KC1 | [`CleanResoluteFrogTinyFace`](https://www.twitch.tv/dansilverhound/clip/CleanResoluteFrogTinyFace) | DanSilverhound (Clip von tamp89) \| 02.08.2020 \| Drunkin Casual Raid \| Yeehaw build! \| The Division 2 | 60 (0–1 Doppelbild je Fenster) | retail, Raid, von hinten | Rückenlage; **kein** Wechsel |
 | <a id="q-kc-v2"></a>V-KC2 | [`PrettyImpartialGazelleOpieOP`](https://www.twitch.tv/dansilverhound/clip/PrettyImpartialGazelleOpieOP) | DanSilverhound \| 11.12.2019 \| Inspecting the floors during Raid \| The Division 2 | ≈ 60: `rate.py` zeigt in n 280–480 nur 43,9–45,1 und die Suchsitzung las 44–50/s, doch der kleinste Bildunterschied ist 0,053 (ein echtes Doppelbild, n 6) und die Unterschiede in n 150–480 liegen gleichmäßig bei 0,18–0,66 ohne Doppelbild-Muster (Richter-Stichprobe) – die ruhige Szene drückt die Schätzung | retail, Raid, am Boden | Wiederbeleben, Form am Boden |
 
-- **Messbar, nicht gemessen:** `z0J5M45t_gM` (CARBON PULSAR, 3rd Person Crucible, 60/s, dunkel), `G0strqKKb7I` (luke stewart, Fishing-Glitch, 57–60/s, Figur klein).
+- **Messbar, nicht gemessen:** `z0J5M45t_gM` (CARBON PULSAR, 3rd Person Crucible, 60/s, dunkel), `G0strqKKb7I` (luke stewart, Fishing-Glitch, 57–60/s, Figur klein). Seit 0.47 gemessen ([9](#9-ref-047-prowl--zwei-glitch-clips-bei-60s)).
 - **Nur Form:** `PrettySuperSalmonKevinTurtle` (Twitch, Mitspieler im Sprung, Kamera bewegt), `z_1VAgJLW4w` (Angelpose ohne Waffe), `pZeJQwO3sog` 0–240 s (Regulus-Streuung im
   geladenen Teil nicht belegt; Rest ungeprüft), weitere Twitch-Clips unter 55/s oder im Gedränge.
 - **Verworfen:** Ego ohne Figur (`d5T4qubhzqc`, `N2GiEI4s9nc`, `uTbswZMmK3Y`, No-Gun-Glitches `-wO80OMTcwQ`, `ArnMTQAHrcE`, `pF63NumjKd0`), Destiny 1 bzw. The Division 1
@@ -794,3 +799,59 @@ die Vormessung steht je Zeile als Zweitablesung. YouTube lief nur über den eine
   KC-TB steile Phase n 3318–3336; V-KC1 Revolver und Waffenleiste; V-KC1 Rückenlage n 1340).
 - **Übernommen:** alle Mess- und Sichtzeilen der drei Agenten; im JSON 29 Einträge (Feld `agent` „mk1/mk2/mv1 (0.46 Killcam)“), `examples` gesamt 233; `clips.json` + 5.
   Twitch-Quellen stehen im JSON seit 0.46 mit ihrer Clip-Adresse; der Datentest lässt dafür Twitch-Clip-Adressen zu (YouTube-IDs prüft er jetzt auf 11 Zeichen).
+
+## 9. REF 0.47 „Prowl“ – zwei Glitch-Clips bei 60/s
+
+Auftrag des Nutzers am 29.11.2026: die offenen Punkte weiter abarbeiten. Gemessen sind die zwei Clips, die 0.46 als „messbar, nicht gemessen“ notierte
+([8.1](#81-quellen)); zwei Messagenten (Opus, high) sichteten je einen Clip ganz, der Koordinator prüfte die Kernwerte am Einzelbild. Kein Download, kein neuer Suchlauf.
+**Ergebnis für die offenen Punkte:** keiner der beiden Clips zeigt Hocke, geduckt Gehen, Rutschen, Hochziehen oder Ausweichen; beide Spezialwaffen haben **keine Reserve**
+(Zähler bleibt nach dem Schuss stehen, „NO SPECIAL AMMO“) – **Schrot und Scharfschütze werden auch hier nicht nachgeladen**. Neu sind eine steile Nachladephase mit
+Beginn und Ende bei 60/s, zwei Titan-Lift-Zündungen am Einzelbild und eine Warlock-Sprungform.
+
+### 9.1 Quellen
+
+| Kürzel | ID | Kanal \| Datum \| Titel | echte Rate | Art / Sicht | hier |
+|---|---|---|---|---|---|
+| <a id="q-pr-cp"></a>PR-CP | [`z0J5M45t_gM`](https://www.youtube.com/watch?v=z0J5M45t_gM) | CARBON PULSAR \| 19.03.2022 \| 3RD PERSON Crucible: The glitch I discovered works in PvP too (S16) | 60 (alle Messfenster 0 Doppelbilder; n 1404–1411 ein Standbild, wohl Schnitt, in keiner Zeit) | Glitch (Unterdrückung + Barrikade), **Titan**, Schmelztiegel (Zonen-Modus), dritte Person nutzbar n ≈ 650–1855 | Nachladen am HUD, Kadenz, Lift, Wechsel |
+| <a id="q-pr-ls"></a>PR-LS | [`G0strqKKb7I`](https://www.youtube.com/watch?v=G0strqKKb7I) | luke stewart \| 02.06.2023 \| Third person glitch destiny 2 | 60 in allen Messfenstern (0 Doppelbilder); n 2640–2860 ≈ 44/s, Angeln n 225–1640 ≈ 21/s (nicht verwendet) | Fishing-Glitch, Thronwelt-Sumpf, **vermutlich Warlock** (Robe) [O]; Laufen ab n ≈ 1900, Kampf ab n ≈ 3150 | steile Nachladephase, Wechsel, Sprungform |
+
+Kanal, Datum und Titel stammen aus der Quellenprüfung der Suchsitzung (0.46, `quellen-r4/kandidaten.md`), nicht neu abgefragt. Die Kandidatenliste nannte für PR-CP
+„≈ 4–33 s Titan von hinten“ – bis ≈ 11 s ist die Figur in der Unterdrückungs-Wolke nicht lesbar.
+
+### 9.2 Destiny 2 – Messzeilen
+
+| Vorgang | Quelle, Bilder | Messung |
+|---|---|---|
+| **Primärwaffe leer: letzter Schuss → voll, Titan im Unterdrückungs-Glitch** [M HUD] <a id="v-d2-pr1-nachladen"></a> | PR-CP Zähler 1 → 0 bei n 660, 0 → 37 bei n 761 | **101 Bilder (1,68 s)** ±1. Der Zähler steht n 660–760 durchgehend auf 0 – eine Pause vor der Eingabe ist möglich, daher kein Widerspruch zum Bestand ([51–72](#v-d2-primaer-hud), [KC-JB 65](#v-d2-kc-jb-nachladen), [KC-TB 72](#v-d2-kc-tb-nachladen-leer)). Körper in der Unterdrückungs-Wolke **nicht lesbar** (keine Waffenlage, kein Beginn) · Koordinator: n 659 „1“, n 660 „0“, n 760 „0“, n 761 „37“ am Einzelbild; Spieluhr 4:40 → 4:38 (durchgehend, kein Schnitt) |
+| **Kadenz Primärwaffe (Magazin 37)** [M HUD] <a id="v-d2-pr1-kadenz"></a> | PR-CP 8 → 0: n 630, 631, 635, 639, 643, 648, 652, 656, 660 | Abstände ab n 631: 4/4/4/5/4/4/4 Bilder → **≈ 4,1 Bilder je Schuss (≈ 870/min)**; Typ am Symbol nicht bestimmt |
+| **Titan-Lift: Zündung am Einzelbild, Landung beobachtet** [M Zündung / O Rest] <a id="v-d2-pr1-lift"></a> | PR-CP Fall 1: Knie hoch ab n ≈ 1266–1268, Zündung n 1279, Landung ≈ n 1345–1355; Fall 2: Zündung n 1539, Landung ≈ n 1594–1600 | Zündung = erstes Bild mit weißem Lichtkranz um Beine und Hüfte (n 1278 bzw. 1538 ohne). Kranz ≈ 8–9 Bilder, Funken bis ≈ 13–15 Bilder nach der Zündung. **Absprung → Zündung ≈ 11–13 Bilder** (Fall 1, [O], Kamera folgt, ±3); **Zündung → Landung ≈ 66–76** bzw. **≈ 55–61 Bilder** [O] (Landung im Dunkeln bzw. am Wiederanlaufen erkannt). Im Kranz **Beine gestreckt und eng zusammen** (n 1540–1544), Landung **ohne Abfanghocke** im Schritt. Vergleich [KC-JB: Absprung → Lift 24, Luftzeit 141](#v-d2-kc-jb-lift2), [MD5-JB 32](#v-d2-titan-lift-ablauf) – die Zeiten hängen am Absprung · Koordinator: n 1278/1279 und 1538/1539 am Einzelbild bestätigt |
+| **Waffenwechsel am HUD** [M HUD] / Körper [O] <a id="v-d2-pr1-wechsel"></a> | PR-CP Primär → Scharfschütze n 1093 → 1097; Scharfschütze → zweite Spezialwaffe n 1461 → 1468; Körper n 1452–1498 | Blende **4** bzw. **7 Bilder** (±1; Bestand 3–6). Beim zweiten Wechsel (Figur 60 % H): eine lange dunkle Waffe mit Zielfernrohr liegt n 1452–1460 schräg über der linken Schulter (≈ +55° im Bild), **schlägt zwischen n 1460 und 1462 nach unten um** (≈ −55°, unteres Ende unter Hüfthöhe) und hängt so bis ≈ n 1482. Ob das die abgelegte Scharfschützenwaffe oder eine gezogene ist, ist offen |
+| **Spezialwaffen ohne Reserve** [M HUD] <a id="v-d2-pr1-keine-reserve"></a> | PR-CP Scharfschütze 2 → 1 bei n 1148/1149; zweite Spezialwaffe (Magazin 3) 3 → 2 bei n 1824 | Beide mit Reserve 0: der Zähler bleibt bis zum Wechsel bzw. Tod stehen, **kein Nachladen**. Der Scharfschütze schießt im Lauf (Figur 25 % H, Waffe vor dem Rumpf nicht abgrenzbar) |
+| Feuern und Laufen von hinten [O, Glitch-Zustand] <a id="v-d2-pr1-hinten"></a> | PR-CP n 784–868, 1060–1250, 1500–1640 | Über dem Kopf ragt ein länglicher rot-weißer Gegenstand schräg auf (40–60° im Bild); er liegt bei aktivem Scharfschützen (n 1279) an derselben Stelle → **eher die verstaute Waffe**, keine Anschlaghaltung. Aktive Waffe vor dem Rumpf verdeckt; Laufen und Sprint nicht trennbar. Ein Lichtsaum n 1649–1690 ist **kein** Lift (kein Kranz, Füße am Boden) |
+| **Steile Nachladephase rechts neben dem Kopf – Beginn und Ende bei 60/s** [M Marker, O Form] <a id="v-d2-pr2-steil"></a> | PR-LS Teilnachladen 46 → 50: letzter Schuss n 2869, Körper n 2940 → 2944 → 3045 → 3048, Zähler n 3009 | Kriterien: Beginn = erstes Bild, in dem die Waffe über der rechten Schulter erscheint (**n 2940**, n 2939 ohne); Plateau = erstes senkrechtes Bild **n 2944** bis letztes senkrechtes **n 3045**; n 3046 kippt, **n 3048** Waffe vorn rechts waagrecht. **Plateau 101 Bilder (1,69 s), mit Heben und Senken 108 Bilder (1,80 s)**, ±1. Bildwinkel +67° (n 2960, noch drehend), **+87° (n 2990), +85° (n 3020)**, ±5°. **Der Zähler springt 36 Bilder vor dem Ende des Plateaus** (65 nach seinem Beginn). Die Figur läuft dabei weiter, die Rückenwaffe bleibt schräg. Letzter Schuss → voll **140 Bilder** mit Pause; Körperbeginn → Zähler **69 Bilder** · Koordinator: Zähler n 3008 „46“ / n 3009 „50“; Waffe fehlt n 2938/2939, steht n 2942/2944 und n 3044/3045 senkrecht neben dem Helm, n 3047/3048 vorn |
+| Teilnachladen 11 → 50 [M HUD] / Körper [O] <a id="v-d2-pr2-teil-b"></a> | PR-LS Zähler 12 → 11 bei n 3368, 11 → 50 bei n 3447; Körper n 3378–3489 | **79 Bilder (1,32 s)** ±1, Pause vor der Eingabe möglich. Körper: Beginn in einer roten Wolke verdeckt (n 3378–3393), n 3396–3411 Waffe schräg vorn-oben rechts (+53°, n 3402), n ≈ 3412–3468 **senkrecht rechts neben dem Kopf** (+82°, n 3440), Zähler in dieser Phase ≈ 20 Bilder vor ihrem Ende (±6, Kamera dreht n 3420–3430) |
+| **Kadenz Primärwaffe (Magazin 50)** [M HUD] <a id="v-d2-pr2-kadenz"></a> | PR-LS 50 → 11 in n 3166 → 3368 | **5 Bilder je Schuss (≈ 720/min)** in Feuerstößen, zwei Lücken (9 und 13 Bilder); gleich [KC-TB ≈ 5](#v-d2-kc-tb-kadenz) (dort ebenfalls Magazin 50) |
+| **Waffenwechsel am HUD; Rückenobjekt wechselt ein Bild vor der Blende** [M HUD / O Rücken] <a id="v-d2-pr2-wechsel"></a> | PR-LS Primär → Spezial n 2012 → 2017, zurück n 2114 → 2119; Rückenobjekt n 2010 → 2011 | Blende **5 / 5 Bilder** (±1). Bis n 2010 liegt ein gold-weißes langes Objekt schräg über dem Rücken; **n 2011** steht an derselben Stelle eine türkise Klinge mit dunklem Lauf und Zielfernrohr – sie bleibt über drei weitere Wechsel und beide Nachladungen gleich → **verstaut**. Welche Waffe welches Objekt ist, ist offen (vgl. [KC-TB](#v-d2-kc-tb-ruecken)). Die Spezialwaffe hat 0 Schuss |
+| Lichtstoß an den Beinen, danach hängende Beine (Lesart: Warlock-Sprung) [O, 60/s] <a id="v-d2-pr2-sprung"></a> | PR-LS erstes Bild des Stoßes n ≈ 2148, 2314, 2536, 3010, 3116 (±2) | weißblaue Wolke um Unterschenkel und Robe (2–8 Bilder), danach **Unterschenkel hängend, Robe weht nach unten und hinten**, Figur im Bild höher; zweimal folgt ein Baumstamm, der überquert wird. Form wie das [Warlock-Gleiten in H-KW](aussenansicht.md#a-m-gleiten). **Keine Dauer, keine Höhe** (Kamera folgt, Füße von der Robe verdeckt); Sprung, Gleiten oder Wasserspritzer nicht sicher getrennt |
+| Waffe beim Gehen, Kamera an der Schulter [O, ≈ 44/s] <a id="v-d2-pr2-gehen"></a> | PR-LS n 2680–2850 | dunkle Waffe in der rechten Hand vorn rechts, Bildwinkel ≈ +42° (Projektion, kein Haltungswinkel); Gehen oder Sprint nicht trennbar → kein Sprintwinkel |
+
+### 9.3 Muster (Beobachtung)
+
+1. **Die steile Phase rechts neben dem Kopf hat jetzt eine ganze Länge bei 60/s:** 101 Bilder senkrecht, 108 mit Heben und Senken (PR-LS, ein Warlock vermutlich, Teilnachladen,
+   Figur läuft weiter). Der Zähler springt **mitten in der Phase** (36 Bilder vor ihrem Ende) – in [MD4-JB 9–13 Bilder vor dem Ende](#v-d2-nachladen-steil) (30/s),
+   in [KC-TB 12 Bilder nach der hohen Phase](#v-d2-kc-tb-teil). Wo der Zähler in der Körperbewegung liegt, schwankt also zwischen den Beispielen; „Zähler voll“ ist weder Beginn noch Ende.
+2. **Leer nachladen am HUD 101 Bilder** (PR-CP) liegt über dem Band 51–72 – mit einer möglichen Pause vor der Eingabe. Ohne sichtbaren Körperbeginn ist „letzter Schuss → voll“ nur eine obere Grenze.
+3. **Titan-Lift: Zündung zweimal bildgenau** (Lichtkranz), Absprung → Zündung ≈ 11–13 Bilder [O] – kürzer als in [KC-JB (24)](#v-d2-kc-jb-lift2) und [MD5-JB (32)](#v-d2-titan-lift-ablauf);
+   Beine im Kranz gestreckt geschlossen, Landung ohne Abfanghocke – dieselbe Form wie im Bestand.
+4. **Waffenwechsel-Blende 4–7 Bilder** in vier weiteren Wechseln; am Körper von hinten weiter nicht abgrenzbar. Ein Rückenobjekt kann **beim Wechsel umspringen** (PR-LS n 2011) und
+   danach stehen bleiben – das ist ein verstautes Objekt, keine Ziehbewegung.
+5. **Spezialwaffen ohne Reserve in beiden Clips:** Glitch-Clips zeigen meist Primärwaffen; für Schrot und Scharfschütze von außen braucht es einen Clip mit Spezialmunition.
+
+### 9.4 Prüfung und Zählung
+
+- **Messagenten:** zwei (Opus, high): `mp1/` (PR-CP), `mp2/` (PR-LS) im Arbeitsordner `~/Library/Caches/CubeEscape/reference/aussenansicht/prowl/`.
+- **Nachmessung des Koordinators: 5 Stellen, 5 bestätigt** (PR-CP Zähler n 659/660/760/761 mit Spieluhr; Lift-Zündung n 1278/1279 und 1538/1539; PR-LS Zähler n 3008/3009 und 2869;
+  steile Phase Beginn n 2938–2944 und Ende n 3044–3048).
+- **Übernommen:** 12 Mess- und Sichtzeilen; im JSON 17 Einträge (Feld `agent` „mp1/mp2 (0.47 Prowl)“), `examples` gesamt 250; `clips.json` + 2.
+- **Nicht in den Clips** (beide ganz gesichtet: PR-CP n 0–1957, PR-LS n 0–3509): Hocke, geduckt Gehen, Hocke anderer Klassen, Rutschen, Gleiten mit Dauer, Dreifachsprung, Hochziehen,
+  Ausweichen, Nachladen von Schrot oder Scharfschütze, Waffenwinkel im Sprint.
