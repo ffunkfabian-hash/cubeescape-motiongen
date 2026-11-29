@@ -3,7 +3,7 @@
 ## 0.48.0 „Fieldwork“ – Division 2 aus drei 60/s-Clips: Nachladen in Deckung und Bewegung, Langwaffenwechsel, Fähigkeiten, Leiter
 
 - **Neu:** [repertoire.md › 10](docs/repertoire.md#10-ref-048-fieldwork--division-2-aus-drei-60s-clips) – drei der in 0.43 notierten Division-Kandidaten bei 60/s geladen (Teile) und gesichtet.
-  Nachladen der Langwaffe **in niedriger Deckung fast waagrecht** (0 bis −15°), im Stand steil, im Laufen ≈ +35°; Bewegung bricht das Nachladen nicht ab; erstes **Ende der
+  Nachladen der Langwaffe **in niedriger Deckung fast waagrecht** (−15 bis +5°), im Stand steil, im Laufen ≈ +35°; Bewegung bricht das Nachladen nicht ab; erstes **Ende der
   Nachladebewegung** (Zähler 11 Bilder vor „wieder im Anschlag“); **Wechsel Langwaffe ↔ Langwaffe 37–40 Bilder**; Pistole ziehen: Gewehr erst senkrecht rechts, dann auf dem Rücken;
   Geschütz gesetzt statt geworfen (32 Bilder), Drohne ohne Geste; Leiter 156 Bilder; Hervorkommen aus der Deckung ohne Körperübergang.
 - **Nicht in den Clips:** Granatenwurf, Abseilen, Kriechen, Blindfeuer, Schulterwechsel, Rolle, Halbautomat. Destiny: zwei neue Suchen ohne Treffer für Schrot/Scharfschütze von außen.

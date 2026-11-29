@@ -835,7 +835,7 @@ HUD: ∞ nach 7, Magazinzahl nach 17 Bildern. Die Langwaffe ist dabei vor dem K�
   - **Im geduckten Lauf (DCH, [O]):** rechter Arm vorn in Schulterhöhe, Langwaffe senkrecht am Rücken, ≤ 9 Bilder, Beginn verdeckt ([v-dv-zieh-lauf](repertoire.md#v-dv-zieh-lauf)).
   - **Pistole → Langwaffe im Gehen (FW-MK, 52/s, [O]):** Leiste → Gewehr tief vor dem Körper ≈ 28 Bilder, Weg vom Rücken hinter dem Rucksack verdeckt ([v-dv-fw1-zieh-gewehr](repertoire.md#v-dv-fw1-zieh-gewehr)).
 
-**Ziehen: Gewehr → Pistole im Stand, ohne Anschlag (FW-MK, 55/s im Figurausschnitt, Kamera steht, 0.48, [v-dv-fw1-weg-gewehr](repertoire.md#v-dv-fw1-weg-gewehr)):**
+**Ziehen: Gewehr → Pistole im Stand, ohne Anschlag (FW-MK, Messteil ohne Doppelbild ≈ 60/s, Fenster 54,8/s, Kamera steht, 0.48, [v-dv-fw1-weg-gewehr](repertoire.md#v-dv-fw1-weg-gewehr)):**
 
 | Phase | Bild | Zeit | Körper | Arme / Waffe | Status |
 |---|---|---|---|---|---|
@@ -875,7 +875,7 @@ Keine Phasen – Einzelposen. Sturmgewehr/Gewehr, wo nicht anders genannt; Winke
 | Deckung niedrig, Bereitschaft (Präzisionsgewehr) | steil vor Brust und Gesicht | ≈ +70° | o. M., ein Beispiel | [V01](#an-dv-deckung) |
 | Vault | senkrecht in der rechten Hand | +90° | [O] | [r-dv-hochziehen](repertoire.md#r-dv-hochziehen) |
 | Vault durch ein Fenster (Magazin-Schrot) | **stützende Hand leer**, Langwaffe diagonal über dem Rucksack | – | [O] | [v-dv-fw3-vault](repertoire.md#v-dv-fw3-vault) |
-| Nachladen in niedriger Deckung (Langwaffe) | tief vor der Brust, fast waagrecht | 0 bis −15° | [M Lage] | [v-dv-fw2-nachladen-deckung](repertoire.md#v-dv-fw2-nachladen-deckung), [v-dv-fw3-nachladen-deckung](repertoire.md#v-dv-fw3-nachladen-deckung) |
+| Nachladen in niedriger Deckung (Langwaffe) | tief vor der Brust, fast waagrecht | −15 bis +5° | [M Lage] | [v-dv-fw2-nachladen-deckung](repertoire.md#v-dv-fw2-nachladen-deckung), [v-dv-fw3-nachladen-deckung](repertoire.md#v-dv-fw3-nachladen-deckung) |
 | Nachladen im Laufen (Sturmgewehr) | schräg, Mündung oben links über der linken Schulter | ≈ +35° | [M Lage], ein Beispiel | [v-dv-fw1-nl-lauf](repertoire.md#v-dv-fw1-nl-lauf) |
 | Zielen im Laufen | angelegt | −15 bis −20° | [M] | [a-dv-aim](aussenansicht.md#a-dv-aim) |
 | Rolle, Sprung, Fall, Hochziehen, Seil, Leiter | **keine Waffe in der Hand**, Waffen am Rucksack | – | [M]/[O] | [V03](#an-dv-rolle), [V05](#an-dv-seil) |
@@ -961,7 +961,7 @@ Keine Messzeile mit Bild oder Form – deshalb kein Abschnitt. Gründe und Wege 
    (Bild 63 von ≈ 78), in PR-LS (0.47, 60/s) 36 Bilder vor dem Ende einer 101 Bilder langen senkrechten Phase; in Division ist das Ende der Körperanimation einmal sichtbar: Zähler 11 Bilder vor „wieder im Anschlag“ (FW-NR, 0.48, [V07](#an-dv-nachladen-magazin)). Zeiten „bis HUD“ sind keine Animationsdauern.
 2. **Steil neben dem Kopf** ist die häufigste Nachladeform der Langwaffen beider Spiele von außen ([D11](#an-d2-nachladen-primaer), [V07](#an-dv-nachladen-magazin)). Ausnahmen bei Langwaffen: Gurt-MG
    (waagrecht, [V08](#an-dv-nachladen-gurt)), Röhrenflinte (tief, [V09](#an-dv-nachladen-einzel)), Destiny-Granatwerfer von außen (≈ waagrecht, keine steile Phase sichtbar, [D16](#an-d2-nachladen-werfer))
-   und Division in niedriger Deckung (≈ −30° kniend mit Talenten, [V01](#an-dv-deckung); seit 0.48 in zwei Clips fast waagrecht, 0 bis −15°, [V07](#an-dv-nachladen-magazin)). Seitenwaffen in Division: im Stand steil, in der Deckung waagrecht oder tief ([V10](#an-dv-nachladen-seitenwaffe)).
+   und Division in niedriger Deckung (≈ −30° kniend mit Talenten, [V01](#an-dv-deckung); seit 0.48 in zwei Clips fast waagrecht, −15 bis +5°, [V07](#an-dv-nachladen-magazin)). Seitenwaffen in Division: im Stand steil, in der Deckung waagrecht oder tief ([V10](#an-dv-nachladen-seitenwaffe)).
 3. **Kurze Übergänge beim Rutschen und beim Ducken des Warlocks:** Rutschen 3 + 25 + 5 Bilder ([D03](#an-d2-rutschen)); Ducken ohne Glitch hinunter und hinauf je 12–13 Bilder, im Glitch hinunter 9–11, hinauf über den Schwertschlag 5 Bilder ([D01](#an-d2-ducken)) – wie lange die Hocke gehalten wird, entscheidet der Spieler. Gegenbeispiel: das Titan-Aufstehen im Schritt dauert ≈ 20 Bilder (0,33 s, [O] 30/s).
 4. **Landungen aus dem Lauf ohne Hocke, nach Angriff oder großer Höhe mit Hocke:** Titan 4–7 Bilder bis Laufschritt ([D04](#an-d2-landung)), Lift ohne Abfanghocke ([D06](#an-d2-titan-lift)); Hocke nach
    Luftangriff 8 Bilder ([D05](#an-d2-jaeger-schwertsprung)), Division Mauer +18 bzw. Rolle +48 ([V04](#an-dv-hindernis)).

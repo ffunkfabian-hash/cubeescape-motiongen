@@ -7280,7 +7280,7 @@
    "source_url": "https://www.youtube.com/watch?v=bq3zuO7ZN1A",
    "channel": "MKIceAndFire",
    "upload_date": "2019-03-11",
-   "fps_real": 54.8,
+   "fps_real": 59.9,
    "timestamp": 630.35,
    "frames": {
     "file": "bq3zuO7ZN1A_0-900",
@@ -7300,7 +7300,7 @@
    "duration_s": 0.27,
    "pose": "Gewehr senkrecht an der rechten Seite (≈ −90°), dann senkrecht auf dem Rücken hinter der linken Schulter, Mündung oben; Pistole hängend rechts",
    "kh": null,
-   "notes": "±2; Kamera steht; leere Hand nicht sichtbar (≤ 2 Bilder); bis Ruhe ≈ 30 Bilder; Rate im Figurausschnitt, 0 Doppelbilder n 37779–37812",
+   "notes": "±2; Kamera steht; leere Hand nicht sichtbar (≤ 2 Bilder); bis Ruhe ≈ 30 Bilder; Rate im Figurausschnitt, 0 Doppelbilder n 37779–37812; Rate: Messteil n 37779–37812 ohne Doppelbild im Figurausschnitt, Fenster n 37770–37840 54,8/s",
    "agent": "fw1 (0.48 Fieldwork)"
   },
   {
@@ -8534,7 +8534,7 @@
  "open": [
   "Destiny 2: Hocke ohne Glitch seit 0.46 an einem Warlock-Gegner gemessen (0,62 KH, 12–13 Bilder je Richtung, Trials-Todeskamera); offen: geduckt Gehen bei 60/s (nur Titan [O] 30/s), Hocke anderer Klassen ohne Glitch, Klassensprünge ohne Glitch (Titan-Lift [O] in Glitch-Clips, 0.46 auch bei 60/s), Gleiten und Dreifachsprung, Hochziehen, Ausweichen, Sprintwinkel der Waffe; 0.47: `z0J5M45t_gM` und `G0strqKKb7I` ganz gesichtet, keiner dieser Zustände (nur Titan-Lift: Zündung [M], Lift [O], und Warlock-Sprungform [O] im Glitch)",
   "Destiny 2: Nachladen von außen am Körper je Typ (0.46: Primärwaffe steil rechts neben dem Kopf einmal [O], im Fishing-Glitch KC-JB keine steile Phase, 0.47 im Fishing-Glitch PR-LS ganz); Schrot und Scharfschütze auch am HUD nicht gefunden (0.47: Spezialwaffen in beiden Glitch-Clips ohne Reserve; steile Phase der Primärwaffe einmal ganz bei 60/s, 101 Bilder) (Runde 3: Power-Waffe Magazin 3 nur am Symbol, Typ offen); Untertypen im Nachladekatalog",
-  "The Division 2: Weg der Langwaffe beim Wechsel Langwaffe ↔ Langwaffe (0.48: Zeit 37–40 Bilder ab Leiste [M], Weg und leere Hand nur [O]), Wirkung des Holster-Talents, Streuung beim Regulus (60/88), Namen der 13 Seitenwaffen-Showcase-Vorgänge (30/s); halbautomatisches Präzisionsgewehr von außen; Ende der Nachladeanimation in Deckung (0.48: im Stand einmal sichtbar); Nachladen in hoher Deckung, Sprint, Vault, Rolle (0.48: niedrige Deckung, Deckungswechsel, Laufen, Schild gemessen)",
+  "The Division 2: Weg der Langwaffe beim Ziehen aus dem Anschlag und vom Rücken (0.48: Pistole → Langwaffe nur [O]) und beim Wechsel Langwaffe ↔ Langwaffe (0.48: Zeit 37–40 Bilder ab Leiste [M], Weg und leere Hand nur [O]), Wirkung des Holster-Talents, Streuung beim Regulus (60/88), Namen der 13 Seitenwaffen-Showcase-Vorgänge (30/s); halbautomatisches Präzisionsgewehr von außen; Ende der Nachladeanimation in Deckung (0.48: im Stand einmal sichtbar); Nachladen in hoher Deckung, Sprint, Vault, Rolle (0.48: niedrige Deckung, Deckungswechsel, Laufen, Schild gemessen)",
   "The Division 2: Abseilen, Kriechen, Wiederbeleben durch einen knienden Mitspieler (0.46: ohne knienden Helfer 391 Bilder bei 60/s; 0.48: Prolog-Skript nur [O]), Granatenwurf, Blindfeuer, Schulterwechsel bei 60/s (seit 0.48 gemessen: Leiter 156 Bilder, Geschütz 32 Bilder, Drohne ohne Geste [O]; Seil seit 0.44); Sprint gegen Laufen",
   "Normaltempo der Showcases außer nis07-5BXuo nicht über eine Uhr belegt"
  ]

@@ -2724,7 +2724,7 @@
             {
               "Körperpose": "Nachladen in niedriger Deckung (Langwaffe)",
               "Haltung": "tief vor der Brust, fast waagrecht",
-              "Winkel": "0 bis −15°",
+              "Winkel": "−15 bis +5°",
               "Status": "[M Lage]",
               "Messzeile": "v-dv-fw2-nachladen-deckung, v-dv-fw3-nachladen-deckung"
             },
