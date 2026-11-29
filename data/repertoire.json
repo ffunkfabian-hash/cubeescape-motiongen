@@ -6805,7 +6805,7 @@
    "pose": null,
    "kh": null,
    "notes": "Zähler 0 von n 660 bis 760 – Pause vor der Eingabe möglich; Körper in der Unterdrückungs-Wolke nicht lesbar; 0 Doppelbilder n 620–800",
-   "agent": "mp1/mp1/mp2 (0.47 Prowl)"
+   "agent": "mp1 (0.47 Prowl)"
   },
   {
    "game": "Destiny 2",
@@ -6837,7 +6837,7 @@
    "pose": null,
    "kh": null,
    "notes": "8 → 0 in 29 Bildern = 4,14 Bilder je Schuss (≈ 870/min); Einschätzung MP 900/min",
-   "agent": "mp1/mp1/mp2 (0.47 Prowl)"
+   "agent": "mp1 (0.47 Prowl)"
   },
   {
    "game": "Destiny 2",
@@ -6864,7 +6864,7 @@
    "pose": "Gegenstand 40–60° im Bild über dem Oberkörper, Figur geht weg",
    "kh": null,
    "notes": "aktive oder verstaute Waffe nicht trennbar; derselbe rot-weiße Gegenstand bei aktivem Scharfschützen (n 1279) → eher verstaut",
-   "agent": "mp1/mp1/mp2 (0.47 Prowl)"
+   "agent": "mp1 (0.47 Prowl)"
   },
   {
    "game": "Destiny 2",
@@ -6899,7 +6899,7 @@
    "pose": "Laufsprung, im Kranz Beine gestreckt",
    "kh": null,
    "notes": "Zündung [M] (n 1278 ohne, n 1279 mit Lichtkranz); Absprung → Zündung ≈ 11–13 Bilder [O]; Landung im Dunkeln [O]",
-   "agent": "mp1/mp1/mp2 (0.47 Prowl)"
+   "agent": "mp1 (0.47 Prowl)"
   },
   {
    "game": "Destiny 2",
@@ -6930,7 +6930,7 @@
    "pose": "Beine gestreckt, eng zusammen; Landung ohne Abfanghocke",
    "kh": null,
    "notes": "Zündung [M] (n 1538 ohne Kranz); Absprung im Dunkeln nicht lesbar",
-   "agent": "mp1/mp1/mp2 (0.47 Prowl)"
+   "agent": "mp1 (0.47 Prowl)"
   },
   {
    "game": "Destiny 2",
@@ -6956,7 +6956,7 @@
    "pose": null,
    "kh": null,
    "notes": "Blende ±1; Körper nicht abgrenzbar",
-   "agent": "mp1/mp1/mp2 (0.47 Prowl)"
+   "agent": "mp1 (0.47 Prowl)"
   },
   {
    "game": "Destiny 2",
@@ -6992,7 +6992,7 @@
    "pose": "lange Waffe über der linken Schulter ≈ +55° im Bild, schlägt n 1460→1462 nach unten um (≈ −55°)",
    "kh": null,
    "notes": "HUD [M], Körper [O]; ob abgelegte oder gezogene Waffe, offen",
-   "agent": "mp1/mp1/mp2 (0.47 Prowl)"
+   "agent": "mp1 (0.47 Prowl)"
   },
   {
    "game": "Destiny 2",
@@ -7017,7 +7017,7 @@
    "pose": null,
    "kh": null,
    "notes": "Zähler 2 → 1 [M HUD]; Körper 25 % H, Waffe nicht abgrenzbar [O]",
-   "agent": "mp1/mp1/mp2 (0.47 Prowl)"
+   "agent": "mp1 (0.47 Prowl)"
   },
   {
    "game": "Destiny 2",
@@ -7043,7 +7043,7 @@
    "pose": null,
    "kh": null,
    "notes": "mit Pause; Körperbeginn n 2940 → Zähler 69 Bilder (1,15 s); 0 Doppelbilder n 2840–3060",
-   "agent": "mp1/mp2 (0.47 Prowl)"
+   "agent": "mp2 (0.47 Prowl)"
   },
   {
    "game": "Destiny 2",
@@ -7074,7 +7074,7 @@
    "pose": "Waffe senkrecht rechts neben dem Kopf: +67° (n 2960), +87° (n 2990), +85° (n 3020) im Bild, ±5°",
    "kh": null,
    "notes": "M = Marker am Einzelbild, Form O; Plateau n 2944–3045, mit Heben/Senken 108 Bilder; Zähler n 3009 = 36 Bilder vor Plateau-Ende; Figur läuft weiter",
-   "agent": "mp1/mp2 (0.47 Prowl)"
+   "agent": "mp2 (0.47 Prowl)"
   },
   {
    "game": "Destiny 2",
@@ -7099,7 +7099,7 @@
    "pose": null,
    "kh": null,
    "notes": "Pause vor der Eingabe möglich; 0 Doppelbilder n 3360–3509",
-   "agent": "mp1/mp2 (0.47 Prowl)"
+   "agent": "mp2 (0.47 Prowl)"
   },
   {
    "game": "Destiny 2",
@@ -7126,7 +7126,7 @@
    "pose": "n 3396–3411 schräg vorn-oben +53°, n ≈ 3412–3468 senkrecht rechts neben dem Kopf +82°",
    "kh": null,
    "notes": "Beginn verdeckt (Kamera in roter Wolke n 3378–3393), Kamera dreht n 3420–3430; Zähler ≈ 20 Bilder vor Ende der steilen Phase (±6)",
-   "agent": "mp1/mp2 (0.47 Prowl)"
+   "agent": "mp2 (0.47 Prowl)"
   },
   {
    "game": "Destiny 2",
@@ -7155,7 +7155,7 @@
    "pose": null,
    "kh": null,
    "notes": "5 Bilder je Schuss (≈ 720/min), 39 Schüsse 50 → 11 in 202 Bildern mit Lücken 9 und 13 Bildern",
-   "agent": "mp1/mp2 (0.47 Prowl)"
+   "agent": "mp2 (0.47 Prowl)"
   },
   {
    "game": "Destiny 2",
@@ -7182,7 +7182,7 @@
    "pose": null,
    "kh": null,
    "notes": "5 / 5 Bilder; Rückenobjekt wechselt n 2010 → 2011, ein Bild vor der Blende",
-   "agent": "mp1/mp2 (0.47 Prowl)"
+   "agent": "mp2 (0.47 Prowl)"
   },
   {
    "game": "Destiny 2",
@@ -7211,7 +7211,7 @@
    "pose": "schräg über dem Rücken, oberes Ende über der rechten Schulter",
    "kh": null,
    "notes": "verstaut: unverändert über drei weitere Wechsel und beide Nachladungen; welche Waffe welches Objekt ist, offen",
-   "agent": "mp1/mp2 (0.47 Prowl)"
+   "agent": "mp2 (0.47 Prowl)"
   },
   {
    "game": "Destiny 2",
@@ -7239,7 +7239,7 @@
    "pose": "Unterschenkel hängend, Robe weht nach unten/hinten; zweimal über einen Baumstamm",
    "kh": null,
    "notes": "keine Dauer/Höhe: Kamera folgt, Füße verdeckt, Landung nicht abgrenzbar; Sprung/Gleiten/Spritzer nicht sicher getrennt",
-   "agent": "mp1/mp2 (0.47 Prowl)"
+   "agent": "mp2 (0.47 Prowl)"
   },
   {
    "game": "Destiny 2",
@@ -7265,7 +7265,7 @@
    "pose": "rechte Hand vorn rechts, Bildwinkel ≈ +42–43° (Projektion)",
    "kh": null,
    "notes": "Doppelbilder (≈ 44/s); Sprint/Gehen nicht trennbar",
-   "agent": "mp1/mp2 (0.47 Prowl)"
+   "agent": "mp2 (0.47 Prowl)"
   }
  ],
  "player_voices": [
@@ -7780,8 +7780,8 @@
   }
  ],
  "open": [
-  "Destiny 2: Hocke ohne Glitch seit 0.46 an einem Warlock-Gegner gemessen (0,62 KH, 12–13 Bilder je Richtung, Trials-Todeskamera); offen: geduckt Gehen bei 60/s (nur Titan [O] 30/s), Hocke anderer Klassen ohne Glitch, Klassensprünge ohne Glitch (Titan-Lift [O] in Glitch-Clips, 0.46 auch bei 60/s), Gleiten und Dreifachsprung, Hochziehen, Ausweichen, Sprintwinkel der Waffe; 0.47: `z0J5M45t_gM` und `G0strqKKb7I` ganz gesichtet, keiner dieser Zustände (nur Titan-Lift-Zündung [M] und Warlock-Sprungform [O] im Glitch)",
-  "Destiny 2: Nachladen von außen am Körper je Typ (0.46: Primärwaffe steil rechts neben dem Kopf einmal [O], im Fishing-Glitch keine steile Phase); Schrot und Scharfschütze auch am HUD nicht gefunden (0.47: Spezialwaffen in beiden Glitch-Clips ohne Reserve; steile Phase der Primärwaffe einmal ganz bei 60/s, 101 Bilder) (Runde 3: Power-Waffe Magazin 3 nur am Symbol, Typ offen); Untertypen im Nachladekatalog",
+  "Destiny 2: Hocke ohne Glitch seit 0.46 an einem Warlock-Gegner gemessen (0,62 KH, 12–13 Bilder je Richtung, Trials-Todeskamera); offen: geduckt Gehen bei 60/s (nur Titan [O] 30/s), Hocke anderer Klassen ohne Glitch, Klassensprünge ohne Glitch (Titan-Lift [O] in Glitch-Clips, 0.46 auch bei 60/s), Gleiten und Dreifachsprung, Hochziehen, Ausweichen, Sprintwinkel der Waffe; 0.47: `z0J5M45t_gM` und `G0strqKKb7I` ganz gesichtet, keiner dieser Zustände (nur Titan-Lift: Zündung [M], Lift [O], und Warlock-Sprungform [O] im Glitch)",
+  "Destiny 2: Nachladen von außen am Körper je Typ (0.46: Primärwaffe steil rechts neben dem Kopf einmal [O], im Fishing-Glitch KC-JB keine steile Phase, 0.47 im Fishing-Glitch PR-LS ganz); Schrot und Scharfschütze auch am HUD nicht gefunden (0.47: Spezialwaffen in beiden Glitch-Clips ohne Reserve; steile Phase der Primärwaffe einmal ganz bei 60/s, 101 Bilder) (Runde 3: Power-Waffe Magazin 3 nur am Symbol, Typ offen); Untertypen im Nachladekatalog",
   "The Division 2: Weg der Langwaffe beim Ziehen und beim Wechsel Langwaffe ↔ Langwaffe (0.46: Kandidat war eine Kameradrehung), Wirkung des Holster-Talents, Streuung beim Regulus (60/88), Namen der 13 Seitenwaffen-Showcase-Vorgänge (30/s); halbautomatisches Präzisionsgewehr von außen; Ende der Nachladeanimation; Nachladen in Deckung/Bewegung je Klasse außer Pistole",
   "The Division 2: Leiter, Abseilen, Kriechen, Wiederbeleben durch einen knienden Mitspieler (0.46: ohne knienden Helfer 391 Bilder bei 60/s), Granate/Fähigkeit, Blindfeuer bei 60/s (Seil klettern seit 0.44 gemessen); Sprint gegen Laufen",
   "Normaltempo der Showcases außer nis07-5BXuo nicht über eine Uhr belegt"

@@ -200,7 +200,7 @@ Absprung → Landung **≈ 104 Bilder (1,73 s)** bzw. **≈ 160 Bilder (≈ 2,7 
 - **Bei 60/s (0.46, Glitch, [O]):** Absprung → Lift **24 Bilder**, Luftzeit **141 Bilder (2,35 s)**, Landung ohne Abfanghocke direkt im Schritt ([v-d2-kc-jb-lift2](repertoire.md#v-d2-kc-jb-lift2));
   ein Lift mit Dauerfeuer, Zündung → Landung ≈ 91 Bilder, die Arme bleiben vorn ([v-d2-kc-jb-lift1](repertoire.md#v-d2-kc-jb-lift1)). Marker sind Leuchten und Schatten, nicht der Körper.
 - **0.47, Zündung am Einzelbild (Glitch, PR-CP):** erstes Bild mit Lichtkranz um Beine und Hüfte n 1279 bzw. n 1539 [M]; Absprung → Zündung ≈ 11–13 Bilder,
-  Zündung → Landung ≈ 66–76 bzw. ≈ 55–61 Bilder [O]; Beine im Kranz gestreckt geschlossen, Landung ohne Abfanghocke ([v-d2-pr1-lift](repertoire.md#v-d2-pr1-lift)).
+  Zündung → Landung ≈ 66–76 bzw. ≈ 55–61 Bilder [O]; Beine im Kranz gestreckt geschlossen, Landung ohne Abfanghocke (Fall 2; Fall 1 landet im Dunkeln) ([v-d2-pr1-lift](repertoire.md#v-d2-pr1-lift)).
 - **Lücken:** Gipfelhöhe und -zeit (die Kamera folgt), Armhaltung im Lift über „vorn“ hinaus, Körperzeiten bei 60/s außerhalb eines Glitches.
 
 <a id="an-d2-warlock-gleiten"></a>
@@ -217,8 +217,8 @@ Quelle H-KW (56–60/s, Glitch, Figur 8–10 % H im Gegenlicht), D-JV (57,8/s, G
 - **Schlüsselpose:** hängende Unterschenkel bei angezogenen Knien.
 - **Kurvenverlauf:** nicht gemessen.
 - **Varianten:** In MD4-JB lädt ein Warlock mit gebauschter Robe nach, vermutlich im Sprung oder Gleiten ([v-d2-nachladen-steil](repertoire.md#v-d2-nachladen-steil), [O] 30/s).
-  0.47 bei 60/s (Glitch, vermutlich Warlock): weißblauer Lichtstoß an den Beinen (2–8 Bilder), danach hängende Unterschenkel, Robe weht nach unten und hinten; fünf Fälle, keine Dauer
-  ([v-d2-pr2-sprung](repertoire.md#v-d2-pr2-sprung), [O]).
+  0.47 bei 60/s (Glitch, vermutlich Warlock): weißblauer Lichtstoß an den Beinen (2–8 Bilder), danach hängende Unterschenkel, Robe weht nach unten und hinten; fünf Fälle, keine Dauer;
+  Sprung, Gleiten oder Wasserspritzer nicht sicher getrennt ([v-d2-pr2-sprung](repertoire.md#v-d2-pr2-sprung), [O]).
 - **Lücken:** Absprung, Gleitdauer und Sinkrate (bei D-JV sind Absprung und Landung nicht getrennt), Robe gegen Beine (die Robe verdeckt die Beine), was der rechte Arm hält.
 
 <a id="an-d2-super"></a>
@@ -302,13 +302,14 @@ Ego: MP und Gewehre **1,77–3,35 s** (Median 2,39, 18 Abschnitte) bis ruhig; au
 |---|---|---|---|---|---|
 | 1 Heben | 0 → 4 (n 2940 → 2944) | 0,00–0,07 s | läuft weiter | Waffe erscheint über der rechten Schulter und dreht nach oben | [M] Marker |
 | 2 Senkrecht | 4 → 105 (n 2944 → 3045) | 0,07–1,75 s | läuft weiter | **senkrecht rechts neben dem Kopf, +85 bis +87°**; Zähler voll bei n 3009 (Bild 69) | [M] Marker, [O] Form |
-| 3 Senken | 105 → 108 (n 3045 → 3048) | 1,75–1,80 s | – | kippt nach vorn, Bild 108 vorn rechts waagrecht | [M] Marker |
+| 3 Senken | 105 → 108 (n 3045 → 3048) | 1,75–1,80 s | – | kippt nach vorn, ab Bild 108 vorn rechts (verkürzt, Lesart waagrecht) | [M] Marker, [O] Form |
 
 - **Ego-Grundform (Kastenmagazin von unten):** Mündung steil hoch nach rechts, altes Magazin fällt, linke Hand bringt das neue von unten; 2,18 / 2,33 s (Ende groß / ruhig),
   Spanne 1,77–2,50 ([r-gewehr](repertoire.md#r-gewehr), WD-NIS n 7145 → 7285). Andere Bauformen: Rundtrommel 3,08 / 3,35 s ([r-trommel](repertoire.md#r-trommel)), Batterie im Seitenschacht 2,50 / 2,93 s ([r-batterie](repertoire.md#r-batterie)).
 - **Schlüsselpose:** die Langwaffe **steil neben dem Kopf** – H-CT senkrecht, H-CC ≈ 65–70° **links** neben dem Kopf bei n 5106–5126 (Bild 13–33 nach dem letzten Schuss n 5093),
-  MD4-JB ≈ +75 bis +85° **rechts** neben dem Kopf, KC-TB ≈ +85 bis +90° rechts ([v-d2-kc-tb-steil](repertoire.md#v-d2-kc-tb-steil), [O], erstes steiles Bild 25 Bilder nach dem letzten Schuss).
-  Im Fishing-Glitch ist keine steile Phase zu sehen ([v-d2-kc-jb-nachladen-koerper](repertoire.md#v-d2-kc-jb-nachladen-koerper)).
+  MD4-JB ≈ +75 bis +85° **rechts** neben dem Kopf, KC-TB ≈ +85 bis +90° rechts ([v-d2-kc-tb-steil](repertoire.md#v-d2-kc-tb-steil), [O], erstes steiles Bild 25 Bilder nach dem letzten Schuss),
+  PR-LS +85 bis +87° rechts (Tabelle oben). Im Fishing-Glitch von KC-JB (Titan) ist keine steile Phase zu sehen ([v-d2-kc-jb-nachladen-koerper](repertoire.md#v-d2-kc-jb-nachladen-koerper)),
+  im Fishing-Glitch von PR-LS (vermutlich Warlock) ganz – ob Klasse, Waffe oder Verdeckung den Unterschied macht, ist offen.
 - **HUD am Körper vorbei:** H-CC letzter Schuss → Zähler voll **60–61 Bilder** (n 218 → 279, n 5093 → 5153), die Figur läuft dabei weiter; H-CT 72 Bilder (n 8341 → 8413);
   MD3-IG 59, MD3-LA 51 Bilder; Scout (Night Watch) 68 Bilder ([a-h-scout-nachladen](aussenansicht.md#a-h-scout-nachladen)). In MD4-JB springt der Zähler **9–13 Bilder vor dem Ende** der steilen Phase
   (≈ 1,23 bzw. 0,87 s steil) – „Zähler voll“ ist nicht das Ende der Körperanimation. 0.46: KC-JB **65**, KC-TB **72 Bilder** ([v-d2-kc-jb-nachladen](repertoire.md#v-d2-kc-jb-nachladen),
