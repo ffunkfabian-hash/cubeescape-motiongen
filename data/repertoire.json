@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "version": "0.47.0",
- "name": "Prowl",
+ "version": "0.48.0",
+ "name": "Fieldwork",
  "date": "2026-11-29",
  "doc": "docs/repertoire.md",
  "consumer": [
@@ -7266,6 +7266,758 @@
    "kh": null,
    "notes": "Doppelbilder (≈ 44/s); Sprint/Gehen nicht trennbar",
    "agent": "mp2 (0.47 Prowl)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Wechsel Langwaffe → Pistole im Stand (Weg der Langwaffe)",
+   "category": "draw",
+   "body_pose": "Stand",
+   "class_or_weapon": "Sturmgewehr (Name nicht eingeblendet) → Startpistole",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "bq3zuO7ZN1A",
+   "source_url": "https://www.youtube.com/watch?v=bq3zuO7ZN1A",
+   "channel": "MKIceAndFire",
+   "upload_date": "2019-03-11",
+   "fps_real": 54.8,
+   "timestamp": 630.35,
+   "frames": {
+    "file": "bq3zuO7ZN1A_0-900",
+    "start": 37783,
+    "slot_bar": 37786,
+    "rifle_vertical_right": [
+     37788,
+     37796
+    ],
+    "rifle_on_back_pistol_in_hand": [
+     37797,
+     37799
+    ],
+    "rest": 37813
+   },
+   "duration_frames": 16,
+   "duration_s": 0.27,
+   "pose": "Gewehr senkrecht an der rechten Seite (≈ −90°), dann senkrecht auf dem Rücken hinter der linken Schulter, Mündung oben; Pistole hängend rechts",
+   "kh": null,
+   "notes": "±2; Kamera steht; leere Hand nicht sichtbar (≤ 2 Bilder); bis Ruhe ≈ 30 Bilder; Rate im Figurausschnitt, 0 Doppelbilder n 37779–37812",
+   "agent": "fw1 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Wechsel Pistole → Langwaffe im Gehen",
+   "category": "draw",
+   "body_pose": "Gehen",
+   "class_or_weapon": "Startpistole → Sturmgewehr",
+   "view": "outside",
+   "capture": "retail",
+   "status": "O",
+   "source_id": "bq3zuO7ZN1A",
+   "source_url": "https://www.youtube.com/watch?v=bq3zuO7ZN1A",
+   "channel": "MKIceAndFire",
+   "upload_date": "2019-03-11",
+   "fps_real": 51.6,
+   "timestamp": 634.0,
+   "frames": {
+    "file": "bq3zuO7ZN1A_0-900",
+    "slot_bar": 38002,
+    "camera_turn": 38024,
+    "rifle_low_front": 38030
+   },
+   "duration_frames": 28,
+   "duration_s": 0.47,
+   "pose": "Weg vom Rücken hinter dem Rucksack verdeckt; danach Gewehr tief vor dem Körper, Mündung unten rechts",
+   "kh": null,
+   "notes": "Ende in einer Kameradrehung; nur Größenordnung",
+   "agent": "fw1 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Nachladen beim Wechsel in die Deckung",
+   "category": "reload",
+   "body_pose": "Deckung zu Deckung, dann Hocke in Deckung",
+   "class_or_weapon": "Sturmgewehr, Magazin 30 (Name nicht eingeblendet)",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "bq3zuO7ZN1A",
+   "source_url": "https://www.youtube.com/watch?v=bq3zuO7ZN1A",
+   "channel": "MKIceAndFire",
+   "upload_date": "2019-03-11",
+   "fps_real": 59.9,
+   "timestamp": 212.46,
+   "frames": {
+    "file": "bq3zuO7ZN1A_0-900",
+    "last_shot": 12695,
+    "start": 12735,
+    "steep": 12745,
+    "in_cover": 12757,
+    "reserve": 12806,
+    "magazine": 12810,
+    "aim_up": 12814
+   },
+   "duration_frames": 75,
+   "duration_s": 1.25,
+   "pose": "steil vor der rechten Schulter ≈ +70° im geduckten Lauf, ≈ +40–45° beim Einrasten, in der Hocke verdeckt",
+   "kh": null,
+   "notes": "Start ±3 (fällt mit der Deckungsbewegung zusammen); letzter Schuss → Magazin 115; Körper spätestens 4 Bilder nach der Füllung wieder im Anschlag (Eingabe)",
+   "agent": "fw1 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Nachladen im Stand, fortgesetzt beim Wechsel in die Deckung",
+   "category": "reload",
+   "body_pose": "Stand, dann Deckung",
+   "class_or_weapon": "Sturmgewehr, Magazin 30 (gleiche Waffe wie R1)",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "bq3zuO7ZN1A",
+   "source_url": "https://www.youtube.com/watch?v=bq3zuO7ZN1A",
+   "channel": "MKIceAndFire",
+   "upload_date": "2019-03-11",
+   "fps_real": 59.9,
+   "timestamp": 226.68,
+   "frames": {
+    "file": "bq3zuO7ZN1A_0-900",
+    "last_shot": 13566,
+    "start": 13587,
+    "vertical": [
+     13594,
+     13640
+    ],
+    "cover_move": [
+     13640,
+     13658
+    ],
+    "hud": 13673,
+    "digits_bright": 13694
+   },
+   "duration_frames": 86,
+   "duration_s": 1.43,
+   "pose": "fast senkrecht ≈ +85° rechts neben dem Kopf; in der Deckung nach vorn auf ≈ +30° bis waagrecht",
+   "kh": null,
+   "notes": "±2; Bewegung bricht das Nachladen nicht ab; Reserve und Magazin im selben Bild; Ziffern hell +20",
+   "agent": "fw1 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Nachladen im Laufen (Teilnachladen, 2 Schuss)",
+   "category": "reload",
+   "body_pose": "Laufen",
+   "class_or_weapon": "Sturmgewehr, Magazin 30",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "bq3zuO7ZN1A",
+   "source_url": "https://www.youtube.com/watch?v=bq3zuO7ZN1A",
+   "channel": "MKIceAndFire",
+   "upload_date": "2019-03-11",
+   "fps_real": 59.5,
+   "timestamp": 245.28,
+   "frames": {
+    "file": "bq3zuO7ZN1A_0-900",
+    "start": 14702,
+    "pose_example": 14760,
+    "reserve": 14809,
+    "magazine": 14810
+   },
+   "duration_frames": 108,
+   "duration_s": 1.8,
+   "pose": "schräg ≈ +35° (Projektion von hinten), Mündung oben links; danach ≈ waagrecht links vor dem Körper",
+   "kh": null,
+   "notes": "±1; Start = Zähler 02 → 00 beim Verlassen des Anschlags; Körperende verdeckt",
+   "agent": "fw1 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Hervorkommen zum Zielen aus niedriger Deckung",
+   "category": "cover",
+   "body_pose": "Hocke in Deckung → Anschlag über Deckung",
+   "class_or_weapon": "Sturmgewehr",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "bq3zuO7ZN1A",
+   "source_url": "https://www.youtube.com/watch?v=bq3zuO7ZN1A",
+   "channel": "MKIceAndFire",
+   "upload_date": "2019-03-11",
+   "fps_real": 59.9,
+   "timestamp": 213.78,
+   "frames": {
+    "file": "bq3zuO7ZN1A_0-900",
+    "crouched_last": 12813,
+    "aimed": 12814,
+    "camera_settled": 12819
+   },
+   "duration_frames": [
+    1,
+    3
+   ],
+   "duration_s": null,
+   "pose": "kein Körperübergang sichtbar: Schnitt/Mischung zusammen mit dem Kamerawechsel",
+   "kh": null,
+   "notes": "Marker [M], Form [O]",
+   "agent": "fw1 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Kniender Helfer am verletzten Agenten (Skript)",
+   "category": "stance",
+   "body_pose": "tiefe Hocke/kniend",
+   "class_or_weapon": "Langwaffen am Rucksack",
+   "view": "outside",
+   "capture": "retail",
+   "status": "O",
+   "source_id": "bq3zuO7ZN1A",
+   "source_url": "https://www.youtube.com/watch?v=bq3zuO7ZN1A",
+   "channel": "MKIceAndFire",
+   "upload_date": "2019-03-11",
+   "fps_real": 59.5,
+   "timestamp": 251.45,
+   "frames": {
+    "file": "bq3zuO7ZN1A_0-900",
+    "ring_on": [
+     15064,
+     15072
+    ],
+    "kneeling": [
+     15104,
+     15256
+    ],
+    "upright": [
+     15264,
+     15272
+    ],
+    "fade": 15280
+   },
+   "duration_frames": [
+    192,
+    208
+   ],
+   "duration_s": 3.3,
+   "pose": "tief neben dem Liegenden, Hände verdeckt",
+   "kh": null,
+   "notes": "Lesart Wiederbeleben unsicher (Ring evtl. Ausblutring); Prolog-Skript",
+   "agent": "fw1 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Pistole nach dem Ziehen im Stand",
+   "category": "hold_pose",
+   "body_pose": "Stand",
+   "class_or_weapon": "Startpistole",
+   "view": "outside",
+   "capture": "retail",
+   "status": "O",
+   "source_id": "bq3zuO7ZN1A",
+   "source_url": "https://www.youtube.com/watch?v=bq3zuO7ZN1A",
+   "channel": "MKIceAndFire",
+   "upload_date": "2019-03-11",
+   "fps_real": 54.8,
+   "timestamp": 630.64,
+   "frames": {
+    "file": "bq3zuO7ZN1A_0-900",
+    "examples": [
+     37800,
+     37812,
+     37870
+    ]
+   },
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "senkrecht hängend in der rechten Hand an der Hüfte ≈ −90°; Langwaffe senkrecht hinter der linken Schulter, Mündung oben",
+   "kh": null,
+   "notes": "bestätigt Bestand V-TB/MV-NB",
+   "agent": "fw1 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Nachladen Langwaffe im Stand im Anschlag, Ende der Körperanimation",
+   "category": "reload",
+   "body_pose": "Stand, im Anschlag",
+   "class_or_weapon": "Langwaffe Magazin 42 (rot/schwarz), Klasse unsicher",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "wKi980DRHe8",
+   "source_url": "https://www.youtube.com/watch?v=wKi980DRHe8",
+   "channel": "NotReliance",
+   "upload_date": "2023-07-09",
+   "fps_real": 58.1,
+   "timestamp": 340.95,
+   "frames": {
+    "file": "wKi980DRHe8_0-420",
+    "last_shot_mag_0": 20457,
+    "start": 20470,
+    "steep": [
+     20474,
+     20548
+    ],
+    "hud_reserve": 20547,
+    "hud_mag_full": 20551,
+    "aim_again": 20562,
+    "reticle_full": 20572
+   },
+   "duration_frames": 92,
+   "duration_s": 1.53,
+   "pose": "steil vor der rechten Schulter, Mündung oben, ≈ +70 bis +80° (Projektion von hinten-rechts)",
+   "kh": null,
+   "notes": "Start → HUD 81, Start → Anschlag 92 (±3), HUD → Anschlag +11; letzter Schuss → HUD 94; Doppelbilder 20491, 20493, 20502, 20506; Talente unbekannt (Skill-Build)",
+   "agent": "fw2 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Wechsel Langwaffe → Langwaffe in niedriger Deckung",
+   "category": "draw",
+   "body_pose": "Hocke in niedriger Deckung",
+   "class_or_weapon": "Gold-Tarn-Gewehr (Platz 2, 29/499) → rote Langwaffe (Platz 1, 41/780)",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "wKi980DRHe8",
+   "source_url": "https://www.youtube.com/watch?v=wKi980DRHe8",
+   "channel": "NotReliance",
+   "upload_date": "2023-07-09",
+   "fps_real": 60,
+   "timestamp": 20.07,
+   "frames": {
+    "file": "wKi980DRHe8_0-420",
+    "weapon_bar": 1204,
+    "start": 1208,
+    "old_vertical_left": 1210,
+    "old_at_back": 1214,
+    "hands_no_weapon": [
+     1218,
+     1238
+    ],
+    "hud_mag": 1240,
+    "new_in_hand": 1241,
+    "hud_reserve": [
+     1242,
+     1243
+    ],
+    "ready": 1248
+   },
+   "duration_frames": 40,
+   "duration_s": 0.67,
+   "pose": "alte Waffe über die linke Seite nach hinten, Hände an der Brust, neue erst senkrecht vorn links, dann tief diagonal",
+   "kh": null,
+   "notes": "Marker [M] (HUD, Leiste); Form [O]: Figur ≈ 15 % H, dunkel, Kamera von oben hinten; Leiste → neue Waffe 37 Bilder",
+   "agent": "fw2 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Geschütz setzen aus niedriger Deckung",
+   "category": "ability",
+   "body_pose": "Hocke → halb aufrecht → Hocke",
+   "class_or_weapon": "Fähigkeit Geschütz (Turret)",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "wKi980DRHe8",
+   "source_url": "https://www.youtube.com/watch?v=wKi980DRHe8",
+   "channel": "NotReliance",
+   "upload_date": "2023-07-09",
+   "fps_real": 60,
+   "timestamp": 289.3,
+   "frames": {
+    "file": "wKi980DRHe8_0-420",
+    "rise": 17358,
+    "hud_skill_red": 17362,
+    "arm_out": [
+     17364,
+     17376
+    ],
+    "hand_back": [
+     17378,
+     17382
+    ],
+    "device_on_cover": 17388,
+    "crouch": 17390,
+    "pick_up_prompt": 17394
+   },
+   "duration_frames": 32,
+   "duration_s": 0.53,
+   "pose": "rechte Hand mit Zylinder nach vorn-rechts abwärts gestreckt, Gerät auf die Deckung gesetzt",
+   "kh": null,
+   "notes": "±3 Bilder; HUD → Gerät steht 26; Form Setzen statt Wurf [O]; Talente unbekannt",
+   "agent": "fw2 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Geschütz setzen aus der Hocke am Geländer",
+   "category": "ability",
+   "body_pose": "Hocke → aufrecht",
+   "class_or_weapon": "Fähigkeit Geschütz (Turret)",
+   "view": "outside",
+   "capture": "retail",
+   "status": "O",
+   "source_id": "wKi980DRHe8",
+   "source_url": "https://www.youtube.com/watch?v=wKi980DRHe8",
+   "channel": "NotReliance",
+   "upload_date": "2023-07-09",
+   "fps_real": 54.0,
+   "timestamp": 193.5,
+   "frames": {
+    "file": "wKi980DRHe8_0-420",
+    "hud_skill_red": [
+     11604,
+     11610
+    ],
+    "rise": 11610,
+    "arm_out": [
+     11616,
+     11625
+    ],
+    "arm_back": [
+     11628,
+     11634
+    ]
+   },
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "rechter Arm mit Gerät nach vorn gestreckt",
+   "kh": null,
+   "notes": "54/s (Doppel 11601, 11607–11609), daher [O]; gleiche Form wie n 17364",
+   "agent": "fw2 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Drohne starten",
+   "category": "ability",
+   "body_pose": "Hocke in niedriger Deckung",
+   "class_or_weapon": "Fähigkeit Drohne",
+   "view": "outside",
+   "capture": "retail",
+   "status": "O",
+   "source_id": "wKi980DRHe8",
+   "source_url": "https://www.youtube.com/watch?v=wKi980DRHe8",
+   "channel": "NotReliance",
+   "upload_date": "2023-07-09",
+   "fps_real": 60,
+   "timestamp": 23.67,
+   "frames": {
+    "file": "wKi980DRHe8_0-420",
+    "aim_until": 1404,
+    "camera_out": 1408,
+    "drone_visible": 1420
+   },
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "Waffe bleibt beidhändig diagonal vor dem Körper, keine Wurfgeste",
+   "kh": null,
+   "notes": "Marker [M] bei 60/s; Form [O]: Drohne startet ohne Körperanimation, Start selbst verdeckt",
+   "agent": "fw2 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Nachladen Langwaffe in niedriger Deckung",
+   "category": "reload",
+   "body_pose": "Hocke in niedriger Deckung",
+   "class_or_weapon": "Langwaffe Magazin 42 (rot/schwarz)",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "wKi980DRHe8",
+   "source_url": "https://www.youtube.com/watch?v=wKi980DRHe8",
+   "channel": "NotReliance",
+   "upload_date": "2023-07-09",
+   "fps_real": 60,
+   "timestamp": 329.3,
+   "frames": {
+    "file": "wKi980DRHe8_0-420",
+    "case1_mag_0": 2400,
+    "case1_full": 2494,
+    "case2_mag_0": 19758,
+    "case2_full": 19856,
+    "pose_frames": [
+     19822,
+     19838
+    ]
+   },
+   "duration_frames": [
+    94,
+    98
+   ],
+   "duration_s": null,
+   "pose": "tief vor der Brust, fast waagrecht, ≈ 0 bis −10° (Projektion von hinten-rechts/seitlich)",
+   "kh": null,
+   "notes": "Dauer = letzter Schuss → voll (HUD); Körperstart nicht abgrenzbar; diagonale Gold-Waffe = verstaut am Rucksack; Fenster 59,5 und 60/s",
+   "agent": "fw2 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Leiter hinauf",
+   "category": "climb",
+   "body_pose": "Klettern",
+   "class_or_weapon": null,
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "wKi980DRHe8",
+   "source_url": "https://www.youtube.com/watch?v=wKi980DRHe8",
+   "channel": "NotReliance",
+   "upload_date": "2023-07-09",
+   "fps_real": 59.6,
+   "timestamp": 187.43,
+   "frames": {
+    "file": "wKi980DRHe8_0-420",
+    "arm_up": 11246,
+    "hand_on_ladder": 11252,
+    "hands_on_top_hoops": [
+     11384,
+     11390
+    ],
+    "over_edge": [
+     11393,
+     11399
+    ],
+    "upright_on_top": 11402
+   },
+   "duration_frames": 156,
+   "duration_s": 2.6,
+   "pose": "Hände an Holmen, keine Waffe in der Hand, Langwaffen am Rucksack",
+   "kh": null,
+   "notes": "±4 Bilder; Leiterhöhe ohne Maßstab; Doppelbild 11324",
+   "agent": "fw2 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Nachladen Langwaffe in niedriger Deckung, teilweise",
+   "category": "reload",
+   "body_pose": "Deckung niedrig (Hocke)",
+   "class_or_weapon": "Langwaffe A, Magazin 71 (Klasse unbekannt)",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "oLfOl6bNMfc",
+   "source_url": "https://www.youtube.com/watch?v=oLfOl6bNMfc",
+   "channel": "HOOT",
+   "upload_date": "2024-01-18",
+   "fps_real": 59.5,
+   "timestamp": 157.82,
+   "frames": {
+    "start_reserve_bright": 9469,
+    "reserve_jump": 9538,
+    "mag_full": 9541
+   },
+   "duration_frames": 72,
+   "duration_s": 1.2,
+   "pose": "Waffe fast waagrecht vor der Brust, ≈ −15° bis +5° (Seitenansicht)",
+   "kh": null,
+   "notes": "±1; Start = Reserveziffer hell (HUD), Reserve 744 → 699, Magazin 26 → 71; Talente unbekannt",
+   "agent": "fw3 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Nachladen Langwaffe in niedriger Deckung, teilweise (zweiter Fall)",
+   "category": "reload",
+   "body_pose": "Deckung niedrig (Hocke)",
+   "class_or_weapon": "Langwaffe A, Magazin 71",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "oLfOl6bNMfc",
+   "source_url": "https://www.youtube.com/watch?v=oLfOl6bNMfc",
+   "channel": "HOOT",
+   "upload_date": "2024-01-18",
+   "fps_real": 57.3,
+   "timestamp": 130.17,
+   "frames": {
+    "last_shot": 7805,
+    "start_reserve_bright": 7810,
+    "mag_full": 7879
+   },
+   "duration_frames": 69,
+   "duration_s": 1.15,
+   "pose": "Kamera schwenkt, Form nicht lesbar",
+   "kh": null,
+   "notes": "±1; 5 Doppelbilder im Fenster; letzter Schuss → Füllung 74; Magazin 43 → 71, Reserve 850 → 822",
+   "agent": "fw3 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Nachladen Magazin-Schrotflinte hinter dem Ballistikschild, leer",
+   "category": "reload",
+   "body_pose": "Stand mit Ballistikschild",
+   "class_or_weapon": "Langwaffe B, Magazin 20, rote Hülsen (Magazin-Schrot [O])",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "oLfOl6bNMfc",
+   "source_url": "https://www.youtube.com/watch?v=oLfOl6bNMfc",
+   "channel": "HOOT",
+   "upload_date": "2024-01-18",
+   "fps_real": 60.0,
+   "timestamp": 264.27,
+   "frames": {
+    "last_shot": 15847,
+    "start_reserve_bright": 15856,
+    "reserve_jump": 15946,
+    "mag_full": 15948
+   },
+   "duration_frames": 92,
+   "duration_s": 1.53,
+   "pose": "Schild links vorn, Hände verdeckt",
+   "kh": null,
+   "notes": "±1; 0 Doppelbilder; letzter Schuss → Füllung 101; Bestand ACS-12 ohne Schild 93",
+   "agent": "fw3 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Wechsel Langwaffe → Langwaffe (A → B) im Gehen",
+   "category": "draw",
+   "body_pose": "Gehen nach Verlassen der Deckung",
+   "class_or_weapon": "A Magazin 71 → B Magazin 20",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "oLfOl6bNMfc",
+   "source_url": "https://www.youtube.com/watch?v=oLfOl6bNMfc",
+   "channel": "HOOT",
+   "upload_date": "2024-01-18",
+   "fps_real": 59.5,
+   "timestamp": 257.13,
+   "frames": {
+    "weapon_bar_on": 15428,
+    "mag_field_switch": 15467,
+    "body_examples": [
+     15436,
+     15446,
+     15466,
+     15500
+    ]
+   },
+   "duration_frames": [
+    39,
+    40
+   ],
+   "duration_s": 0.66,
+   "pose": "Langwaffe senkrecht bzw. steil (≈ +60°) an der rechten Rucksackseite; Hände verdeckt",
+   "kh": null,
+   "notes": "Zeit nur HUD (Waffenleiste → Magazinfeld) [M]; Körperweg [O], leere Hand und Anschlag nicht lesbar",
+   "agent": "fw3 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Wechsel Langwaffe → Langwaffe (B → A) im Stand",
+   "category": "draw",
+   "body_pose": "Stand",
+   "class_or_weapon": "B Magazin 20 (08 geladen) → A Magazin 71",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "oLfOl6bNMfc",
+   "source_url": "https://www.youtube.com/watch?v=oLfOl6bNMfc",
+   "channel": "HOOT",
+   "upload_date": "2024-01-18",
+   "fps_real": 59.6,
+   "timestamp": 304.35,
+   "frames": {
+    "weapon_bar_on": 18261,
+    "mag_field_switch": 18298,
+    "body_examples": [
+     18276,
+     18288,
+     18340
+    ]
+   },
+   "duration_frames": 37,
+   "duration_s": 0.62,
+   "pose": "Langwaffe mit Trommel steil ≈ +75° an der rechten Rucksackseite, Mündung über dem Kopf (n 18276, Projektion von hinten)",
+   "kh": null,
+   "notes": "Zeit nur HUD [M]; Körperweg [O]; Hände verdeckt",
+   "agent": "fw3 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Durch ein Schaufenster steigen (Vault)",
+   "category": "traverse",
+   "body_pose": "Vault",
+   "class_or_weapon": "Schrotflinte B ausgewählt",
+   "view": "outside",
+   "capture": "retail",
+   "status": "O",
+   "source_id": "oLfOl6bNMfc",
+   "source_url": "https://www.youtube.com/watch?v=oLfOl6bNMfc",
+   "channel": "HOOT",
+   "upload_date": "2024-01-18",
+   "fps_real": 59.0,
+   "timestamp": 259.03,
+   "frames": {
+    "hand_on_sill": 15542,
+    "foot_on_sill": 15558,
+    "landing": [
+     15566,
+     15568
+    ]
+   },
+   "duration_frames": [
+    24,
+    28
+   ],
+   "duration_s": null,
+   "pose": "rechte Hand stützt leer, Langwaffe diagonal über dem Rucksack, Mündung oben rechts",
+   "kh": null,
+   "notes": "Kamera dreht mit, Landung unscharf",
+   "agent": "fw3 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Hervorkommen aus niedriger Deckung zum Zielen",
+   "category": "cover",
+   "body_pose": "Deckung niedrig → Anschlag",
+   "class_or_weapon": "Langwaffe A",
+   "view": "outside",
+   "capture": "retail",
+   "status": "O",
+   "source_id": "oLfOl6bNMfc",
+   "source_url": "https://www.youtube.com/watch?v=oLfOl6bNMfc",
+   "channel": "HOOT",
+   "upload_date": "2024-01-18",
+   "fps_real": 59.5,
+   "timestamp": 159.02,
+   "frames": {
+    "start": 9541,
+    "camera_settled": 9549,
+    "reticle_arc": 9558
+   },
+   "duration_frames": 8,
+   "duration_s": null,
+   "pose": "Kamera fährt in den Schulteranschlag, Körper kaum sichtbar",
+   "kh": null,
+   "notes": "Körperdauer nicht von der Kamerafahrt trennbar",
+   "agent": "fw3 (0.48 Fieldwork)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Ballistikschild ziehen",
+   "category": "ability",
+   "body_pose": "aus der Hocke aufrichten",
+   "class_or_weapon": "Schild links, Schrotflinte B rechts",
+   "view": "outside",
+   "capture": "retail",
+   "status": "O",
+   "source_id": "oLfOl6bNMfc",
+   "source_url": "https://www.youtube.com/watch?v=oLfOl6bNMfc",
+   "channel": "HOOT",
+   "upload_date": "2024-01-18",
+   "fps_real": 59.0,
+   "timestamp": 260.27,
+   "frames": {
+    "rise": 15616,
+    "shield_visible": [
+     15624,
+     15628
+    ]
+   },
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "Schild links vor dem Körper, Kamera dicht über der linken Schulter",
+   "kh": null,
+   "notes": "Auslöseform verdeckt; nur Größenordnung",
+   "agent": "fw3 (0.48 Fieldwork)"
   }
  ],
  "player_voices": [
@@ -7782,8 +8534,8 @@
  "open": [
   "Destiny 2: Hocke ohne Glitch seit 0.46 an einem Warlock-Gegner gemessen (0,62 KH, 12–13 Bilder je Richtung, Trials-Todeskamera); offen: geduckt Gehen bei 60/s (nur Titan [O] 30/s), Hocke anderer Klassen ohne Glitch, Klassensprünge ohne Glitch (Titan-Lift [O] in Glitch-Clips, 0.46 auch bei 60/s), Gleiten und Dreifachsprung, Hochziehen, Ausweichen, Sprintwinkel der Waffe; 0.47: `z0J5M45t_gM` und `G0strqKKb7I` ganz gesichtet, keiner dieser Zustände (nur Titan-Lift: Zündung [M], Lift [O], und Warlock-Sprungform [O] im Glitch)",
   "Destiny 2: Nachladen von außen am Körper je Typ (0.46: Primärwaffe steil rechts neben dem Kopf einmal [O], im Fishing-Glitch KC-JB keine steile Phase, 0.47 im Fishing-Glitch PR-LS ganz); Schrot und Scharfschütze auch am HUD nicht gefunden (0.47: Spezialwaffen in beiden Glitch-Clips ohne Reserve; steile Phase der Primärwaffe einmal ganz bei 60/s, 101 Bilder) (Runde 3: Power-Waffe Magazin 3 nur am Symbol, Typ offen); Untertypen im Nachladekatalog",
-  "The Division 2: Weg der Langwaffe beim Ziehen und beim Wechsel Langwaffe ↔ Langwaffe (0.46: Kandidat war eine Kameradrehung), Wirkung des Holster-Talents, Streuung beim Regulus (60/88), Namen der 13 Seitenwaffen-Showcase-Vorgänge (30/s); halbautomatisches Präzisionsgewehr von außen; Ende der Nachladeanimation; Nachladen in Deckung/Bewegung je Klasse außer Pistole",
-  "The Division 2: Leiter, Abseilen, Kriechen, Wiederbeleben durch einen knienden Mitspieler (0.46: ohne knienden Helfer 391 Bilder bei 60/s), Granate/Fähigkeit, Blindfeuer bei 60/s (Seil klettern seit 0.44 gemessen); Sprint gegen Laufen",
+  "The Division 2: Weg der Langwaffe beim Wechsel Langwaffe ↔ Langwaffe (0.48: Zeit 37–40 Bilder ab Leiste [M], Weg und leere Hand nur [O]), Wirkung des Holster-Talents, Streuung beim Regulus (60/88), Namen der 13 Seitenwaffen-Showcase-Vorgänge (30/s); halbautomatisches Präzisionsgewehr von außen; Ende der Nachladeanimation in Deckung (0.48: im Stand einmal sichtbar); Nachladen in hoher Deckung, Sprint, Vault, Rolle (0.48: niedrige Deckung, Deckungswechsel, Laufen, Schild gemessen)",
+  "The Division 2: Abseilen, Kriechen, Wiederbeleben durch einen knienden Mitspieler (0.46: ohne knienden Helfer 391 Bilder bei 60/s; 0.48: Prolog-Skript nur [O]), Granatenwurf, Blindfeuer, Schulterwechsel bei 60/s (seit 0.48 gemessen: Leiter 156 Bilder, Geschütz 32 Bilder, Drohne ohne Geste [O]; Seil seit 0.44); Sprint gegen Laufen",
   "Normaltempo der Showcases außer nis07-5BXuo nicht über eine Uhr belegt"
  ]
 }
