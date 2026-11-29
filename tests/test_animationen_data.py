@@ -55,7 +55,8 @@ class HeaderTests(unittest.TestCase):
         self.assertEqual(next(iter(DATA)), "schema_version")
         self.assertEqual(DATA["schema_version"], 1)
         self.assertEqual(DATA["doc"], "docs/animationen.md")
-        self.assertTrue(DATA["version"].startswith("0.45"))
+        self.assertRegex(DATA["version"], r"^\d+\.\d+\.\d+$")
+        self.assertGreaterEqual(tuple(int(x) for x in DATA["version"].split(".")), (0, 45, 0), "Index entstand in 0.45")
         self.assertIn("M", DATA["status"])
         self.assertIn("O", DATA["status"])
 

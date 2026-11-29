@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "version": "0.44.0",
- "name": "Vantage",
- "date": "2026-11-28",
+ "version": "0.46.0",
+ "name": "Killcam",
+ "date": "2026-11-29",
  "doc": "docs/repertoire.md",
  "consumer": [
   "Critic",
@@ -5865,6 +5865,918 @@
    "kh": null,
    "notes": "Kamera folgt eng, Boden außerhalb – Absprung/Landung nicht bildgenau; Sprungart nicht bestimmbar",
    "agent": "md6 (0.44 Vantage, Runde 3)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Hocke in KH ohne Glitch (Gegner in Todeskamera)",
+   "category": "crouch",
+   "class_or_weapon": "Warlock (Gegner), Scout The Jade Rabbit",
+   "view": "other",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "zyTUpz3Yrfk",
+   "source_url": "https://www.youtube.com/watch?v=zyTUpz3Yrfk",
+   "channel": "JOverrated",
+   "upload_date": "2023-08-30",
+   "fps_real": 60,
+   "timestamp": 13.85,
+   "frames": [
+    815,
+    830,
+    843,
+    858,
+    872,
+    886
+   ],
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "Knie stark gebeugt, linker Fuß bleibt, rechter Fuß nach hinten/tief, Mantel gespreizt",
+   "kh": 0.62,
+   "notes": "Helm bis Fuß im selben Bild: Stand 65,6–65,8 pp, Hocke 40,9–41,2 pp; ±0,03; Todeskamera neigt sich mit (−14,6 pp H), Maßstab 1,00",
+   "agent": "mk1 (0.46 Killcam)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Stand → Hocke ohne Glitch (8 Zyklen)",
+   "category": "crouch",
+   "class_or_weapon": "Warlock (Gegner), Scout The Jade Rabbit",
+   "view": "other",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "zyTUpz3Yrfk",
+   "source_url": "https://www.youtube.com/watch?v=zyTUpz3Yrfk",
+   "channel": "JOverrated",
+   "upload_date": "2023-08-30",
+   "fps_real": 60,
+   "timestamp": 13.63,
+   "frames": [
+    [
+     786,
+     799
+    ],
+    [
+     817,
+     829
+    ],
+    [
+     845,
+     857
+    ],
+    [
+     873,
+     885
+    ],
+    [
+     903,
+     915
+    ],
+    [
+     931,
+     943
+    ],
+    [
+     959,
+     971
+    ],
+    [
+     987,
+     999
+    ]
+   ],
+   "duration_frames": 12,
+   "duration_s": 0.2,
+   "pose": "Kopf sinkt gleichförmig ≈ 2,1 pp H je Bild (0,032 KH/Bild), kein Auslaufen",
+   "kh": null,
+   "notes": "13/12/12/12/12/12/12/12 Bilder ±1; Ende = erstes Bild innerhalb 0,6 pp des Tiefstwerts der Helm-Welt-Lage; Mitte hinter dunkler Wand nicht lesbar; Kamera beginnt 1 Bild früher",
+   "agent": "mk1 (0.46 Killcam)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Hocke → Stand ohne Angriff (8 Zyklen)",
+   "category": "crouch",
+   "class_or_weapon": "Warlock (Gegner), Scout The Jade Rabbit",
+   "view": "other",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "zyTUpz3Yrfk",
+   "source_url": "https://www.youtube.com/watch?v=zyTUpz3Yrfk",
+   "channel": "JOverrated",
+   "upload_date": "2023-08-30",
+   "fps_real": 60,
+   "timestamp": 13.86,
+   "frames": [
+    [
+     801,
+     813
+    ],
+    [
+     831,
+     843
+    ],
+    [
+     858,
+     871
+    ],
+    [
+     886,
+     899
+    ],
+    [
+     917,
+     929
+    ],
+    [
+     945,
+     957
+    ],
+    [
+     974,
+     987
+    ],
+    [
+     1003,
+     1015
+    ]
+   ],
+   "duration_frames": 12,
+   "duration_s": 0.2,
+   "pose": "symmetrisch zum Absenken, ≈ 2,1 pp H je Bild",
+   "kh": null,
+   "notes": "12/12/13/13/12/12/13/12 Bilder ±1; Ende = erstes Bild im Stand-Plateau (±0,6 pp); kein Angriff, kein Glitch",
+   "agent": "mk1 (0.46 Killcam)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Hock-Spam (Teabag) Takt mit voller Hocke",
+   "category": "crouch",
+   "class_or_weapon": "Warlock (Gegner), Scout The Jade Rabbit",
+   "view": "other",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "zyTUpz3Yrfk",
+   "source_url": "https://www.youtube.com/watch?v=zyTUpz3Yrfk",
+   "channel": "JOverrated",
+   "upload_date": "2023-08-30",
+   "fps_real": 60,
+   "timestamp": 13.11,
+   "frames": [
+    786,
+    817,
+    845,
+    873,
+    903,
+    931,
+    959,
+    987
+   ],
+   "duration_frames": 28,
+   "duration_s": 0.47,
+   "pose": "Halt unten 2–5 Bilder, oben 1–5 Bilder",
+   "kh": 0.62,
+   "notes": "Periode 28 Bilder (6×), 30/31 je 1×; Tiefst- und Standwert jedes Zyklus gleich → volle Hocke jedes Mal; Haltezeiten = Eingabe des Spielers",
+   "agent": "mk1 (0.46 Killcam)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Waffenhaltung in der Hocke (Scout im Anschlag)",
+   "category": "hold_pose",
+   "class_or_weapon": "Warlock (Gegner), Scout The Jade Rabbit",
+   "view": "other",
+   "capture": "retail",
+   "status": "O",
+   "source_id": "zyTUpz3Yrfk",
+   "source_url": "https://www.youtube.com/watch?v=zyTUpz3Yrfk",
+   "channel": "JOverrated",
+   "upload_date": "2023-08-30",
+   "fps_real": 60,
+   "timestamp": 13.85,
+   "frames": [
+    815,
+    830,
+    931,
+    943
+   ],
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "Schaft an rechter Schulter, Mündung links unten (auf den Geist); Bildwinkel 28,6° Stand / 27° Hocke ±5",
+   "kh": null,
+   "notes": "Waffe sinkt nur mit den Schultern; Weltwinkel nicht messbar (Rückansicht)",
+   "agent": "mk1 (0.46 Killcam)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Gehen zur Leiche mit Waffe (Todeskamera fährt heran)",
+   "category": "locomotion",
+   "class_or_weapon": "Warlock (Gegner), Scout The Jade Rabbit",
+   "view": "other",
+   "capture": "retail",
+   "status": "O",
+   "source_id": "zyTUpz3Yrfk",
+   "source_url": "https://www.youtube.com/watch?v=zyTUpz3Yrfk",
+   "channel": "JOverrated",
+   "upload_date": "2023-08-30",
+   "fps_real": 60,
+   "timestamp": 11.51,
+   "frames": [
+    690,
+    738,
+    762,
+    779
+   ],
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "Waffe quer vor der Brust, letzte Schritte im Ausfallschritt",
+   "kh": null,
+   "notes": "Kamera zoomt und schwenkt → nur Form",
+   "agent": "mk1 (0.46 Killcam)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Primärwaffe leer: letzter Schuss → voll (Fishing-Glitch)",
+   "category": "reload",
+   "class_or_weapon": "Titan, Primärwaffe Magazin 27 (Typ offen)",
+   "view": "outside",
+   "capture": "glitch",
+   "status": "M",
+   "source_id": "sS7YE7sVbM4",
+   "source_url": "https://www.youtube.com/watch?v=sS7YE7sVbM4",
+   "channel": "JB3",
+   "upload_date": "2023-05-30",
+   "fps_real": 60.0,
+   "timestamp": 20.08,
+   "frames": [
+    1205,
+    1270
+   ],
+   "duration_frames": 65,
+   "duration_s": 1.08,
+   "pose": null,
+   "kh": null,
+   "notes": "HUD 1→0 bei n 1205, 0→27 bei n 1270, ±1; Pause vor der Eingabe möglich; Reserve ∞; Kandidatenliste nannte 21,7–23,3 s (das ist Feuern)",
+   "agent": "mk2 (0.46 Killcam)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Körper beim Nachladen im Fishing-Glitch: keine steile Phase sichtbar",
+   "category": "reload",
+   "class_or_weapon": "Titan, Primärwaffe",
+   "view": "outside",
+   "capture": "glitch",
+   "status": "O",
+   "source_id": "sS7YE7sVbM4",
+   "source_url": "https://www.youtube.com/watch?v=sS7YE7sVbM4",
+   "channel": "JB3",
+   "upload_date": "2023-05-30",
+   "fps_real": 60.0,
+   "timestamp": 20.1,
+   "frames": [
+    1206,
+    1230,
+    1248,
+    1266,
+    1278,
+    1296
+   ],
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "Figur läuft von hinten weiter, Arme vorn, aktive Waffe verdeckt; über den Schultern nur die unveränderte Rückenwaffe",
+   "kh": null,
+   "notes": "Glitch-Zustand; unterdrückt oder verdeckt nicht trennbar; Vergleich r-d2-nachladen-aussen, v-d2-nachladen-steil",
+   "agent": "mk2 (0.46 Killcam)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Kadenz Primärwaffe am HUD (Fishing-Glitch)",
+   "category": "fire_pose",
+   "class_or_weapon": "Titan, Primärwaffe Magazin 27",
+   "view": "outside",
+   "capture": "glitch",
+   "status": "M",
+   "source_id": "sS7YE7sVbM4",
+   "source_url": "https://www.youtube.com/watch?v=sS7YE7sVbM4",
+   "channel": "JB3",
+   "upload_date": "2023-05-30",
+   "fps_real": 60.0,
+   "timestamp": 17.48,
+   "frames": [
+    1049,
+    1205,
+    1310,
+    1376
+   ],
+   "duration_frames": 6,
+   "duration_s": 0.1,
+   "pose": null,
+   "kh": null,
+   "notes": "6,0 Bilder je Schuss (26 Schritte in 156 Bildern, 11 in 66), ≈ 600/min; duration = Abstand zweier Schüsse; Blitzketten (Perk unbekannt)",
+   "agent": "mk2 (0.46 Killcam)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Feuerhaltung von der Seite (Fishing-Glitch)",
+   "category": "fire_pose",
+   "body_pose": "Stand/Gehen",
+   "class_or_weapon": "Titan, Primärwaffe",
+   "view": "outside",
+   "capture": "glitch",
+   "status": "O",
+   "source_id": "sS7YE7sVbM4",
+   "source_url": "https://www.youtube.com/watch?v=sS7YE7sVbM4",
+   "channel": "JB3",
+   "upload_date": "2023-05-30",
+   "fps_real": 60.0,
+   "timestamp": 22.17,
+   "frames": [
+    1330,
+    1342,
+    1354,
+    1366
+   ],
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "Unterarme waagrecht nach vorn auf Brusthöhe, Hände zusammen, Waffe vom Arm verdeckt; kein Mündungsfeuer sichtbar",
+   "kh": null,
+   "notes": "Zähler 27→15 läuft im Fenster; Rückenwaffe zugleich schräg",
+   "agent": "mk2 (0.46 Killcam)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Rückenwaffe im Fishing-Glitch",
+   "category": "hold_pose",
+   "body_pose": "Gehen/Feuern",
+   "class_or_weapon": "Titan, verstaute Langwaffe",
+   "view": "outside",
+   "capture": "glitch",
+   "status": "O",
+   "source_id": "sS7YE7sVbM4",
+   "source_url": "https://www.youtube.com/watch?v=sS7YE7sVbM4",
+   "channel": "JB3",
+   "upload_date": "2023-05-30",
+   "fps_real": 60.0,
+   "timestamp": 22.37,
+   "frames": [
+    1248,
+    1342,
+    1354,
+    1366
+   ],
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "schräg über den Rücken, unteres Ende hinten auf Hüfthöhe, oberes über der Schulter; 42–49° im Profil, ≈ 35° von hinten (Bildwinkel)",
+   "kh": null,
+   "notes": "unverändert beim Feuern, Nachladen und Lift → verstaut; Bestand a-h-ruecken 48–58°",
+   "agent": "mk2 (0.46 Killcam)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Titan-Lift mit Dauerfeuer: Zündung → Landung",
+   "category": "jump",
+   "class_or_weapon": "Titan, Primärwaffe in der Hand",
+   "view": "outside",
+   "capture": "glitch",
+   "status": "O",
+   "source_id": "sS7YE7sVbM4",
+   "source_url": "https://www.youtube.com/watch?v=sS7YE7sVbM4",
+   "channel": "JB3",
+   "upload_date": "2023-05-30",
+   "fps_real": 60.0,
+   "timestamp": 16.55,
+   "frames": [
+    993,
+    1005,
+    1041,
+    1077,
+    1084
+   ],
+   "duration_frames": 91,
+   "duration_s": 1.52,
+   "pose": "Beine unter der Hüfte, ein Knie leicht angewinkelt, dann fast gestreckt; Arme vorn, feuert durch (Zähler 27→21 in der Luft)",
+   "kh": null,
+   "notes": "Zündung = erstes Leuchten an den Füßen n 993; Landung ≈ n 1084 ±2 im flachen Wasser ohne erkennbare Abfanghocke; Absprung im Gras nicht sichtbar; Kandidatenliste nannte 19–20 s (dort Laufen)",
+   "agent": "mk2 (0.46 Killcam)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Titan-Lift: Absprung → Zündung → Landung",
+   "category": "jump",
+   "class_or_weapon": "Titan, Primärwaffe in der Hand",
+   "view": "outside",
+   "capture": "glitch",
+   "status": "O",
+   "source_id": "sS7YE7sVbM4",
+   "source_url": "https://www.youtube.com/watch?v=sS7YE7sVbM4",
+   "channel": "JB3",
+   "upload_date": "2023-05-30",
+   "fps_real": 60.0,
+   "timestamp": 23.7,
+   "frames": [
+    1422,
+    1446,
+    1563
+   ],
+   "duration_frames": 141,
+   "duration_s": 2.35,
+   "pose": "Laufsprung mit einem Knie hoch, nach der Zündung Beine unter der Hüfte; Landung ohne Abfanghocke direkt im Schritt",
+   "kh": null,
+   "notes": "Absprung = Schatten löst sich (±1), Zündung = erstes Leuchten (±1), Landung = Leuchten erlischt, Fuß im Wasser (±2); Absprung→Lift 24 Bilder; Zähler bleibt 15 (kein Feuern 24–27 s); Vergleich v-d2-titan-lift-ablauf",
+   "agent": "mk2 (0.46 Killcam)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Primärwaffe leer: letzter Schuss → voll",
+   "category": "reload",
+   "class_or_weapon": "Klasse offen, Primärwaffe Strand Magazin 50",
+   "view": "outside",
+   "capture": "glitch",
+   "status": "M",
+   "source_id": "g6n6uhsBcko",
+   "source_url": "https://www.youtube.com/watch?v=g6n6uhsBcko",
+   "channel": "Trenton Buck",
+   "upload_date": "2023-08-23",
+   "fps_real": 60.0,
+   "timestamp": 54.78,
+   "frames": [
+    3287,
+    3359
+   ],
+   "duration_frames": 72,
+   "duration_s": 1.2,
+   "pose": null,
+   "kh": null,
+   "notes": "HUD 1→0 n 3287, 0→50 n 3359, ±1; Pause möglich; davor 0→1 ohne Nachladen bei n 3248 (Perk unbekannt)",
+   "agent": "mk2 (0.46 Killcam)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Primärwaffe leer: steile Phase senkrecht rechts neben dem Kopf",
+   "category": "reload",
+   "class_or_weapon": "Klasse offen, Primärwaffe Strand Magazin 50",
+   "view": "outside",
+   "capture": "glitch",
+   "status": "O",
+   "source_id": "g6n6uhsBcko",
+   "source_url": "https://www.youtube.com/watch?v=g6n6uhsBcko",
+   "channel": "Trenton Buck",
+   "upload_date": "2023-08-23",
+   "fps_real": 60.0,
+   "timestamp": 55.2,
+   "frames": [
+    3312,
+    3318,
+    3327,
+    3342,
+    3359
+   ],
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "Waffe senkrecht rechts neben dem Kopf, ≈ +85 bis +90° im Bild",
+   "kh": null,
+   "notes": "sicher n 3314–3342; erstes steiles Bild 25 Bilder nach dem letzten Schuss; Ende verdeckt (Kamera dreht ab n 3344); Zähler 17 Bilder nach dem letzten sicher steilen Bild",
+   "agent": "mk2 (0.46 Killcam)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Teilnachladen 19 → 50: hohe Phase, dann Waffe tief an der Hüfte",
+   "category": "reload",
+   "class_or_weapon": "Klasse offen, Primärwaffe Strand Magazin 50",
+   "view": "outside",
+   "capture": "glitch",
+   "status": "O",
+   "source_id": "g6n6uhsBcko",
+   "source_url": "https://www.youtube.com/watch?v=g6n6uhsBcko",
+   "channel": "Trenton Buck",
+   "upload_date": "2023-08-23",
+   "fps_real": 60.0,
+   "timestamp": 37.7,
+   "frames": [
+    2262,
+    2276,
+    2284,
+    2292,
+    2296,
+    2312
+   ],
+   "duration_frames": 34,
+   "duration_s": 0.57,
+   "pose": "rechter Arm mit Waffe hoch über der rechten Schulter, Lauf ≈ 45–55° im Bild; danach tief an der rechten Hüfte, Mündung ≈ −30 bis −40°",
+   "kh": null,
+   "notes": "duration = erste hohe Phase (±4) bis Zähler 19→50 bei n 2296 (M HUD); der Zähler springt 12 Bilder nach dem Ende der hohen Phase, in der tiefen Phase; Figur von hinten, Effekte",
+   "agent": "mk2 (0.46 Killcam)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Teilnachladen am HUD (Zeitpunkte)",
+   "category": "reload",
+   "class_or_weapon": "Klasse offen, Primärwaffe Strand Magazin 50",
+   "view": "outside",
+   "capture": "glitch",
+   "status": "M",
+   "source_id": "g6n6uhsBcko",
+   "source_url": "https://www.youtube.com/watch?v=g6n6uhsBcko",
+   "channel": "Trenton Buck",
+   "upload_date": "2023-08-23",
+   "fps_real": 60.0,
+   "timestamp": 43.82,
+   "frames": [
+    2629,
+    3655,
+    6099
+   ],
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": null,
+   "kh": null,
+   "notes": "35→50 n 2629, 16→50 n 3655, 1→50 n 6099; Beginn am HUD nicht sichtbar – keine Dauer",
+   "agent": "mk2 (0.46 Killcam)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Spezialwaffe (Solar, Magazin 4) nachladen 1 → 4",
+   "category": "reload",
+   "class_or_weapon": "Klasse offen, Spezialwaffe Solar Magazin 4 (Typ offen)",
+   "view": "outside",
+   "capture": "glitch",
+   "status": "M",
+   "source_id": "g6n6uhsBcko",
+   "source_url": "https://www.youtube.com/watch?v=g6n6uhsBcko",
+   "channel": "Trenton Buck",
+   "upload_date": "2023-08-23",
+   "fps_real": 60.0,
+   "timestamp": 29.2,
+   "frames": [
+    1752
+   ],
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "von hinten keine sichtbare Änderung; Waffe nicht zu sehen",
+   "kh": null,
+   "notes": "Zähler 1→4, Reserve 17→14 bei n 1752; Zähler stand seit ≈ n 1530 auf 1 – keine Dauer; Körper [O]",
+   "agent": "mk2 (0.46 Killcam)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Waffenwechsel am HUD: Blende",
+   "category": "draw",
+   "class_or_weapon": "Klasse offen, Primär/Spezial/Power (Schwert)",
+   "view": "outside",
+   "capture": "glitch",
+   "status": "M",
+   "source_id": "g6n6uhsBcko",
+   "source_url": "https://www.youtube.com/watch?v=g6n6uhsBcko",
+   "channel": "Trenton Buck",
+   "upload_date": "2023-08-23",
+   "fps_real": 60.0,
+   "timestamp": 14.02,
+   "frames": [
+    841,
+    847,
+    1884,
+    1889,
+    5086,
+    5092,
+    5484,
+    5488,
+    5658,
+    5664
+   ],
+   "duration_frames": 6,
+   "duration_s": 0.1,
+   "pose": null,
+   "kh": null,
+   "notes": "fünf Wechsel, Blende 4–6 Bilder (verblassender Zähler → voller neuer Zähler); Körper nicht abgrenzbar; Bestand 3–4",
+   "agent": "mk2 (0.46 Killcam)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Wechsel auf leere Primärwaffe + Nachladen",
+   "category": "draw",
+   "class_or_weapon": "Klasse offen, Spezial → Primär Strand Magazin 50",
+   "view": "outside",
+   "capture": "glitch",
+   "status": "M",
+   "source_id": "g6n6uhsBcko",
+   "source_url": "https://www.youtube.com/watch?v=g6n6uhsBcko",
+   "channel": "Trenton Buck",
+   "upload_date": "2023-08-23",
+   "fps_real": 60.0,
+   "timestamp": 31.4,
+   "frames": [
+    1884,
+    1889,
+    1964
+   ],
+   "duration_frames": 80,
+   "duration_s": 1.33,
+   "pose": null,
+   "kh": null,
+   "notes": "Blendenbeginn n 1884 → Zähler 0→50 n 1964, ±1, ohne Schuss dazwischen; Körper nicht lesbar (Kamera dicht); Vergleich v-d2-hk-nachladen 100",
+   "agent": "mk2 (0.46 Killcam)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Kadenz Primärwaffe am HUD (Strand, Magazin 50)",
+   "category": "fire_pose",
+   "class_or_weapon": "Klasse offen, Primärwaffe Strand Magazin 50",
+   "view": "outside",
+   "capture": "glitch",
+   "status": "M",
+   "source_id": "g6n6uhsBcko",
+   "source_url": "https://www.youtube.com/watch?v=g6n6uhsBcko",
+   "channel": "Trenton Buck",
+   "upload_date": "2023-08-23",
+   "fps_real": 60.0,
+   "timestamp": 94.68,
+   "frames": [
+    5681,
+    5702
+   ],
+   "duration_frames": 5,
+   "duration_s": 0.08,
+   "pose": null,
+   "kh": null,
+   "notes": "≈ 5 Bilder je Schuss (49→45 in 21 Bildern, ±1), ≈ 720/min; duration = Abstand zweier Schüsse; ein kurzes Fenster",
+   "agent": "mk2 (0.46 Killcam)"
+  },
+  {
+   "game": "Destiny 2",
+   "subject": "Langes Objekt auf dem Rücken in Primär- und Spezialphase (verstaut, keine Glefe in der Hand belegt)",
+   "category": "hold_pose",
+   "body_pose": "Kampf",
+   "class_or_weapon": "Klasse offen, verstaute Blankwaffe (Spezial oder Schwert offen)",
+   "view": "outside",
+   "capture": "glitch",
+   "status": "O",
+   "source_id": "g6n6uhsBcko",
+   "source_url": "https://www.youtube.com/watch?v=g6n6uhsBcko",
+   "channel": "Trenton Buck",
+   "upload_date": "2023-08-23",
+   "fps_real": 60.0,
+   "timestamp": 31.17,
+   "frames": [
+    1140,
+    1185,
+    1870,
+    1974,
+    2040,
+    2700,
+    3000
+   ],
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "langer Schaft schräg über dem Rücken, Bildwinkel 47–63° (n 1766 ≈ 69°)",
+   "kh": null,
+   "notes": "über den Wechsel n 1884 unverändert → verstaut; je nach Licht weiße gebogene Klinge unten oder breite goldene Klinge oben; Kandidatenliste 'Glefe in der Hand' nicht bestätigt; Spezialwaffe in der Hand von hinten nicht sichtbar",
+   "agent": "mk2 (0.46 Killcam)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Kein Langwaffen-Wechsel: Revolver in der Hand, Kamera umkreist",
+   "category": "hold_pose",
+   "class_or_weapon": "Revolver (Platz 3, 06/∞) in der Hand; zwei Langwaffen am Rucksack; Yeehaw-Build laut Titel",
+   "view": "outside",
+   "capture": "retail",
+   "status": "O",
+   "source_id": "CleanResoluteFrogTinyFace",
+   "source_url": "https://www.twitch.tv/dansilverhound/clip/CleanResoluteFrogTinyFace",
+   "channel": "DanSilverhound (Clip tamp89)",
+   "upload_date": "2020-08-02",
+   "fps_real": 60,
+   "timestamp": 22.8,
+   "frames": {
+    "file": "tamp89_103488355",
+    "window": [
+     1368,
+     1452
+    ],
+    "camera_orbit": [
+     1428,
+     1460
+    ],
+    "teammate_passes": [
+     1428,
+     1444
+    ],
+    "revolver_visible": 1500,
+    "weapon_bar": [
+     1460,
+     1530
+    ]
+   },
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "aufrecht gehend/stehend, rechte Hand hängt mit Revolver, Langwaffen bleiben am Rucksack",
+   "kh": null,
+   "notes": "widerlegt den Kandidaten 'Wechsel zwischen zwei Langwaffen': Kameradrehung + vorbeigehender Mitspieler; HUD im ganzen Clip 06/∞",
+   "agent": "mv1 (0.46 Killcam)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Rückenlage: Unterhebel-Langwaffe kopfüber, zweite Langwaffe senkrecht",
+   "category": "hold_pose",
+   "class_or_weapon": "rote Unterhebel-Langwaffe (Modell offen) + dunkles Gewehr mit Optik",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "CleanResoluteFrogTinyFace",
+   "source_url": "https://www.twitch.tv/dansilverhound/clip/CleanResoluteFrogTinyFace",
+   "channel": "DanSilverhound (Clip tamp89)",
+   "upload_date": "2020-08-02",
+   "fps_real": 60,
+   "timestamp": 20.83,
+   "frames": {
+    "file": "tamp89_103488355",
+    "angle_frames": [
+     1250,
+     1340,
+     1380
+    ],
+    "angle_deg": [
+     -69,
+     -75,
+     -79
+    ]
+   },
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "Kolben über der linken Schulter, Mündung unten zur rechten Hüfte; dunkles Gewehr senkrecht hinter der linken Schulter, Mündung oben",
+   "kh": null,
+   "notes": "Winkel im Bild ±5°, Projektion von hinten-rechts; Lage [M], zweite Waffe [O]; Bestand a-dv-holster: Mündung oben 60–80°",
+   "agent": "mv1 (0.46 Killcam)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Überklettern einer Mauer",
+   "category": "climb",
+   "class_or_weapon": "Revolver in der Hand vor dem Klettern",
+   "view": "outside",
+   "capture": "retail",
+   "status": "O",
+   "source_id": "CleanResoluteFrogTinyFace",
+   "source_url": "https://www.twitch.tv/dansilverhound/clip/CleanResoluteFrogTinyFace",
+   "channel": "DanSilverhound (Clip tamp89)",
+   "upload_date": "2020-08-02",
+   "fps_real": 60,
+   "timestamp": 16.97,
+   "frames": {
+    "file": "tamp89_103488355",
+    "approach": [
+     1018,
+     1030
+    ],
+    "arm_up": [
+     1034,
+     1038
+    ],
+    "over": [
+     1070,
+     1082
+    ]
+   },
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "Arm an die Krone, Kamera fährt in den Rucksack",
+   "kh": null,
+   "notes": "nicht bildgenau: Kamera im Körper, zweiter Agent überdeckt n 1010–1046; Größenordnung 35–45 Bilder ab Arm hoch",
+   "agent": "mv1 (0.46 Killcam)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Wiederbeleben: Ring-Bogen erscheint → Ring weg",
+   "category": "stance",
+   "class_or_weapon": "am Boden, vermutlich Wiederbelebungs-Fähigkeit (Hive), kein Helfer im Bild",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "PrettyImpartialGazelleOpieOP",
+   "source_url": "https://www.twitch.tv/dansilverhound/clip/PrettyImpartialGazelleOpieOP",
+   "channel": "DanSilverhound",
+   "upload_date": "2019-12-11",
+   "fps_real": 60,
+   "timestamp": 5.0,
+   "frames": {
+    "file": "DanSilverhound_129822490",
+    "floor_disc": 224,
+    "teal_arc": 300,
+    "being_revived_text": [
+     300,
+     312
+    ],
+    "last_ring": 690,
+    "ring_gone": 691
+   },
+   "duration_frames": 391,
+   "duration_s": 6.51,
+   "pose": "sitzend am Boden, rechte Hand stützt",
+   "kh": null,
+   "notes": "±2; ab Bodenscheibe n 224: 467 B (7,78 s); Ring nicht als lineare Uhr lesbar (Teil außerhalb des Bildes, Kamera dreht); Talente unbekannt",
+   "agent": "mv1 (0.46 Killcam)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Aufstehen nach dem Wiederbeleben",
+   "category": "stance",
+   "class_or_weapon": "Langwaffen am Rucksack",
+   "view": "outside",
+   "capture": "retail",
+   "status": "O",
+   "source_id": "PrettyImpartialGazelleOpieOP",
+   "source_url": "https://www.twitch.tv/dansilverhound/clip/PrettyImpartialGazelleOpieOP",
+   "channel": "DanSilverhound",
+   "upload_date": "2019-12-11",
+   "fps_real": 60,
+   "timestamp": 11.53,
+   "frames": {
+    "file": "DanSilverhound_129822490",
+    "lying": 692,
+    "torso_up": [
+     702,
+     710
+    ],
+    "upright": [
+     716,
+     722
+    ]
+   },
+   "duration_frames": [
+    25,
+    30
+   ],
+   "duration_s": 0.45,
+   "pose": "aus Rücken-/Seitenlage über Sitz in den Stand",
+   "kh": null,
+   "notes": "±4; Effekt und Kameradrehung verdecken das Plateau",
+   "agent": "mv1 (0.46 Killcam)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Form am Boden (sitzend, kniend)",
+   "category": "stance",
+   "class_or_weapon": "zwei Langwaffen am Rucksack, Hände ohne sichtbare Waffe",
+   "view": "outside",
+   "capture": "retail",
+   "status": "O",
+   "source_id": "PrettyImpartialGazelleOpieOP",
+   "source_url": "https://www.twitch.tv/dansilverhound/clip/PrettyImpartialGazelleOpieOP",
+   "channel": "DanSilverhound",
+   "upload_date": "2019-12-11",
+   "fps_real": 60,
+   "timestamp": 3.0,
+   "frames": {
+    "file": "DanSilverhound_129822490",
+    "sitting": [
+     0,
+     690
+    ],
+    "kneeling": [
+     851,
+     1388
+    ],
+    "examples": [
+     180,
+     1000,
+     1180
+    ]
+   },
+   "duration_frames": null,
+   "duration_s": null,
+   "pose": "Episode 1 sitzend, Rumpf fast aufrecht, rechte Hand stützt; Episode 2 kniend, Rumpf ≈ 40–50° vor, rechte Hand am Boden",
+   "kh": null,
+   "notes": "keine KH (Kamera ändert Abstand); Kriechen nicht abgrenzbar",
+   "agent": "mv1 (0.46 Killcam)"
+  },
+  {
+   "game": "The Division 2",
+   "subject": "Übergang Stand → am Boden",
+   "category": "stance",
+   "class_or_weapon": "Langwaffe in der Hand vor dem Treffer",
+   "view": "outside",
+   "capture": "retail",
+   "status": "M",
+   "source_id": "PrettyImpartialGazelleOpieOP",
+   "source_url": "https://www.twitch.tv/dansilverhound/clip/PrettyImpartialGazelleOpieOP",
+   "channel": "DanSilverhound",
+   "upload_date": "2019-12-11",
+   "fps_real": 60,
+   "timestamp": 13.92,
+   "frames": {
+    "file": "DanSilverhound_129822490",
+    "upright_last": 833,
+    "ring_on": 836,
+    "kneeling": [
+     851,
+     857
+    ],
+    "clip_end_still_down": 1388
+   },
+   "duration_frames": [
+    15,
+    20
+   ],
+   "duration_s": null,
+   "pose": "Splitter-Effekt überdeckt den Fall, danach kniend",
+   "kh": null,
+   "notes": "Marker n 836 [M] (n 835 ohne Ring); Körperdauer [O]",
+   "agent": "mv1 (0.46 Killcam)"
   }
  ],
  "player_voices": [
@@ -6379,10 +7291,10 @@
   }
  ],
  "open": [
-  "Destiny 2: Hocke außerhalb von Glitch-Zuständen bei 60/s (0.44 Runde 3: Titan ≈ 0,8 KH bei 30/s, Warlock mit Schwert 0,65 KH im Gleit-Glitch), Stand → Hocke von außen ohne Glitch, geduckt Gehen bei 60/s (Runde 3 nur Titan [O] 30/s), Aufstehen ohne Angriff, Klassensprünge bei 60/s (Titan-Lift seit Runde 3 nur [O] 30/s), Gleiten und Dreifachsprung, Hochziehen, Ausweichen, Sprintwinkel der Waffe von außen",
-  "Destiny 2: Nachladen von außen am Körper je Typ außerhalb der Dawning-Glitch-Haltung; Schrot und Scharfschütze auch am HUD nicht gefunden (Runde 3: Power-Waffe Magazin 3 nur am Symbol, Typ offen); Untertypen im Nachladekatalog",
-  "The Division 2: Weg der Langwaffe beim Ziehen, Wirkung des Holster-Talents, Streuung beim Regulus (60/88), Namen der 13 Seitenwaffen-Showcase-Vorgänge (30/s); halbautomatisches Präzisionsgewehr von außen; Ende der Nachladeanimation; Nachladen in Deckung/Bewegung je Klasse außer Pistole",
-  "The Division 2: Leiter, Abseilen, Kriechen, Wiederbeleben, Granate/Fähigkeit, Blindfeuer bei 60/s (Seil klettern seit 0.44 gemessen); Sprint gegen Laufen",
+  "Destiny 2: Hocke ohne Glitch seit 0.46 an einem Warlock-Gegner gemessen (0,62 KH, 12–13 Bilder je Richtung, Trials-Todeskamera); offen: geduckt Gehen bei 60/s (nur Titan [O] 30/s), Hocke anderer Klassen ohne Glitch, Klassensprünge ohne Glitch (Titan-Lift [O] in Glitch-Clips, 0.46 auch bei 60/s), Gleiten und Dreifachsprung, Hochziehen, Ausweichen, Sprintwinkel der Waffe",
+  "Destiny 2: Nachladen von außen am Körper je Typ (0.46: Primärwaffe steil rechts neben dem Kopf einmal [O], im Fishing-Glitch keine steile Phase); Schrot und Scharfschütze auch am HUD nicht gefunden (Runde 3: Power-Waffe Magazin 3 nur am Symbol, Typ offen); Untertypen im Nachladekatalog",
+  "The Division 2: Weg der Langwaffe beim Ziehen und beim Wechsel Langwaffe ↔ Langwaffe (0.46: Kandidat war eine Kameradrehung), Wirkung des Holster-Talents, Streuung beim Regulus (60/88), Namen der 13 Seitenwaffen-Showcase-Vorgänge (30/s); halbautomatisches Präzisionsgewehr von außen; Ende der Nachladeanimation; Nachladen in Deckung/Bewegung je Klasse außer Pistole",
+  "The Division 2: Leiter, Abseilen, Kriechen, Wiederbeleben mit Helfer (0.46: ohne Helfer 391 Bilder bei 60/s), Granate/Fähigkeit, Blindfeuer bei 60/s (Seil klettern seit 0.44 gemessen); Sprint gegen Laufen",
   "Normaltempo der Showcases außer nis07-5BXuo nicht über eine Uhr belegt"
  ]
 }
