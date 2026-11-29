@@ -62,9 +62,9 @@
             },
             {
               "Phase": "2′ Hocke (Titan)",
-              "Bild": "Lage n 1786–1798",
+              "Bild": "geduckt gehend n 1786–1798, kniend n 1774/1780",
               "Zeit": "–",
-              "Körper": "geduckt gehend 0,78–0,85 KH, kniend 0,74–0,80 KH (±0,04)",
+              "Körper": "geduckt gehend 0,78–0,85 KH, kniend 0,74–0,80 KH (±0,04; KH nur in diesem Fenster)",
               "Arme / Waffe": "Primärwaffe gezogen",
               "Status": "[O] 30/s"
             },
@@ -130,7 +130,7 @@
             },
             {
               "Phase": "2′ Gang (Titan)",
-              "Bild": "n 1540–1798",
+              "Bild": "n 1540–1798 (KH nur n 1786–1798)",
               "Zeit": "–",
               "Körper": "beide Knie stark gebeugt, kurze Schritte; 0,78–0,85 KH",
               "Arme / Waffe": "Arme vorn auf Brusthöhe, Waffe vor dem Körper verdeckt",
@@ -284,7 +284,7 @@
       "code": "D05",
       "game": "Destiny 2",
       "title": "Jäger: Sprung mit Schwert und Luftangriff",
-      "source_line": "Quelle MD-SW n 7524–7597 (60/s, Showcase, Normaltempo nicht über eine Uhr belegt) · Messzeile r-schwertsprung · Gesamt ≈ 73 Bilder bis aufrecht",
+      "source_line": "Quelle MD-SW n 7524–7597 (60/s, Showcase, Normaltempo nicht über eine Uhr belegt) · Messzeile r-schwertsprung · Gesamt ≈ 72–73 Bilder bis aufrecht (Messzeile n ≈ 7596, Koordinatorprüfung n 7597 in repertoire › 6)",
       "kind": "sequence",
       "tables": [
         {
@@ -323,7 +323,7 @@
             },
             {
               "Phase": "4 Aufrichten",
-              "Bild": "≈ 65 → ≈ 73 (n 7589 → ≈ 7597)",
+              "Bild": "≈ 65 → ≈ 72–73 (n 7589 → ≈ 7596/7597)",
               "Zeit": "1,08–≈ 1,22 s",
               "Körper": "8 Bilder bis aufrecht (±2)",
               "Arme / Waffe": "Stand −14°",
@@ -334,6 +334,7 @@
       ],
       "refs": [
         "docs/repertoire.md#r-schwertsprung",
+        "docs/repertoire.md#6-prüfung-und-zählung",
         "docs/repertoire.md#22-destiny-2--messzeilen"
       ],
       "gaps": "Sprunghöhe in KH (die Figur läuft von der Kamera weg), Jäger-Sprung ohne Schwert, Doppel- und Dreifachsprung."
@@ -510,7 +511,7 @@
       "code": "D09",
       "game": "Destiny 2",
       "title": "Schwert in der Schulteransicht (Ruhe, Angriffe, Block, Kamerawechsel)",
-      "source_line": "Quelle Io (Adaptive, „w/ Slow-Motion“ im Titel), Ultraclocked 2026 (Lightweight) · Messzeilen n-s-ein, n-s-aus, n-s-ruhe, n-s-leicht, n-s-schwer, n-s-block · alle Zeiten Medienzeit, Normaltempo für keinen Schwertablauf belegt – Größenordnung",
+      "source_line": "Quelle Io (Adaptive, „w/ Slow-Motion“ im Titel), Ultraclocked 2026 (Lightweight), Aztecross-Clip (Ausstieg); Status [M] nach `data/nahkampf.json` › `third_person` (nur Medienzeit) · Messzeilen n-s-ein, n-s-aus, n-s-ruhe, n-s-leicht, n-s-schwer, n-s-block · alle Zeiten Medienzeit, Normaltempo für keinen Schwertablauf belegt – Größenordnung",
       "kind": "sequence",
       "tables": [
         {
@@ -610,7 +611,7 @@
               "Zeit": "≈ 0,17–0,20 s",
               "Körper": "seitlicher Sprung vom Kamerawechsel bis Sitzen",
               "Arme / Waffe": "–",
-              "Status": "[M]"
+              "Status": "[M] wie in der Messzeile, Fenster 54–57/s"
             },
             {
               "Phase": "Absteigen",
@@ -626,7 +627,7 @@
               "Zeit": "0,60 s",
               "Körper": "–",
               "Arme / Waffe": "–",
-              "Status": "[M]"
+              "Status": "[M] wie in der Messzeile, Fenster 54–57/s"
             }
           ]
         }
@@ -1307,7 +1308,7 @@
               "Status": "[O]"
             },
             {
-              "Phase": "Haltung (Titan, D-HG)",
+              "Phase": "Haltung (Titan, D-HG, a-s-titan-haltung)",
               "Bild": "n 4260",
               "Zeit": "–",
               "Körper": "hinterer Fuß schwingt mit der Sohle zur Kamera bis etwa Kniehöhe, Schultern rollen",
@@ -1323,6 +1324,7 @@
         "docs/aussenansicht.md#a-s-titan-hub",
         "docs/aussenansicht.md#a-g-d2-lauf",
         "docs/aussenansicht.md#a-m-lauf-scout",
+        "docs/aussenansicht.md#a-s-titan-haltung",
         "docs/aussenansicht.md#a-s-titan-turm"
       ],
       "gaps": "Lauf gegen Sprint (keine Eingabeanzeige); Schrittlänge, Fußaufsatz, Kniehub; Gehen; Sprinthaltung mit Waffe."
@@ -1497,7 +1499,7 @@
               "Zeit": "0,00–0,37 s",
               "Körper": "Abbremsen → ruhige Hocke; Figur ≈ 25 % H, Kamera dreht mit",
               "Arme / Waffe": "–",
-              "Status": "[M, vorläufig]"
+              "Status": "[M, vorläufig] wie in der Messzeile, Quelle abschnittsweise 52–60/s"
             },
             {
               "Phase": "2a Hoch an der Barrikade",
@@ -1572,7 +1574,7 @@
               "Phase": "2 Geduckter Lauf",
               "Bild": "0 → 78",
               "Zeit": "–",
-              "Körper": "Rumpf ≈ 45° vorgeneigt, Kopf vor den Hüften, Knie tief (Lage MV-TM n 6404, seitlich)",
+              "Körper": "Lage aus einem anderen Lauf (MV-TM n 6404, seitlich): Rumpf ≈ 45° vorgeneigt, Kopf vor den Hüften, Knie tief; der Lauf n 5548–5626 selbst ist in der Messzeile nicht beschrieben",
               "Arme / Waffe": "Gewehr tief zweihändig ≈ −50°",
               "Status": "[M Lage]"
             },
@@ -2144,8 +2146,16 @@
               "Bild": "+ 7 bis + 10 (dieser Fall n 2880 = Bild 8)",
               "Zeit": "≈ 0,13 s",
               "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2b Lage beim Nachladen",
+              "Bild": "46 (n 2918; in den anderen Fällen n 3364 = Bild 45, n 3616 = Bild 39)",
+              "Zeit": "≈ 0,77 s",
+              "Körper": "–",
               "Arme / Waffe": "Pistole waagrecht vor der Brust ≈ +4° bzw. tief am rechten Oberschenkel ≈ −10°, eine Hand unten am Griff",
-              "Status": "[M] / [M Lage]"
+              "Status": "[M Lage]"
             },
             {
               "Phase": "3 Füllung",
@@ -2168,6 +2178,7 @@
         "docs/repertoire.md#v-dv-93r-kampf",
         "docs/repertoire.md#v-dv-93r-wechsel",
         "docs/repertoire.md#r-dv-regulus",
+        "docs/repertoire.md#r-dv-rapid50",
         "docs/repertoire.md#v-dv-sb-seiten"
       ],
       "gaps": "welche Hand die 93R in der Deckung hält (von hinten nicht sicher); Wirkung des Holster-Talents (DCH); Streuung beim Regulus."
@@ -2277,7 +2288,7 @@
         "docs/repertoire.md#v-dv-weg-abbruch",
         "docs/repertoire.md#v-dv-zieh-lauf"
       ],
-      "gaps": "Weg der Langwaffe beim Ziehen (vor dem Körper verdeckt), Wirkung des Holster-Talents, Ziehen der Langwaffe aus dem Stand ohne Seitenwaffe."
+      "gaps": "Lage der Hand beim Wegstecken (die Messzeile sagt nur „Hand leer, Revolver im Holster“), Weg der Langwaffe beim Ziehen (vor dem Körper verdeckt), Wirkung des Holster-Talents, Ziehen der Langwaffe aus dem Stand ohne Seitenwaffe."
     },
     {
       "id": "an-dv-halteposen",

@@ -6,7 +6,7 @@
   Arme/Waffe und Status je Phase, Schlüsselposen, gezählte Abstände, Varianten und Lücken; jede Zahl mit Anker auf ihre Messzeile, keine neue Messung.
   Dazu eine Liste „nicht beschreibbar“ (14 Zeilen, z. B. Jäger-Ausweichen, Division-Leiter).
 - **Daten:** `data/animationen.json` (schema_version 1, Index mit Tabellen, Ankern und Lücken), Test `tests/test_animationen_data.py` (Anker vorhanden, Doc und Index ohne Abweichung).
-- **Anker:** 47 Messzeilen in `repertoire.md` und `aussenansicht.md` ohne benannten Anker haben einen bekommen (Inhalt unverändert).
+- **Anker:** 49 Messzeilen in `repertoire.md` und `aussenansicht.md` ohne benannten Anker haben einen bekommen (Inhalt unverändert).
 - Bericht: [versions/0.md › 0.45.0](docs/versions/0.md#0450-cadence--2026-11-29).
 
 ## 0.44.0 „Vantage“ – neue Quellen für die offenen Posen- und Nachladepunkte (Destiny 2, The Division 2)

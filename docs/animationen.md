@@ -74,7 +74,7 @@ Quelle MD6-RB (59/s, Gleit-Glitch, Warlock, Schwert Arc in der Hand) · Messzeil
 | 1 Absenken (Warlock) | 0 → 11 / 11 / 9 (n 526 → 537; 1265 → 1276; 1390 → 1399) | 0,00–0,18 s | Knie knicken zuerst, der Rumpf sinkt fast senkrecht; Ende = Plateau der Rückenwaffen-Unterkante | Schwert steht senkrecht und erlischt | [M] Glitch-Zustand |
 | 2 Hocke (Warlock) | Lage n 1276–1284 | – | **0,65 KH** (±0,04; Helm 43,0 → 56,8 % H über demselben Bodenpunkt, 26 gegen 40 pp) | Klinge senkrecht (< 1°), rechte Hand vor der rechten Schulter; das Schwert sinkt nur ≈ 0,06–0,09 KH, der Kopf 0,35 KH | [M] Glitch-Zustand |
 | 3 Aufstehen (Warlock) | 0 → 5 (n 444 → 449; 1184 → 1189) | 0,00–0,08 s | richtet sich **beim Ausholen** eines Schwertschlags auf | Klinge schwingt über die rechte Schulter | [M] Glitch-Zustand |
-| 2′ Hocke (Titan) | Lage n 1786–1798 | – | geduckt gehend **0,78–0,85 KH**, kniend 0,74–0,80 KH (±0,04) | Primärwaffe gezogen | [O] 30/s |
+| 2′ Hocke (Titan) | geduckt gehend n 1786–1798, kniend n 1774/1780 | – | geduckt gehend **0,78–0,85 KH**, kniend 0,74–0,80 KH (±0,04; KH nur in diesem Fenster) | Primärwaffe gezogen | [O] 30/s |
 | 3′ Aufstehen (Titan) | 0 → ≈ 20 (n 1798 → 1818–1824) | ≈ 0,33 s | Aufstehen im Schritt, ohne Halt | – | [O] 30/s, ±4 |
 
 - **Schlüsselposen:** (1) Stand → (2) Hocke mit fast senkrecht abgesenktem Rumpf; beim Warlock bleibt die Klinge senkrecht und relativ hoch gehalten ([v-d2-rb-schwert](repertoire.md#v-d2-rb-schwert)).
@@ -97,7 +97,7 @@ Quelle MD3-GH (30/s, Glitch-Kamera, Turm), MD5-JB (echt ≈ 30/s, Mars) · Messz
 |---|---|---|---|---|---|
 | 1 Übergang in den geduckten Gang (Jäger) | 0 → ≈ 14 bei 30/s (n 126 → 140) | – | – | – | [O] 30/s, Größenordnung |
 | 2 Gang (Jäger) | n 140–152 | – | Knie stark gebeugt, kurze Schritte, Rumpf ≈ 15–25° vorgeneigt (Schätzung) | Arme angewinkelt; im Turm sind Waffen stets verstaut | [O] 30/s |
-| 2′ Gang (Titan) | n 1540–1798 | – | beide Knie stark gebeugt, kurze Schritte; **0,78–0,85 KH** | Arme vorn auf Brusthöhe, Waffe vor dem Körper verdeckt | [O] 30/s |
+| 2′ Gang (Titan) | n 1540–1798 (KH nur n 1786–1798) | – | beide Knie stark gebeugt, kurze Schritte; **0,78–0,85 KH** | Arme vorn auf Brusthöhe, Waffe vor dem Körper verdeckt | [O] 30/s |
 | 3 Aufstehen im Schritt (Titan) | 0 → ≈ 20 (n 1798 → 1818–1824) | ≈ 0,33 s | ohne Halt | – | [O] 30/s, ±4 |
 
 - **Schlüsselpose:** stark gebeugte Knie mit kurzen Schritten; beim Titan die Arme vorn auf Brusthöhe.
@@ -124,7 +124,7 @@ Quelle H-NC n 2290–2327 (60/s, Bug-Kamera) · Messzeile [a-m-rutschen](aussena
 - **Varianten:**
   - **Mit Langwaffe in der Hand (Jäger):** ein Bein vorn gestreckt, das andere untergeschlagen, Rumpf aufrecht; Waffe **beidhändig vor der Brust, Mündung ≈ −30 bis −40°**;
     Absenken → Aufrichten ≈ 0,53 s ([v-d2-rutschen-waffe](repertoire.md#v-d2-rutschen-waffe), [O] 30/s, ein Beispiel, Glitch-Kamera, Typ unbekannt).
-  - **Mit Schwert (Titan, von vorn):** Beinlage wie oben, Rumpf aufrecht; **Schwert bleibt senkrecht in der rechten Hand** wie im Stand ([r-rutschen-vorn](repertoire.md#r-rutschen-vorn), [O]/[M Lage], Selfie-Glitch, keine KH).
+  - **Mit Schwert (Titan, von vorn):** ein Bein gestreckt vorn, das andere angewinkelt, Rumpf aufrecht; **Schwert bleibt senkrecht in der rechten Hand** wie im Stand ([r-rutschen-vorn](repertoire.md#r-rutschen-vorn), [O]/[M Lage], Selfie-Glitch, keine KH).
   - **Umriss eines Gegners:** Rumpf tief, Beine weit vor und zurück, fast waagrecht ([v-d2-rutschen-umriss](repertoire.md#v-d2-rutschen-umriss), [O], keine Dauer, keine KH).
   - **Ego, Handkanone:** Waffe ≈ 10 % nach unten rechts, geneigt (Bestand in [repertoire › 3.4](repertoire.md#34-waffenhaltung-je-körperpose)).
   - **Kein Rutschen:** das Gleiten in eingefrorener Hockpose (Glitch) hat **kein gestrecktes Vorderbein** ([v-d2-rb-gleiten](repertoire.md#v-d2-rb-gleiten)).
@@ -155,14 +155,14 @@ Quelle H-CC (59,94/s, Bug-Kamera) · Messzeile [a-m-landung](aussenansicht.md#a-
 <a id="an-d2-jaeger-schwertsprung"></a>
 ### D05 · Destiny 2 · Jäger: Sprung mit Schwert und Luftangriff
 
-Quelle MD-SW n 7524–7597 (60/s, Showcase, Normaltempo nicht über eine Uhr belegt) · Messzeile [r-schwertsprung](repertoire.md#r-schwertsprung) · Gesamt **≈ 73 Bilder** bis aufrecht
+Quelle MD-SW n 7524–7597 (60/s, Showcase, Normaltempo nicht über eine Uhr belegt) · Messzeile [r-schwertsprung](repertoire.md#r-schwertsprung) · Gesamt **≈ 72–73 Bilder** bis aufrecht (Messzeile n ≈ 7596, Koordinatorprüfung n 7597 in [repertoire › 6](repertoire.md#6-prüfung-und-zählung))
 
 | Phase | Bild | Zeit | Körper | Arme / Waffe | Status |
 |---|---|---|---|---|---|
 | 1 Absprung | 0 (n 7524) | 0,00 s | – | Klinge −11° rechts-hinten | [M] |
 | 2 Luft mit Angriff | 0 → ≈ 65 (n 7524 → 7589) | 0,00–1,08 s (±2 Bilder) | Luftphase **einschließlich Angriff in der Luft** – keine reine Sprungdauer | – | [M] |
 | 3 Aufsatz | ≈ 65 (n 7589) | 1,08 s | **tiefe Kniebeuge**, Staub | Klinge +7° waagrecht rechts | [M] |
-| 4 Aufrichten | ≈ 65 → ≈ 73 (n 7589 → ≈ 7597) | 1,08–≈ 1,22 s | 8 Bilder bis aufrecht (±2) | Stand −14° | [M] |
+| 4 Aufrichten | ≈ 65 → ≈ 72–73 (n 7589 → ≈ 7596/7597) | 1,08–≈ 1,22 s | 8 Bilder bis aufrecht (±2) | Stand −14° | [M] |
 
 - **Schlüsselposen:** Absprung mit Klinge tief rechts-hinten → Landung in tiefer Kniebeuge mit waagrechter Klinge.
 - **Kurvenverlauf:** gezählt Luft ≈ 65 Bilder und Aufrichten 8 Bilder; der Verlauf in der Luft ist nicht gemessen.
@@ -228,7 +228,7 @@ meist **35–37 Bilder (0,58–0,62 s)**, über 12 Supers 12–55 Bilder (±2)
 <a id="an-d2-schwert"></a>
 ### D09 · Destiny 2 · Schwert in der Schulteransicht (Ruhe, Angriffe, Block, Kamerawechsel)
 
-Quelle Io (Adaptive, „w/ Slow-Motion“ im Titel), Ultraclocked 2026 (Lightweight) · Messzeilen [n-s-ein](nahkampf.md#n-s-ein), [n-s-aus](nahkampf.md#n-s-aus), [n-s-ruhe](nahkampf.md#n-s-ruhe),
+Quelle Io (Adaptive, „w/ Slow-Motion“ im Titel), Ultraclocked 2026 (Lightweight), Aztecross-Clip (Ausstieg); Status [M] nach `data/nahkampf.json` › `third_person` (nur Medienzeit) · Messzeilen [n-s-ein](nahkampf.md#n-s-ein), [n-s-aus](nahkampf.md#n-s-aus), [n-s-ruhe](nahkampf.md#n-s-ruhe),
 [n-s-leicht](nahkampf.md#n-s-leicht), [n-s-schwer](nahkampf.md#n-s-schwer), [n-s-block](nahkampf.md#n-s-block) · **alle Zeiten Medienzeit, Normaltempo für keinen Schwertablauf belegt** – Größenordnung
 
 | Phase | Bild | Zeit | Körper | Arme / Waffe | Status |
@@ -253,9 +253,9 @@ Quelle MD-SP (Fenster 54–57/s, Showcase) · Messzeile [r-sparrow](repertoire.m
 
 | Phase | Bild | Zeit | Körper | Arme / Waffe | Status |
 |---|---|---|---|---|---|
-| Aufsteigen | 0 → ≈ 10–12 (n 38 → 48) | ≈ 0,17–0,20 s | seitlicher Sprung vom Kamerawechsel bis Sitzen | – | [M] |
+| Aufsteigen | 0 → ≈ 10–12 (n 38 → 48) | ≈ 0,17–0,20 s | seitlicher Sprung vom Kamerawechsel bis Sitzen | – | [M] wie in der Messzeile, Fenster 54–57/s |
 | Absteigen | 0 (Sitzen n 8758) → 22 (n 8780, Figur neben dem Fahrzeug) | 0,37 s | Fuß am Boden – bei n 8780 am Bild nicht sicher | – | [M], teilweise bestätigt |
-| Schnitt in Ego | 36 (n 8794) | 0,60 s | – | – | [M] |
+| Schnitt in Ego | 36 (n 8794) | 0,60 s | – | – | [M] wie in der Messzeile, Fenster 54–57/s |
 
 - **Schlüsselposen:** seitlicher Sprung auf den Sitz; Figur neben dem Fahrzeug.
 - **Kurvenverlauf:** nicht gemessen (Fenster teils unter 55/s, ±2).
@@ -469,7 +469,7 @@ Zyklus **35,1 Bilder (0,585 s) = 3,41 Schritte/s** [M, vorläufig]
 |---|---|---|---|---|---|
 | Zyklus (Titan, H-CC) | 0 → 35 / 70 / 105 / 141 (n 3560 / 3595 / 3630 / 3665 / 3701) | Zyklen 35 / 35 / 35 / 36 Bilder | ganze Figur an fester Vorlage, vier Zyklen | Langwaffe auf dem Rücken | [M, vorläufig] |
 | Auf und Ab (Titan, D-HG) | Hochpunkte im Abstand 16–18 Bilder | – | **ein Ausschlag je Schritt** senkrecht, **einer je Zyklus** seitlich (≈ 35 Bilder) | – | [O] |
-| Haltung (Titan, D-HG) | n 4260 | – | hinterer Fuß schwingt mit der Sohle zur Kamera bis etwa Kniehöhe, Schultern rollen | Ellbogen stark gebeugt und seitlich abstehend – **zum gezogenen Schwert** gehörig | [O] |
+| Haltung (Titan, D-HG, [a-s-titan-haltung](aussenansicht.md#a-s-titan-haltung)) | n 4260 | – | hinterer Fuß schwingt mit der Sohle zur Kamera bis etwa Kniehöhe, Schultern rollen | Ellbogen stark gebeugt und seitlich abstehend – **zum gezogenen Schwert** gehörig | [O] |
 
 - **Schlüsselposen:** nicht abgrenzbar (Spiegelpose nach ≈ 17 Bildern nur als flache Spitze, [a-s-titan-lauf](aussenansicht.md#a-s-titan-lauf)).
 - **Kurvenverlauf:** gezählt die Zykluslänge (oben); die Hubgröße ist kein Messwert (grob 10–20 px senkrecht bei 300 px Figurhöhe, NCC unter der Schwelle).
@@ -513,7 +513,7 @@ Quellen MV-TM (57–60/s in den Messfenstern, linkes Teilbild), MV-LG (Fenster 5
 
 | Phase | Bild | Zeit | Körper | Arme / Waffe | Status |
 |---|---|---|---|---|---|
-| 1 Abbremsen → ruhige Hocke (Auto) | 0 → 22 (n 25748 → 25770) | 0,00–0,37 s | Abbremsen → ruhige Hocke; Figur ≈ 25 % H, Kamera dreht mit | – | [M, vorläufig] |
+| 1 Abbremsen → ruhige Hocke (Auto) | 0 → 22 (n 25748 → 25770) | 0,00–0,37 s | Abbremsen → ruhige Hocke; Figur ≈ 25 % H, Kamera dreht mit | – | [M, vorläufig] wie in der Messzeile, Quelle abschnittsweise 52–60/s |
 | 2a Hoch an der Barrikade | n 5494 | – | aufrecht, Bezug **1,0 KH** (59 pp) | schräg vor der Hüfte −45°, rechte Hand am Griff, linke am Handschutz | [M] |
 | 2b Seitlich am Pfeiler | n 6456 / 6500 | – | angelehnt **0,92 KH** | senkrecht dicht am Körper ≈ −90°, beidhändig | [M] |
 | 2c Niedrig (Hocke) | n 5650 | – | **0,64 KH** (±0,05; Koordinator 0,63) | vor dem Oberschenkel ≈ −35° (Verlauf n 5630–5670 −25 bis −38°), beidhändig | [M] |
@@ -533,7 +533,7 @@ Gesamt **78 Bilder (1,30 s) ±2**
 | Phase | Bild | Zeit | Körper | Arme / Waffe | Status |
 |---|---|---|---|---|---|
 | 1 Hohe Deckung verlassen | 0 (n 5548) | 0,00 s | – | – | [M] |
-| 2 Geduckter Lauf | 0 → 78 | – | Rumpf **≈ 45° vorgeneigt**, Kopf vor den Hüften, Knie tief (Lage MV-TM n 6404, seitlich) | Gewehr tief zweihändig ≈ −50° | [M Lage] |
+| 2 Geduckter Lauf | 0 → 78 | – | Lage aus einem **anderen** Lauf (MV-TM n 6404, seitlich): Rumpf **≈ 45° vorgeneigt**, Kopf vor den Hüften, Knie tief; der Lauf n 5548–5626 selbst ist in der Messzeile nicht beschrieben | Gewehr tief zweihändig ≈ −50° | [M Lage] |
 | 3 Ruhige Hocke in niedriger Deckung | 78 (n 5626) | 1,30 s | Hocke (0,64 KH, V01) | – | [M] |
 
 - **Schlüsselpose:** geduckter Lauf mit ≈ 45° vorgeneigtem Rumpf und tiefer Waffe.
@@ -713,7 +713,8 @@ Quellen V-DF (59–60/s, 93R), V-DS2 (≈ 60/s, Diceros, DCH), V-EK (≈ 60/s, R
 | Phase | Bild | Zeit | Körper | Arme / Waffe | Status |
 |---|---|---|---|---|---|
 | 1 Letzter Schuss | 0 (n 2872, 01 → 00) | 0,00 s | Hocke hinter Deckung | – | [M] |
-| 2 Start (Ziffern gedimmt) | + 7 bis + 10 (dieser Fall n 2880 = Bild 8) | ≈ 0,13 s | – | Pistole **waagrecht vor der Brust ≈ +4°** bzw. tief am rechten Oberschenkel ≈ −10°, eine Hand unten am Griff | [M] / [M Lage] |
+| 2 Start (Ziffern gedimmt) | + 7 bis + 10 (dieser Fall n 2880 = Bild 8) | ≈ 0,13 s | – | – | [M] |
+| 2b Lage beim Nachladen | 46 (n 2918; in den anderen Fällen n 3364 = Bild 45, n 3616 = Bild 39) | ≈ 0,77 s | – | Pistole **waagrecht vor der Brust ≈ +4°** bzw. tief am rechten Oberschenkel ≈ −10°, eine Hand unten am Griff | [M Lage] |
 | 3 Füllung | 94 (n 2966, 00 → 31) | 1,57 s | – | – | [M] |
 
 **Revolver Diceros, leer (n 746):** letzter Schuss Bild 0 → Start 15 (n 761) → **Füllung 79** (n 825) → hell 86 (n 832); Start → Füllung **64 Bilder (1,07 s)**.
@@ -724,7 +725,8 @@ Quellen V-DF (59–60/s, 93R), V-DS2 (≈ 60/s, Diceros, DCH), V-EK (≈ 60/s, R
   - 93R teilweise: Start → Füllung **74 / 76 Bilder**, ≈ 11 kürzer als leer (85–87) ([v-dv-93r-teil](repertoire.md#v-dv-93r-teil)); im Kampf mit anderem Build 59 / 76 / 80 ab Start ([v-dv-93r-kampf](repertoire.md#v-dv-93r-kampf)).
   - Bewegung in der Deckung verlängert das Nachladen nicht ([v-dv-93r-wechsel](repertoire.md#v-dv-93r-wechsel), [V02](#an-dv-c2c)).
   - Regulus: Start → Füllung **60 bzw. 88 Bilder** an derselben Stelle, Ursache nicht sichtbar ([v-dv-regulus-leer](repertoire.md#v-dv-regulus-leer)); 0.43 [O]: rechte Hand hebt den Revolver steil neben den Kopf ≈ 80–90° ([r-dv-regulus](repertoire.md#r-dv-regulus)).
-  - Pistole Rapid 50 und 13 Showcase-Vorgänge (Start → bereit 100–116 Bilder) nur [O], 28–30/s ([v-dv-sb-seiten](repertoire.md#v-dv-sb-seiten)).
+  - Pistole Rapid 50: 67 Bilder ab letztem Schuss bis voll, Hände nicht sichtbar ([r-dv-rapid50](repertoire.md#r-dv-rapid50), [O], 28/s).
+  - 13 Showcase-Vorgänge ohne Waffennamen: Start → bereit 100–116 Bilder ([v-dv-sb-seiten](repertoire.md#v-dv-sb-seiten), [O], 30/s).
 - **Lücken:** welche Hand die 93R in der Deckung hält (von hinten nicht sicher); Wirkung des Holster-Talents (DCH); Streuung beim Regulus.
 
 <a id="an-dv-ziehen"></a>
@@ -754,14 +756,14 @@ HUD: ∞ nach 7, Magazinzahl nach 17 Bildern. Die Langwaffe ist dabei vor dem K�
 | 3 Langwaffe vom Rücken | 12 → 14 (n 330–332) | 0,20–0,23 s | – | Langwaffe kippt vom Rücken | [M] |
 | 4 Anschlag | 22 → 24 (n 340–342) | 0,37–0,40 s | – | Langwaffe im Anschlag | [M] |
 
-- **Schlüsselposen:** Hand an der rechten Hüfte (beide Richtungen); Reihenfolge beim Wegstecken: **erst Revolver weg, dann Langwaffe vom Rücken**.
+- **Schlüsselposen:** beim Ziehen die Hand an der rechten Hüfte; Reihenfolge beim Wegstecken: **erst Revolver weg, dann Langwaffe vom Rücken**.
 - **Kurvenverlauf:** gezählt die Phasengrenzen bei 60/s.
 - **Varianten:**
   - **Bestand V-DS (53/s, Untergrenze):** Langwaffe schwingt ab n 2925, Revolver in der Hand +12, Arm im Anschlag +18 (0,30 s), ruhig +22 ([a-r-dv-wechsel](aussenansicht.md#a-r-dv-wechsel)).
   - **Pistole TDI Kard (24–28/s, [O]):** Gewehr über die rechte Schulter zum Rucksack → rechte Hand an die rechte Hüfte → Pistole in der Hand, dann einhändig tief vor der Hüfte; ≈ 18–20 Bilder ab Gewehr weg ([r-dv-ziehen](repertoire.md#r-dv-ziehen)).
   - **Wechsel mit Abbruch des Nachladens (DCH):** Revolver steil über der rechten Schulter, vom Verschwinden des Revolvers bis Langwaffe im Anschlag ≈ 12 Bilder ([v-dv-weg-abbruch](repertoire.md#v-dv-weg-abbruch)).
   - **Im geduckten Lauf (DCH, [O]):** rechter Arm vorn in Schulterhöhe, Langwaffe senkrecht am Rücken, ≤ 9 Bilder, Beginn verdeckt ([v-dv-zieh-lauf](repertoire.md#v-dv-zieh-lauf)).
-- **Lücken:** Weg der Langwaffe beim Ziehen (vor dem Körper verdeckt), Wirkung des Holster-Talents, Ziehen der Langwaffe aus dem Stand ohne Seitenwaffe.
+- **Lücken:** Lage der Hand beim Wegstecken (die Messzeile sagt nur „Hand leer, Revolver im Holster“), Weg der Langwaffe beim Ziehen (vor dem Körper verdeckt), Wirkung des Holster-Talents, Ziehen der Langwaffe aus dem Stand ohne Seitenwaffe.
 
 <a id="an-dv-halteposen"></a>
 ### V12 · The Division 2 · Halteposen je Körperpose
@@ -814,9 +816,10 @@ Keine Messzeile mit Bild oder Form – deshalb kein Abschnitt. Gründe und Wege 
 
 1. **Zähler ≠ Ende der Animation:** In Destiny springt der Zähler in zwei Fällen 9–13 Bilder vor dem Ende der steilen Phase ([D11](#an-d2-nachladen-primaer)), bei H-CT liegt er in der zweiten steilen Phase
    (Bild 63 von ≈ 78); in Division ist das Ende der Körperanimation nie sichtbar ([V07](#an-dv-nachladen-magazin)). Zeiten „bis HUD“ sind keine Animationsdauern.
-2. **Steil neben dem Kopf** ist die gemeinsame Nachladeform der Langwaffen beider Spiele von außen ([D11](#an-d2-nachladen-primaer), [V07](#an-dv-nachladen-magazin)); Ausnahmen sind Gurt-MG
-   (waagrecht, [V08](#an-dv-nachladen-gurt)), Röhrenflinte (tief, [V09](#an-dv-nachladen-einzel)) und die Seitenwaffe in der Deckung (waagrecht, [V10](#an-dv-nachladen-seitenwaffe)).
-3. **Kurze Flanken, lange Lage:** Beim Rutschen (3 + 25 + 5 Bilder, [D03](#an-d2-rutschen)) und beim Ducken (9–11 Bilder hinunter, [D01](#an-d2-ducken)) liegen die Übergänge unter 0,2 s.
+2. **Steil neben dem Kopf** ist die häufigste Nachladeform der Langwaffen beider Spiele von außen ([D11](#an-d2-nachladen-primaer), [V07](#an-dv-nachladen-magazin)). Ausnahmen bei Langwaffen: Gurt-MG
+   (waagrecht, [V08](#an-dv-nachladen-gurt)), Röhrenflinte (tief, [V09](#an-dv-nachladen-einzel)), Destiny-Granatwerfer von außen (≈ waagrecht, keine steile Phase sichtbar, [D16](#an-d2-nachladen-werfer))
+   und Division kniend in niedriger Deckung (≈ −30°, ein Beispiel mit Talenten, [V01](#an-dv-deckung)). Seitenwaffen in Division: im Stand steil, in der Deckung waagrecht oder tief ([V10](#an-dv-nachladen-seitenwaffe)).
+3. **Kurze Übergänge beim Rutschen und beim Ducken des Warlocks:** Rutschen 3 + 25 + 5 Bilder ([D03](#an-d2-rutschen)); Ducken hinunter 9–11, hinauf über den Schwertschlag 5 Bilder (Warlock, Glitch, [D01](#an-d2-ducken)) – die Dauer der Hocke ist nicht gemessen. Gegenbeispiel: das Titan-Aufstehen im Schritt dauert ≈ 20 Bilder (0,33 s, [O] 30/s).
 4. **Landungen aus dem Lauf ohne Hocke, nach Angriff oder großer Höhe mit Hocke:** Titan 4–7 Bilder bis Laufschritt ([D04](#an-d2-landung)), Lift ohne Abfanghocke ([D06](#an-d2-titan-lift)); Hocke nach
    Luftangriff 8 Bilder ([D05](#an-d2-jaeger-schwertsprung)), Division Mauer +18 bzw. Rolle +48 ([V04](#an-dv-hindernis)).
 5. **Division-Akrobatik mit freien Händen** (Rolle, Mauer, Seil), **Destiny-Schwert in der Hand** (Hocke, Rutschen, Sprung) – zwei Lösungen für Waffe und Bewegung.
@@ -826,6 +829,6 @@ Keine Messzeile mit Bild oder Form – deshalb kein Abschnitt. Gründe und Wege 
 - **Grundlage:** nur Messzeilen und JSON-Einträge von REF 0.25–0.44 ([repertoire.md](repertoire.md), [aussenansicht.md](aussenansicht.md), [nachladen.md](nachladen.md), [wechsel.md](wechsel.md),
   [nahkampf.md](nahkampf.md), [`data/repertoire.json`](../data/repertoire.json)); kein Download, keine neue Messung, keine neue Bewertung.
 - **Bildnummern relativ zu Bild 0** sind aus den Quellbildern der Messzeile gerechnet; Zeiten der nachladen.md-Zeilen (Quellzeit in s) sind als (t − t₀) × 60 auf ganze Bilder gerundet.
-- **Neue Anker in Bestandsdocs:** 47 Messzeilen ohne Anker in [repertoire.md](repertoire.md) und [aussenansicht.md](aussenansicht.md) haben einen benannten Anker bekommen (Inhalt unverändert), damit jede Zahl hier
+- **Neue Anker in Bestandsdocs:** 49 Messzeilen ohne Anker in [repertoire.md](repertoire.md) und [aussenansicht.md](aussenansicht.md) haben einen benannten Anker bekommen (Inhalt unverändert), damit jede Zahl hier
   über einen Anker verweist.
 - **Zählung:** 32 Beschreibungen (Destiny 20, Division 12), 14 Zeilen „nicht beschreibbar“; `data/animationen.json` › `animations` mit denselben 32 Einträgen.

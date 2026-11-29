@@ -29,6 +29,27 @@ def linked_refs(body: str) -> set[str]:
     return refs
 
 
+def plain(text: str) -> str:
+    text = re.sub(r"\[([^\]]*)\]\(([^)\s]*)\)", lambda m: m.group(1), text)
+    return text.replace("**", "").strip()
+
+
+def doc_tables(body: str) -> list[list[list[str]]]:
+    tables, current = [], None
+    for line in body.split("\n"):
+        if line.startswith("|"):
+            if set(line.replace("|", "").strip()) <= set("- "):
+                continue
+            cells = [plain(c) for c in line.strip().strip("|").split(" | ")]
+            current = [cells] if current is None else current + [cells]
+        elif current is not None:
+            tables.append(current)
+            current = None
+    if current:
+        tables.append(current)
+    return tables
+
+
 class HeaderTests(unittest.TestCase):
     def test_header(self):
         self.assertEqual(next(iter(DATA)), "schema_version")
@@ -86,6 +107,19 @@ class DriftTests(unittest.TestCase):
             with self.subTest(entry["id"]):
                 self.assertEqual(linked_refs(found[entry["id"]]), set(entry["refs"]))
                 self.assertIn(f"### {entry['code']} · {entry['game']} · {entry['title']}", found[entry["id"]])
+
+    def test_tables_and_gaps_match_the_doc(self):
+        found = sections()
+        for entry in DATA["animations"]:
+            with self.subTest(entry["id"]):
+                tables = doc_tables(found[entry["id"]])
+                self.assertEqual(len(tables), len(entry["tables"]))
+                for doc_table, table in zip(tables, entry["tables"]):
+                    self.assertEqual(doc_table[0], table["columns"])
+                    self.assertEqual(doc_table[1:], [list(row.values()) for row in table["rows"]])
+                gaps = re.search(r"\*\*Lücken:\*\*(.*?)(?=\n- |\n\n|\Z)", found[entry["id"]], flags=re.S)
+                self.assertIsNotNone(gaps)
+                self.assertEqual(plain(" ".join(part.strip() for part in gaps.group(1).split("\n"))), entry["gaps"])
 
 
 if __name__ == "__main__":
