@@ -5892,7 +5892,7 @@
    "duration_s": null,
    "pose": "Knie stark gebeugt, linker Fuß bleibt, rechter Fuß nach hinten/tief, Mantel gespreizt",
    "kh": 0.62,
-   "notes": "Helm bis Fuß im selben Bild: Stand 65,6–65,8 pp, Hocke 40,9–41,2 pp; ±0,03; Todeskamera neigt sich mit (−14,6 pp H), Maßstab 1,00",
+   "notes": "Helm bis Fuß im selben Bild: Stand 65,6–65,8 pp, Hocke 40,9–41,2 pp; ±0,03; Todeskamera neigt sich mit (−14,6 pp H), Maßstab 1,00; KH am stehenden linken Fuß – am versetzten rechten Fuß ≈ 0,70 (Zweitablesung 0,65–0,77), am selben Fuß nicht nachgemessen; ±0,03 nur Ablesefehler",
    "agent": "mk1 (0.46 Killcam)"
   },
   {
@@ -5909,43 +5909,45 @@
    "upload_date": "2023-08-30",
    "fps_real": 60,
    "timestamp": 13.63,
-   "frames": [
-    [
-     786,
-     799
-    ],
-    [
-     817,
-     829
-    ],
-    [
-     845,
-     857
-    ],
-    [
-     873,
-     885
-    ],
-    [
-     903,
-     915
-    ],
-    [
-     931,
-     943
-    ],
-    [
-     959,
-     971
-    ],
-    [
-     987,
-     999
+   "frames": {
+    "cycles": [
+     [
+      786,
+      799
+     ],
+     [
+      817,
+      829
+     ],
+     [
+      845,
+      857
+     ],
+     [
+      873,
+      885
+     ],
+     [
+      903,
+      915
+     ],
+     [
+      931,
+      943
+     ],
+     [
+      959,
+      971
+     ],
+     [
+      987,
+      999
+     ]
     ]
-   ],
+   },
    "duration_frames": 12,
    "duration_s": 0.2,
-   "pose": "Kopf sinkt gleichförmig ≈ 2,1 pp H je Bild (0,032 KH/Bild), kein Auslaufen",
+   "pose": "Kopf sinkt am Anfang und am Ende je ≈ 2,1 pp H je Bild (0,032 KH/Bild), Mitte nicht lesbar",
    "kh": null,
    "notes": "13/12/12/12/12/12/12/12 Bilder ±1; Ende = erstes Bild innerhalb 0,6 pp des Tiefstwerts der Helm-Welt-Lage; Mitte hinter dunkler Wand nicht lesbar; Kamera beginnt 1 Bild früher",
    "agent": "mk1 (0.46 Killcam)"
@@ -5964,43 +5966,45 @@
    "upload_date": "2023-08-30",
    "fps_real": 60,
    "timestamp": 13.86,
-   "frames": [
-    [
-     801,
-     813
-    ],
-    [
-     831,
-     843
-    ],
-    [
-     858,
-     871
-    ],
-    [
-     886,
-     899
-    ],
-    [
-     917,
-     929
-    ],
-    [
-     945,
-     957
-    ],
-    [
-     974,
-     987
-    ],
-    [
-     1003,
-     1015
+   "frames": {
+    "cycles": [
+     [
+      801,
+      813
+     ],
+     [
+      831,
+      843
+     ],
+     [
+      858,
+      871
+     ],
+     [
+      886,
+      899
+     ],
+     [
+      917,
+      929
+     ],
+     [
+      945,
+      957
+     ],
+     [
+      974,
+      987
+     ],
+     [
+      1003,
+      1015
+     ]
     ]
-   ],
+   },
    "duration_frames": 12,
    "duration_s": 0.2,
-   "pose": "symmetrisch zum Absenken, ≈ 2,1 pp H je Bild",
+   "pose": "symmetrisch zum Absenken, am Anfang und am Ende je ≈ 2,1 pp H je Bild",
    "kh": null,
    "notes": "12/12/13/13/12/12/13/12 Bilder ±1; Ende = erstes Bild im Stand-Plateau (±0,6 pp); kein Angriff, kein Glitch",
    "agent": "mk1 (0.46 Killcam)"
@@ -6643,7 +6647,7 @@
    "game": "The Division 2",
    "subject": "Wiederbeleben: Ring-Bogen erscheint → Ring weg",
    "category": "stance",
-   "class_or_weapon": "am Boden, vermutlich Wiederbelebungs-Fähigkeit (Hive), kein Helfer im Bild",
+   "class_or_weapon": "am Boden, kein kniender Helfer im Bild; vermutlich Wiederbelebungs-Fähigkeit (Hive) [O]",
    "view": "outside",
    "capture": "retail",
    "status": "M",
@@ -6751,7 +6755,7 @@
    "class_or_weapon": "Langwaffe in der Hand vor dem Treffer",
    "view": "outside",
    "capture": "retail",
-   "status": "M",
+   "status": "O",
    "source_id": "PrettyImpartialGazelleOpieOP",
    "source_url": "https://www.twitch.tv/dansilverhound/clip/PrettyImpartialGazelleOpieOP",
    "channel": "DanSilverhound",
@@ -6775,7 +6779,7 @@
    "duration_s": null,
    "pose": "Splitter-Effekt überdeckt den Fall, danach kniend",
    "kh": null,
-   "notes": "Marker n 836 [M] (n 835 ohne Ring); Körperdauer [O]",
+   "notes": "Marker n 836 [M] (n 835 ohne Ring, rote Pixel 587 → 15 776); Körperdauer 15–20 Bilder nur [O] (Splitter-Effekt)",
    "agent": "mv1 (0.46 Killcam)"
   }
  ],
@@ -7294,7 +7298,7 @@
   "Destiny 2: Hocke ohne Glitch seit 0.46 an einem Warlock-Gegner gemessen (0,62 KH, 12–13 Bilder je Richtung, Trials-Todeskamera); offen: geduckt Gehen bei 60/s (nur Titan [O] 30/s), Hocke anderer Klassen ohne Glitch, Klassensprünge ohne Glitch (Titan-Lift [O] in Glitch-Clips, 0.46 auch bei 60/s), Gleiten und Dreifachsprung, Hochziehen, Ausweichen, Sprintwinkel der Waffe",
   "Destiny 2: Nachladen von außen am Körper je Typ (0.46: Primärwaffe steil rechts neben dem Kopf einmal [O], im Fishing-Glitch keine steile Phase); Schrot und Scharfschütze auch am HUD nicht gefunden (Runde 3: Power-Waffe Magazin 3 nur am Symbol, Typ offen); Untertypen im Nachladekatalog",
   "The Division 2: Weg der Langwaffe beim Ziehen und beim Wechsel Langwaffe ↔ Langwaffe (0.46: Kandidat war eine Kameradrehung), Wirkung des Holster-Talents, Streuung beim Regulus (60/88), Namen der 13 Seitenwaffen-Showcase-Vorgänge (30/s); halbautomatisches Präzisionsgewehr von außen; Ende der Nachladeanimation; Nachladen in Deckung/Bewegung je Klasse außer Pistole",
-  "The Division 2: Leiter, Abseilen, Kriechen, Wiederbeleben mit Helfer (0.46: ohne Helfer 391 Bilder bei 60/s), Granate/Fähigkeit, Blindfeuer bei 60/s (Seil klettern seit 0.44 gemessen); Sprint gegen Laufen",
+  "The Division 2: Leiter, Abseilen, Kriechen, Wiederbeleben durch einen knienden Mitspieler (0.46: ohne knienden Helfer 391 Bilder bei 60/s), Granate/Fähigkeit, Blindfeuer bei 60/s (Seil klettern seit 0.44 gemessen); Sprint gegen Laufen",
   "Normaltempo der Showcases außer nis07-5BXuo nicht über eine Uhr belegt"
  ]
 }

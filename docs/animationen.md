@@ -58,7 +58,7 @@ das abnehmende Repo. Maschinenlesbar: [`data/animationen.json`](../data/animatio
 | V10 | The Division 2 | Nachladen Pistole und Revolver | [M] | [an-dv-nachladen-seitenwaffe](#an-dv-nachladen-seitenwaffe) |
 | V11 | The Division 2 | Ziehen und Wegstecken der Seitenwaffe | [M] | [an-dv-ziehen](#an-dv-ziehen) |
 | V12 | The Division 2 | Halteposen je Körperpose | [M Lage] | [an-dv-halteposen](#an-dv-halteposen) |
-| V13 | The Division 2 | Am Boden und Wiederbeleben ohne Helfer | [M] Marker | [an-dv-boden](#an-dv-boden) |
+| V13 | The Division 2 | Am Boden und Wiederbeleben ohne knienden Helfer | [M] Marker | [an-dv-boden](#an-dv-boden) |
 
 Nicht beschreibbar (keine Grundlage in den Messzeilen): [Liste am Ende](#nicht-beschreibbar).
 
@@ -74,9 +74,9 @@ Quelle D-KC (60/s, Trials-Todeskamera, Warlock-Gegner mit Scout, ohne Glitch) ·
 
 | Phase | Bild | Zeit | Körper | Arme / Waffe | Status |
 |---|---|---|---|---|---|
-| A1 Absenken (Warlock, ohne Glitch) | 0 → 12 (8 Zyklen: 13 / 12 / 12 / 12 / 12 / 12 / 12 / 12; z. B. n 817 → 829) | 0,00–0,20 s | Kopf sinkt gleichmäßig ≈ 2,1 pp H je Bild; der linke Fuß bleibt stehen | Scout im Anschlag, Schaft an der rechten Schulter, sinkt nur mit den Schultern | [M] |
-| A2 Hocke (Warlock, ohne Glitch) | Halt 2–5 Bilder (z. B. n 829–831) | – | **0,62 KH** (±0,03; Helm bis stehender Fuß im selben Bild); beide Knie stark gebeugt | Bildwinkel der Waffe 28,6° im Stand, 27° in der Hocke (±5°) | [M] KH, [O] Form |
-| A3 Aufstehen ohne Angriff (Warlock, ohne Glitch) | 0 → 12 (8 Zyklen: 12 / 12 / 13 / 13 / 12 / 12 / 13 / 12; z. B. n 831 → 843) | 0,00–0,20 s | symmetrisch zum Absenken, ≈ 2,1 pp H je Bild | – | [M] |
+| A1 Absenken (Warlock, ohne Glitch) | 0 → 12 (8 Zyklen: 13 / 12 / 12 / 12 / 12 / 12 / 12 / 12; z. B. n 817 → 829) | 0,00–0,20 s | Kopf sinkt am Anfang und am Ende je ≈ 2,1 pp H je Bild (Mitte nicht lesbar); der linke Fuß bleibt stehen | Scout im Anschlag, Schaft an der rechten Schulter, sinkt nur mit den Schultern | [M] |
+| A2 Hocke (Warlock, ohne Glitch) | Halt 2–5 Bilder (z. B. n 829–831) | – | **0,62 KH** am stehenden linken Fuß; am versetzten rechten Fuß ≈ 0,70 (Zweitablesung 0,65–0,77); ±0,03 ist nur der Ablesefehler; beide Knie stark gebeugt | Bildwinkel der Waffe 28,6° im Stand, 27° in der Hocke (±5°) | [M] KH, [O] Form |
+| A3 Aufstehen ohne Angriff (Warlock, ohne Glitch) | 0 → 12 (8 Zyklen: 12 / 12 / 13 / 13 / 12 / 12 / 13 / 12; z. B. n 831 → 843) | 0,00–0,20 s | symmetrisch zum Absenken, am Anfang und am Ende je ≈ 2,1 pp H je Bild (Mitte nicht lesbar) | – | [M] |
 | 1 Absenken (Warlock) | 0 → 11 / 11 / 9 (n 526 → 537; 1265 → 1276; 1390 → 1399) | 0,00–0,18 s | Knie knicken zuerst, der Rumpf sinkt fast senkrecht; Ende = Plateau der Rückenwaffen-Unterkante | Schwert steht senkrecht und erlischt | [M] Glitch-Zustand |
 | 2 Hocke (Warlock) | Lage n 1276–1284 | – | **0,65 KH** (±0,04; Helm 43,0 → 56,8 % H über demselben Bodenpunkt, 26 gegen 40 pp) | Klinge senkrecht (< 1°), rechte Hand vor der rechten Schulter; das Schwert sinkt nur ≈ 0,06–0,09 KH, der Kopf 0,35 KH | [M] Glitch-Zustand |
 | 3 Aufstehen (Warlock) | 0 → 5 (n 444 → 449; 1184 → 1189) | 0,00–0,08 s | richtet sich **beim Ausholen** eines Schwertschlags auf | Klinge schwingt über die rechte Schulter | [M] Glitch-Zustand |
@@ -95,7 +95,7 @@ Quelle D-KC (60/s, Trials-Todeskamera, Warlock-Gegner mit Scout, ohne Glitch) ·
   - **Ducken-Spam im Arc Staff:** 10 Zyklen in 87 Bildern = 8,7 Bilder je Zyklus, Hub nur ≈ 0,07 KH – die volle Hocke wird bei diesem Takt nicht erreicht ([r-teabag](repertoire.md#r-teabag), vorläufig, Eingabe unbekannt).
   - **Gegner in der Todeskamera (Jäger):** geduckt, breitbeinig, Rumpf vorgebeugt; n 23380–23396 geduckt, ab n 23400 aufrecht, n 23406 laufend – keine KH, keine Übergangsdauer ([r-d2-gegner-hocke](repertoire.md#r-d2-gegner-hocke)).
 - **Lücken:** Ein Aufstehen **ohne** Angriff kommt im Glitch-Clip nicht vor (ohne Glitch: A3). Ob die eingefrorene Glitch-Hockpose der normalen Hocke entspricht, ist nicht belegt
-  (Höhe 0,65 im Glitch gegen 0,62 ohne, im Rahmen der Fehler gleich; die Beinseiten sind gespiegelt). Mitte der Bewegung, Rumpfneigung (Rückansicht), Hocke anderer Klassen ohne Glitch, Titan-Absenken (der Glitch beginnt in Ego) und der Unterschied Klasse gegen Waffe sind offen ([repertoire › 5](repertoire.md#5-offen-und-nicht-messbar)).
+  (Höhe 0,65 im Glitch gegen 0,62 ohne – die KH ohne Glitch hängt am Bezugsfuß; die Beinseiten sind gespiegelt). Mitte der Bewegung, Rumpfneigung (Rückansicht), Hocke anderer Klassen ohne Glitch, Titan-Absenken (der Glitch beginnt in Ego) und der Unterschied Klasse gegen Waffe sind offen ([repertoire › 5](repertoire.md#5-offen-und-nicht-messbar)).
 
 <a id="an-d2-geduckt"></a>
 ### D02 · Destiny 2 · Geduckt Gehen (Jäger im Turm, Titan im Einsatz)
@@ -811,7 +811,7 @@ Keine Phasen – Einzelposen. Sturmgewehr/Gewehr, wo nicht anders genannt; Winke
 - **Lücken:** Je Klasse fehlen die meisten Posen (LMG, Schrot, MP, Pistole in Lauf oder Vault) – die Schießstand-Showcases zeigen nur den Stand.
 
 <a id="an-dv-boden"></a>
-### V13 · The Division 2 · Am Boden und Wiederbeleben ohne Helfer (Raid, Twitch-Clip)
+### V13 · The Division 2 · Am Boden und Wiederbeleben ohne knienden Helfer (Raid, Twitch-Clip)
 
 Quelle V-KC2 (≈ 60/s, Twitch, zwei Episoden am Boden) · Messzeilen [v-dv-kc-niedergehen](repertoire.md#v-dv-kc-niedergehen), [v-dv-kc-boden](repertoire.md#v-dv-kc-boden),
 [v-dv-kc-wiederbeleben](repertoire.md#v-dv-kc-wiederbeleben), [v-dv-kc-aufstehen](repertoire.md#v-dv-kc-aufstehen) · Wiederbeleben vom Ring bis Ring weg **391 Bilder (6,51 s) ±2**
@@ -825,7 +825,7 @@ Quelle V-KC2 (≈ 60/s, Twitch, zwei Episoden am Boden) · Messzeilen [v-dv-kc-n
 
 - **Schlüsselposen:** sitzend mit stützender rechter Hand; kniend mit vorgebeugtem Rumpf.
 - **Kurvenverlauf:** nicht gemessen – Effekte und Kameradrehung verdecken die Übergänge; gezählt sind nur die HUD- und Ring-Marker.
-- **Varianten:** Wiederbeleben ohne knienden Helfer; ein Gegenstand am Boden deutet auf eine Wiederbelebungs-Fähigkeit (Lesart [O], Talente unbekannt).
+- **Varianten:** kein kniender Helfer im Bild; ein Gegenstand am Boden deutet auf eine Wiederbelebungs-Fähigkeit (Lesart [O], Talente unbekannt).
 - **Lücken:** Wiederbeleben durch einen Mitspieler, Kriechen (nicht abgrenzbar, die Kamera folgt), KH am Boden, Ablaufzeit bis zum Tod; der Ring taugt nicht als lineare Uhr.
 
 <a id="nicht-beschreibbar"></a>
@@ -844,7 +844,7 @@ Keine Messzeile mit Bild oder Form – deshalb kein Abschnitt. Gründe und Wege 
 | Destiny 2 | Ziehen und Wegstecken am Körper von außen | verdeckt oder dunkel |
 | Destiny 2 | Finisher, Emotes, Angeln | nur Form bei 24–34/s ([repertoire › 2.2](repertoire.md#22-destiny-2--messzeilen)) |
 | The Division 2 | freies Ducken, freier Sprung, Rutschen | gibt es in keiner der Quellen als freie Bewegung |
-| The Division 2 | Leiter, Abseilen, Kriechen | nur 30/s-Clips (Wiederbeleben ohne Helfer seit 0.46: [V13](#an-dv-boden)) |
+| The Division 2 | Leiter, Abseilen, Kriechen | nur 30/s-Clips (Wiederbeleben ohne knienden Helfer seit 0.46: [V13](#an-dv-boden)) |
 | The Division 2 | Granate/Fähigkeit, Blindfeuer, Hervorkommen zum Zielen | nicht bildgenau gefunden |
 | The Division 2 | Schulterwechsel | ≤ 35/s, Kamera springt, Figur dreht nicht |
 | The Division 2 | Nachladen in hoher Deckung, im Laufen, Sprint, Vault oder Rolle | nicht gefunden (Schießstand) |

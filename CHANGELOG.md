@@ -3,10 +3,10 @@
 ## 0.46.0 „Killcam“ – Todeskamera, Fishing-Glitch und Twitch: Hocke ohne Glitch, Nachladen von außen, Division am Boden
 
 - **Neu:** [repertoire.md › 8](docs/repertoire.md#8-ref-046-killcam--todeskamera-fishing-glitch-und-twitch) – Destiny 2 **Hocke ohne Glitch** an einem Warlock-Gegner in der
-  Trials-Todeskamera bei 60/s: 0,62 KH, Stand → Hocke und Hocke → Stand ohne Angriff je 12–13 Bilder (8 Zyklen), gleich schnell an Anfang und Ende. Primärwaffe von außen
-  am HUD 65 und 72 Bilder, steile Phase rechts neben dem Kopf [O], Wechsel-Blende 4–6 Bilder, Titan-Lift bei 60/s [O]. Division: Wiederbeleben ohne Helfer 391 Bilder,
+  Trials-Todeskamera bei 60/s: 0,62 KH am stehenden Fuß (am versetzten ≈ 0,70), Stand → Hocke und Hocke → Stand ohne Angriff je 12–13 Bilder (8 Zyklen), am Anfang und am Ende gleich schnell. Primärwaffe von außen
+  am HUD 65 und 72 Bilder, steile Phase rechts neben dem Kopf [O], Wechsel-Blende 4–6 Bilder, Titan-Lift bei 60/s [O]. Division: Wiederbeleben ohne knienden Helfer 391 Bilder,
   Unterhebel-Langwaffe kopfüber am Rucksack; der vermeintliche Langwaffen-Wechsel war eine Kameradrehung.
-- **Quellen:** Suche auch auf Twitch (64 Kandidaten geprüft); zwei Twitch-Clips im Datensatz.
+- **Quellen:** Suche auch auf Twitch (64 Kandidaten geprüft); zwei Twitch-Clips im Datensatz – `source_url`/`source_id` in `data/repertoire.json` können seit 0.46 ein Twitch-Clip sein.
 - **Beschreibungen:** [animationen.md](docs/animationen.md) D01, D06, D11, D18, V12 ergänzt, V13 „Am Boden und Wiederbeleben“ neu (33 Beschreibungen).
 - **Tests:** `test_repertoire_data.py` lässt Twitch-Clip-Adressen zu und prüft YouTube-IDs auf 11 Zeichen; `test_animationen_data.py` prüft die Indexversion als Format ab 0.45.
 - **Daten:** `data/repertoire.json` 233 Beispiele (+29), `data/clips.json` + 5, `data/animationen.json` 33 Einträge.

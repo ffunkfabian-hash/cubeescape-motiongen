@@ -40,7 +40,7 @@
               "Phase": "A1 Absenken (Warlock, ohne Glitch)",
               "Bild": "0 → 12 (8 Zyklen: 13 / 12 / 12 / 12 / 12 / 12 / 12 / 12; z. B. n 817 → 829)",
               "Zeit": "0,00–0,20 s",
-              "Körper": "Kopf sinkt gleichmäßig ≈ 2,1 pp H je Bild; der linke Fuß bleibt stehen",
+              "Körper": "Kopf sinkt am Anfang und am Ende je ≈ 2,1 pp H je Bild (Mitte nicht lesbar); der linke Fuß bleibt stehen",
               "Arme / Waffe": "Scout im Anschlag, Schaft an der rechten Schulter, sinkt nur mit den Schultern",
               "Status": "[M]"
             },
@@ -48,7 +48,7 @@
               "Phase": "A2 Hocke (Warlock, ohne Glitch)",
               "Bild": "Halt 2–5 Bilder (z. B. n 829–831)",
               "Zeit": "–",
-              "Körper": "0,62 KH (±0,03; Helm bis stehender Fuß im selben Bild); beide Knie stark gebeugt",
+              "Körper": "0,62 KH am stehenden linken Fuß; am versetzten rechten Fuß ≈ 0,70 (Zweitablesung 0,65–0,77); ±0,03 ist nur der Ablesefehler; beide Knie stark gebeugt",
               "Arme / Waffe": "Bildwinkel der Waffe 28,6° im Stand, 27° in der Hocke (±5°)",
               "Status": "[M] KH, [O] Form"
             },
@@ -56,7 +56,7 @@
               "Phase": "A3 Aufstehen ohne Angriff (Warlock, ohne Glitch)",
               "Bild": "0 → 12 (8 Zyklen: 12 / 12 / 13 / 13 / 12 / 12 / 13 / 12; z. B. n 831 → 843)",
               "Zeit": "0,00–0,20 s",
-              "Körper": "symmetrisch zum Absenken, ≈ 2,1 pp H je Bild",
+              "Körper": "symmetrisch zum Absenken, am Anfang und am Ende je ≈ 2,1 pp H je Bild (Mitte nicht lesbar)",
               "Arme / Waffe": "–",
               "Status": "[M]"
             },
@@ -122,7 +122,7 @@
         "docs/repertoire.md#v-d2-kc-kamera",
         "docs/repertoire.md#v-d2-kc-takt"
       ],
-      "gaps": "Ein Aufstehen ohne Angriff kommt im Glitch-Clip nicht vor (ohne Glitch: A3). Ob die eingefrorene Glitch-Hockpose der normalen Hocke entspricht, ist nicht belegt (Höhe 0,65 im Glitch gegen 0,62 ohne, im Rahmen der Fehler gleich; die Beinseiten sind gespiegelt). Mitte der Bewegung, Rumpfneigung (Rückansicht), Hocke anderer Klassen ohne Glitch, Titan-Absenken (der Glitch beginnt in Ego) und der Unterschied Klasse gegen Waffe sind offen (repertoire › 5)."
+      "gaps": "Ein Aufstehen ohne Angriff kommt im Glitch-Clip nicht vor (ohne Glitch: A3). Ob die eingefrorene Glitch-Hockpose der normalen Hocke entspricht, ist nicht belegt (Höhe 0,65 im Glitch gegen 0,62 ohne – die KH ohne Glitch hängt am Bezugsfuß; die Beinseiten sind gespiegelt). Mitte der Bewegung, Rumpfneigung (Rückansicht), Hocke anderer Klassen ohne Glitch, Titan-Absenken (der Glitch beginnt in Ego) und der Unterschied Klasse gegen Waffe sind offen (repertoire › 5)."
     },
     {
       "id": "an-d2-geduckt",
@@ -2484,7 +2484,7 @@
       "id": "an-dv-boden",
       "code": "V13",
       "game": "The Division 2",
-      "title": "Am Boden und Wiederbeleben ohne Helfer (Raid, Twitch-Clip)",
+      "title": "Am Boden und Wiederbeleben ohne knienden Helfer (Raid, Twitch-Clip)",
       "source_line": "Quelle V-KC2 (≈ 60/s, Twitch, zwei Episoden am Boden) · Messzeilen v-dv-kc-niedergehen, v-dv-kc-boden, v-dv-kc-wiederbeleben, v-dv-kc-aufstehen · Wiederbeleben vom Ring bis Ring weg 391 Bilder (6,51 s) ±2",
       "kind": "sequence",
       "tables": [
@@ -2591,7 +2591,7 @@
     {
       "game": "The Division 2",
       "animation": "Leiter, Abseilen, Kriechen",
-      "reason": "nur 30/s-Clips (Wiederbeleben ohne Helfer seit 0.46: V13)"
+      "reason": "nur 30/s-Clips (Wiederbeleben ohne knienden Helfer seit 0.46: V13)"
     },
     {
       "game": "The Division 2",
