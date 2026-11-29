@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.44.0 „Vantage“ – neue Quellen für die offenen Posen- und Nachladepunkte (Destiny 2, The Division 2)
+
+- **Neu:** [repertoire.md › 7](docs/repertoire.md#7-ref-044-vantage--neue-quellen-für-die-offenen-punkte) – Destiny 2 von außen am HUD: Raketenwerfer 169 Bilder
+  vom Schuss bis geladen, Handkanone 100 (Wechsel + Teilnachladen), Primärwaffen 51–59; Form bei 30/s: ein Beispiel für Rutschen mit Feuerwaffe vor der Brust (Bestand: Waffe verstaut),
+  geduckt Gehen nur im Turm. The Division 2: Pistole 93R bei 60/s ab Start leer 85–87, teilweise 74–76 Bilder, in Deckung waagrecht, im Stand steil; Seil klettern 240 Bilder.
+- **Runde 2:** Division Ziehen 19 und Wegstecken 22–24 Bilder bei 60/s am Körper, Revolver Diceros 64 / Regulus 60–88 Bilder ab Start; Destiny Granatwerfer
+  58–73, Schrot ≈ 27 Bilder je Hülse (Ego), der Zähler springt 9–13 Bilder vor Ende der steilen Nachladehaltung [O, 30/s, zwei Fälle]. Lader: Stoppsignal beendet ihn jetzt wirklich.
+- **Runde 3:** erste Destiny-Duckhocke von außen mit Maß – Warlock mit Schwert 0,65 KH, Stand → Hocke 9–11 Bilder (59/s, Gleit-Glitch), Titan mit Waffe ≈ 0,8 KH
+  und Titan-Lift Absprung → Landung ≈ 104 bzw. ≈ 160 Bilder in zwei Fällen [O, 30/s]. Entwickler-Reels zeigen keine Spielerfigur.
+- **Offen bleiben:** Hocke ohne Glitch und Klassensprünge in Destiny bei 60/s, Schrot und Scharfschütze von außen.
+- **Daten:** `data/repertoire.json` 204 Beispiele (+55), `data/clips.json` + 12.
+- Bericht: [versions/0.md › 0.44.0](docs/versions/0.md#0440-vantage--2026-11-28).
+
 ## 0.43.0 „Repertoire“ – Posen, Bewegungsarten und Waffenaktionen von außen (Destiny 2, The Division 2)
 
 - **Neu:** [repertoire.md](docs/repertoire.md) – Katalog aller Bewegungszustände mit dem Stand „von außen belegt / nur Ego / nicht gefunden“. Destiny 2: Super-Aktivierung
