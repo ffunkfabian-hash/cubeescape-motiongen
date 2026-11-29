@@ -4,7 +4,7 @@
     "file": "CHANGELOG.md",
     "pattern": "(?m)^## (\\d+\\.\\d+(?:\\.\\d+)?)"
   },
-  "version_name": "Cadence",
+  "version_name": "Killcam",
   "check": {
     "quick": [
       [

@@ -1,7 +1,8 @@
 # Animationen – Beschreibungen im Animator-Steckbrief (Destiny 2, The Division 2)
 
 REF 0.45 „Cadence“ (29.11.2026). Jede Beschreibung hier ist **aus vorhandenen Messzeilen von REF 0.25–0.44 zusammengesetzt** –
-keine neue Videomessung, kein Download. Abnehmer sind Cube Escape (`Docs/FIRST_PERSON_EQUIPMENT.md`, Isometrie-Roboter), Critic und Toolgen
+keine neue Videomessung, kein Download. REF 0.46 „Killcam“ ergänzt D01, D06, D11, D18 und V12 und fügt V13 hinzu – aus den Messzeilen in
+[repertoire › 8](repertoire.md#8-ref-046-killcam--todeskamera-fishing-glitch-und-twitch). Abnehmer sind Cube Escape (`Docs/FIRST_PERSON_EQUIPMENT.md`, Isometrie-Roboter), Critic und Toolgen
 (Hände, Clips): Hier steht, **was zu sehen ist**, mit Bildnummern und Zeiten aus den Messzeilen. Keyframes, Kurven und Startwerte entscheidet
 das abnehmende Repo. Maschinenlesbar: [`data/animationen.json`](../data/animationen.json) (Index mit Phasen, Ankern und Lücken).
 
@@ -25,7 +26,7 @@ das abnehmende Repo. Maschinenlesbar: [`data/animationen.json`](../data/animatio
 
 | Kürzel | Spiel | Animation | stärkster Status | Anker |
 |---|---|---|---|---|
-| D01 | Destiny 2 | Ducken: Stand → Hocke → Stand | [M] Glitch | [an-d2-ducken](#an-d2-ducken) |
+| D01 | Destiny 2 | Ducken: Stand → Hocke → Stand | [M] (ohne und mit Glitch) | [an-d2-ducken](#an-d2-ducken) |
 | D02 | Destiny 2 | Geduckt Gehen | [O] | [an-d2-geduckt](#an-d2-geduckt) |
 | D03 | Destiny 2 | Rutschen | [M] | [an-d2-rutschen](#an-d2-rutschen) |
 | D04 | Destiny 2 | Fall und Landung aus dem Lauf | [M] | [an-d2-landung](#an-d2-landung) |
@@ -57,35 +58,44 @@ das abnehmende Repo. Maschinenlesbar: [`data/animationen.json`](../data/animatio
 | V10 | The Division 2 | Nachladen Pistole und Revolver | [M] | [an-dv-nachladen-seitenwaffe](#an-dv-nachladen-seitenwaffe) |
 | V11 | The Division 2 | Ziehen und Wegstecken der Seitenwaffe | [M] | [an-dv-ziehen](#an-dv-ziehen) |
 | V12 | The Division 2 | Halteposen je Körperpose | [M Lage] | [an-dv-halteposen](#an-dv-halteposen) |
+| V13 | The Division 2 | Am Boden und Wiederbeleben ohne knienden Helfer | [M] Marker | [an-dv-boden](#an-dv-boden) |
 
 Nicht beschreibbar (keine Grundlage in den Messzeilen): [Liste am Ende](#nicht-beschreibbar).
 
 ## 1. Destiny 2
 
 <a id="an-d2-ducken"></a>
-### D01 · Destiny 2 · Ducken: Stand → Hocke → Stand (Warlock mit Schwert, Titan mit Primärwaffe)
+### D01 · Destiny 2 · Ducken: Stand → Hocke → Stand (Warlock ohne Glitch und mit Schwert im Glitch, Titan mit Primärwaffe)
 
-Quelle MD6-RB (59/s, Gleit-Glitch, Warlock, Schwert Arc in der Hand) · Messzeilen [v-d2-rb-ab](repertoire.md#v-d2-rb-ab), [v-d2-rb-kh](repertoire.md#v-d2-rb-kh),
+Quelle D-KC (60/s, Trials-Todeskamera, Warlock-Gegner mit Scout, ohne Glitch) · Messzeilen [v-d2-kc-ab](repertoire.md#v-d2-kc-ab), [v-d2-kc-hocke-kh](repertoire.md#v-d2-kc-hocke-kh),
+[v-d2-kc-auf](repertoire.md#v-d2-kc-auf); Quelle MD6-RB (59/s, Gleit-Glitch, Warlock, Schwert Arc in der Hand) · Messzeilen [v-d2-rb-ab](repertoire.md#v-d2-rb-ab), [v-d2-rb-kh](repertoire.md#v-d2-rb-kh),
 [v-d2-rb-auf](repertoire.md#v-d2-rb-auf), [v-d2-rb-schwert](repertoire.md#v-d2-rb-schwert); Titan MD5-JB (echt ≈ 30/s): [v-d2-titan-hocke-kh](repertoire.md#v-d2-titan-hocke-kh),
-[v-d2-titan-aufstehen](repertoire.md#v-d2-titan-aufstehen) · Hinunter **9–11 Bilder (0,15–0,18 s) ±2**, hinauf je nach Fall 5 Bilder oder ≈ 20 Bilder
+[v-d2-titan-aufstehen](repertoire.md#v-d2-titan-aufstehen) · Ohne Glitch hinunter und hinauf **je 12–13 Bilder (0,20 s) ±1**; im Glitch hinunter **9–11 Bilder (0,15–0,18 s) ±2**, hinauf je nach Fall 5 Bilder oder ≈ 20 Bilder
 
 | Phase | Bild | Zeit | Körper | Arme / Waffe | Status |
 |---|---|---|---|---|---|
+| A1 Absenken (Warlock, ohne Glitch) | 0 → 12 (8 Zyklen: 13 / 12 / 12 / 12 / 12 / 12 / 12 / 12; z. B. n 817 → 829) | 0,00–0,20 s | Kopf sinkt am Anfang und am Ende je ≈ 2,1 pp H je Bild (Mitte nicht lesbar); der linke Fuß bleibt stehen | Scout im Anschlag, Schaft an der rechten Schulter, sinkt nur mit den Schultern | [M] |
+| A2 Hocke (Warlock, ohne Glitch) | Halt 2–5 Bilder (z. B. n 829–831) | – | **0,62 KH** am stehenden linken Fuß; am versetzten rechten Fuß ≈ 0,70 (Zweitablesung 0,65–0,77); ±0,03 ist nur der Ablesefehler; beide Knie stark gebeugt | Bildwinkel der Waffe 28,6° im Stand, 27° in der Hocke (±5°) | [M] KH, [O] Form |
+| A3 Aufstehen ohne Angriff (Warlock, ohne Glitch) | 0 → 12 (8 Zyklen: 12 / 12 / 13 / 13 / 12 / 12 / 13 / 12; z. B. n 831 → 843) | 0,00–0,20 s | symmetrisch zum Absenken, am Anfang und am Ende je ≈ 2,1 pp H je Bild (Mitte nicht lesbar) | – | [M] |
 | 1 Absenken (Warlock) | 0 → 11 / 11 / 9 (n 526 → 537; 1265 → 1276; 1390 → 1399) | 0,00–0,18 s | Knie knicken zuerst, der Rumpf sinkt fast senkrecht; Ende = Plateau der Rückenwaffen-Unterkante | Schwert steht senkrecht und erlischt | [M] Glitch-Zustand |
 | 2 Hocke (Warlock) | Lage n 1276–1284 | – | **0,65 KH** (±0,04; Helm 43,0 → 56,8 % H über demselben Bodenpunkt, 26 gegen 40 pp) | Klinge senkrecht (< 1°), rechte Hand vor der rechten Schulter; das Schwert sinkt nur ≈ 0,06–0,09 KH, der Kopf 0,35 KH | [M] Glitch-Zustand |
 | 3 Aufstehen (Warlock) | 0 → 5 (n 444 → 449; 1184 → 1189) | 0,00–0,08 s | richtet sich **beim Ausholen** eines Schwertschlags auf | Klinge schwingt über die rechte Schulter | [M] Glitch-Zustand |
 | 2′ Hocke (Titan) | geduckt gehend n 1786–1798, kniend n 1774/1780 | – | geduckt gehend **0,78–0,85 KH**, kniend 0,74–0,80 KH (±0,04; KH nur in diesem Fenster) | Primärwaffe gezogen | [O] 30/s |
 | 3′ Aufstehen (Titan) | 0 → ≈ 20 (n 1798 → 1818–1824) | ≈ 0,33 s | Aufstehen im Schritt, ohne Halt | – | [O] 30/s, ±4 |
 
-- **Schlüsselposen:** (1) Stand → (2) Hocke mit fast senkrecht abgesenktem Rumpf; beim Warlock bleibt die Klinge senkrecht und relativ hoch gehalten ([v-d2-rb-schwert](repertoire.md#v-d2-rb-schwert)).
+- **Schlüsselposen:** (1) Stand → (2) Hocke mit fast senkrecht abgesenktem Rumpf. Ohne Glitch bleibt der linke Fuß stehen, der rechte erscheint tiefer (nach hinten oder Knie tief,
+  [v-d2-kc-form](repertoire.md#v-d2-kc-form), [O]). Im Glitch bleibt beim Warlock die Klinge senkrecht und relativ hoch gehalten ([v-d2-rb-schwert](repertoire.md#v-d2-rb-schwert)).
   Die Beinlage der eingefrorenen Hockpose: rechtes Bein vorn angewinkelt, linkes Knie tief ([v-d2-rb-gleiten](repertoire.md#v-d2-rb-gleiten)).
-- **Kurvenverlauf:** gezählt sind nur Anfang und Ende – hinunter 9–11 Bilder, hinauf über den Schlag 5 Bilder (±1). Der Verlauf dazwischen ist nicht gemessen.
+- **Kurvenverlauf:** ohne Glitch an 8 Zyklen bei 60/s: der Kopf bewegt sich am Anfang und am Ende gleich schnell (≈ 2,1 pp H je Bild), kein Ein- oder Auslaufen über
+  mehr als 1 Bild; die Mitte jeder Bewegung ist nicht lesbar ([v-d2-kc-ab](repertoire.md#v-d2-kc-ab)). Im Glitch gezählt nur Anfang und Ende – hinunter 9–11 Bilder, hinauf über den Schlag 5 Bilder (±1).
 - **Varianten:**
+  - **Hock-Spam ohne Glitch (Teabag):** Periode ≈ 28 Bilder (0,47 s), die volle Hocke wird jedes Mal erreicht, Halt unten 2–5 Bilder ([v-d2-kc-takt](repertoire.md#v-d2-kc-takt));
+    die Todeskamera neigt sich mit der Hocke ([v-d2-kc-kamera](repertoire.md#v-d2-kc-kamera)).
   - **Ausholhocke Sentinel Shield (Titan, Super):** ≤ 0,68 KH, Bezug ein Ausfallschritt ([r-sentinel](repertoire.md#r-sentinel)) – in [D08](#an-d2-super).
   - **Ducken-Spam im Arc Staff:** 10 Zyklen in 87 Bildern = 8,7 Bilder je Zyklus, Hub nur ≈ 0,07 KH – die volle Hocke wird bei diesem Takt nicht erreicht ([r-teabag](repertoire.md#r-teabag), vorläufig, Eingabe unbekannt).
   - **Gegner in der Todeskamera (Jäger):** geduckt, breitbeinig, Rumpf vorgebeugt; n 23380–23396 geduckt, ab n 23400 aufrecht, n 23406 laufend – keine KH, keine Übergangsdauer ([r-d2-gegner-hocke](repertoire.md#r-d2-gegner-hocke)).
-- **Lücken:** Ein Aufstehen **ohne** Angriff kommt im Warlock-Clip nicht vor. Ob die eingefrorene Glitch-Hockpose der normalen Hocke entspricht, ist nicht belegt.
-  Hocke ohne Glitch bei 60/s, Titan-Absenken (der Glitch beginnt in Ego) und der Unterschied Klasse gegen Waffe sind offen ([repertoire › 5](repertoire.md#5-offen-und-nicht-messbar)).
+- **Lücken:** Ein Aufstehen **ohne** Angriff kommt im Glitch-Clip nicht vor (ohne Glitch: A3). Ob die eingefrorene Glitch-Hockpose der normalen Hocke entspricht, ist nicht belegt
+  (Höhe 0,65 im Glitch gegen 0,62 ohne – die KH ohne Glitch hängt am Bezugsfuß; die Beinseiten sind gespiegelt). Mitte der Bewegung, Rumpfneigung (Rückansicht), Hocke anderer Klassen ohne Glitch, Titan-Absenken (der Glitch beginnt in Ego) und der Unterschied Klasse gegen Waffe sind offen ([repertoire › 5](repertoire.md#5-offen-und-nicht-messbar)).
 
 <a id="an-d2-geduckt"></a>
 ### D02 · Destiny 2 · Geduckt Gehen (Jäger im Turm, Titan im Einsatz)
@@ -186,7 +196,9 @@ Absprung → Landung **≈ 104 Bilder (1,73 s)** bzw. **≈ 160 Bilder (≈ 2,7 
 - **Kurvenverlauf:** nicht gemessen (echt 30/s); wie schnell die Wechsel 1 → 2 und 2 → 3 laufen, ist nicht bildgenau.
 - **Varianten:** Die Dauer hängt am Absprung (Fall B von einer Kante) – nicht als feste Länge lesen. Laut JSON-Eintrag „Titan-Lift: Blitze im Clip“ ([`data/repertoire.json`](../data/repertoire.json))
   sind im Blitz die Arme vorn und der Ring ≈ 8–10 Bilder sichtbar.
-- **Lücken:** Gipfelhöhe und -zeit (die Kamera folgt), Armhaltung im Lift über „vorn“ hinaus, Zeiten bei 60/s.
+- **Bei 60/s (0.46, Glitch, [O]):** Absprung → Lift **24 Bilder**, Luftzeit **141 Bilder (2,35 s)**, Landung ohne Abfanghocke direkt im Schritt ([v-d2-kc-jb-lift2](repertoire.md#v-d2-kc-jb-lift2));
+  ein Lift mit Dauerfeuer, Zündung → Landung ≈ 91 Bilder, die Arme bleiben vorn ([v-d2-kc-jb-lift1](repertoire.md#v-d2-kc-jb-lift1)). Marker sind Leuchten und Schatten, nicht der Körper.
+- **Lücken:** Gipfelhöhe und -zeit (die Kamera folgt), Armhaltung im Lift über „vorn“ hinaus, Körperzeiten bei 60/s außerhalb eines Glitches.
 
 <a id="an-d2-warlock-gleiten"></a>
 ### D07 · Destiny 2 · Warlock: Gleiten und Landung
@@ -282,14 +294,18 @@ Ego: MP und Gewehre **1,77–3,35 s** (Median 2,39, 18 Abschnitte) bis ruhig; au
 - **Ego-Grundform (Kastenmagazin von unten):** Mündung steil hoch nach rechts, altes Magazin fällt, linke Hand bringt das neue von unten; 2,18 / 2,33 s (Ende groß / ruhig),
   Spanne 1,77–2,50 ([r-gewehr](repertoire.md#r-gewehr), WD-NIS n 7145 → 7285). Andere Bauformen: Rundtrommel 3,08 / 3,35 s ([r-trommel](repertoire.md#r-trommel)), Batterie im Seitenschacht 2,50 / 2,93 s ([r-batterie](repertoire.md#r-batterie)).
 - **Schlüsselpose:** die Langwaffe **steil neben dem Kopf** – H-CT senkrecht, H-CC ≈ 65–70° **links** neben dem Kopf bei n 5106–5126 (Bild 13–33 nach dem letzten Schuss n 5093),
-  MD4-JB ≈ +75 bis +85° **rechts** neben dem Kopf.
+  MD4-JB ≈ +75 bis +85° **rechts** neben dem Kopf, KC-TB ≈ +85 bis +90° rechts ([v-d2-kc-tb-steil](repertoire.md#v-d2-kc-tb-steil), [O], erstes steiles Bild 25 Bilder nach dem letzten Schuss).
+  Im Fishing-Glitch ist keine steile Phase zu sehen ([v-d2-kc-jb-nachladen-koerper](repertoire.md#v-d2-kc-jb-nachladen-koerper)).
 - **HUD am Körper vorbei:** H-CC letzter Schuss → Zähler voll **60–61 Bilder** (n 218 → 279, n 5093 → 5153), die Figur läuft dabei weiter; H-CT 72 Bilder (n 8341 → 8413);
   MD3-IG 59, MD3-LA 51 Bilder; Scout (Night Watch) 68 Bilder ([a-h-scout-nachladen](aussenansicht.md#a-h-scout-nachladen)). In MD4-JB springt der Zähler **9–13 Bilder vor dem Ende** der steilen Phase
-  (≈ 1,23 bzw. 0,87 s steil) – „Zähler voll“ ist nicht das Ende der Körperanimation.
+  (≈ 1,23 bzw. 0,87 s steil) – „Zähler voll“ ist nicht das Ende der Körperanimation. 0.46: KC-JB **65**, KC-TB **72 Bilder** ([v-d2-kc-jb-nachladen](repertoire.md#v-d2-kc-jb-nachladen),
+  [v-d2-kc-tb-nachladen-leer](repertoire.md#v-d2-kc-tb-nachladen-leer)).
 - **Kurvenverlauf:** gezählt nur die Phasengrenzen von H-CT bei 60/s (oben); innerhalb der Phasen nicht gemessen. Zwischen den Phasen 2/3 und 3/4 liegen je 3 Bilder ohne Beschreibung.
 - **Varianten:** Teilnachladen H-CC n 838–878 [O]: Waffe zweimal steil (≈ 66° / 64°), dazwischen in Rückenlage ([r-d2-nachladen-aussen](repertoire.md#r-d2-nachladen-aussen)).
+  Teilnachladen KC-TB [O]: rechter Arm mit der Waffe hoch über der rechten Schulter (≈ 45–55° im Bild), dann tief an der rechten Hüfte (≈ −30 bis −40°); der Zähler springt
+  12 Bilder nach dem Ende der hohen Phase ([v-d2-kc-tb-teil](repertoire.md#v-d2-kc-tb-teil)).
   Destiny 1, Entwickler-Reel: Gewehr hängt an der Hüfte, schwingt aus, steht senkrecht neben dem Kopf, dann ≈ +55° an der Schulter ([v-d2-d1-hochnehmen](repertoire.md#v-d2-d1-hochnehmen), [O/B], ein Hochnehmen, kein Nachladen).
-- **Lücken:** Seite (links bei H-CC, rechts bei MD4-JB – Kamera, Klasse oder Waffe?); wo die Hand am Magazin greift (von außen nicht lesbar, [a-h-finger](aussenansicht.md#a-h-finger)); Untertypen
+- **Lücken:** Seite (links bei H-CC, rechts bei MD4-JB und KC-TB – Kamera, Klasse oder Waffe?); wo die Hand am Magazin greift (von außen nicht lesbar, [a-h-finger](aussenansicht.md#a-h-finger)); Untertypen
   Automatik/Impuls/Scout/MP im Ego-Katalog (keine Waffennamen im Video).
 
 <a id="an-d2-nachladen-pistole"></a>
@@ -455,6 +471,8 @@ Quellen Ego DFP und weitere (60/s), außen H-CT, MD3-HD/IG/LA · Messzeilen [sw-
 - **Kurvenverlauf:** gezählt die Phasengrenzen; nach dem Ziehen nach Menüschnitt folgen bis ruhig weitere 16–37 Bilder (z. B. Bad News +19, [sw-d05](wechsel.md#sw-d05)).
 - **Von außen:** am HUD 3–4 Bilder Blende, am Körper **nicht abgrenzbar** (dunkel bzw. von hinten; [v-d2-wechsel-koerper](repertoire.md#v-d2-wechsel-koerper)); H-CT vom HUD-Wechsel bis zum ersten Schuss
   **21 Bilder (0,35 s ±2)** – obere Grenze fürs Ziehen, am Körper von einer Explosion verdeckt ([a-h-wechsel](aussenansicht.md#a-h-wechsel)). Werfer von außen am HUD: [D16](#an-d2-nachladen-werfer).
+- **0.46 am HUD:** Blende **4–6 Bilder** in fünf Wechseln zwischen Primär-, Spezial- und Power-Waffe ([v-d2-kc-tb-wechsel-hud](repertoire.md#v-d2-kc-tb-wechsel-hud)); Wechsel auf die leere
+  Primärwaffe plus Nachladen **80 Bilder** ab Blendenbeginn ([v-d2-kc-tb-wechsel-nachladen](repertoire.md#v-d2-kc-tb-wechsel-nachladen)). Am Körper auch hier nicht abgrenzbar.
 - **Varianten:** Schwert: Einstieg und Ausstieg sind Kamerawechsel ([D09](#an-d2-schwert), [sw-h06](wechsel.md#sw-h06)).
 - **Lücken:** Ziehen und Wegstecken **am Körper von außen** (kein Fenster ohne Verdeckung).
 
@@ -783,12 +801,32 @@ Keine Phasen – Einzelposen. Sturmgewehr/Gewehr, wo nicht anders genannt; Winke
 | Zielen im Laufen | angelegt | −15 bis −20° | [M] | [a-dv-aim](aussenansicht.md#a-dv-aim) |
 | Rolle, Sprung, Fall, Hochziehen, Seil | **keine Waffe in der Hand**, Waffen am Rucksack | – | [M]/[O] | [V03](#an-dv-rolle), [V05](#an-dv-seil) |
 | Holster am Rucksack | zwei Langwaffen senkrecht bis steil, Mündung oben, links und rechts der Rucksackmitte | 60–80° | [M Lage] | [a-dv-holster](aussenansicht.md#a-dv-holster) |
+| Holster am Rucksack, Unterhebel-Langwaffe | kopfüber: Kolben über der linken Schulter, Mündung unten zur rechten Hüfte; zweite Langwaffe senkrecht, Mündung oben | −69 bis −79° (im Bild) | [M Lage], ein Beispiel | [v-dv-kc-ruecken](repertoire.md#v-dv-kc-ruecken) |
+| Am Boden (sitzend, kniend) | **keine Waffe in der Hand**, beide Langwaffen am Rucksack | – | [O] | [V13](#an-dv-boden) |
 | Gehen mit gezogenem Revolver | hängend an der rechten Hüfte | ≈ −90° | [O] | 3.4 (V-TB n 1200) |
 | Pistole mit Ballistikschild | gestreckter rechter Arm auf Augenhöhe, einhändig | ≈ 0° | [O] | 3.4 (V-TB n 1440) |
 | Pistole im Menü | senkrecht hängend rechts | −90° | o. M. | 3.4 (MV-NB n 30960) |
 | Emote | Waffen am Rucksack, Hände frei | – | [O] | 3.4 (MV-SB) |
 
 - **Lücken:** Je Klasse fehlen die meisten Posen (LMG, Schrot, MP, Pistole in Lauf oder Vault) – die Schießstand-Showcases zeigen nur den Stand.
+
+<a id="an-dv-boden"></a>
+### V13 · The Division 2 · Am Boden und Wiederbeleben ohne knienden Helfer (Raid, Twitch-Clip)
+
+Quelle V-KC2 (≈ 60/s, Twitch, zwei Episoden am Boden) · Messzeilen [v-dv-kc-niedergehen](repertoire.md#v-dv-kc-niedergehen), [v-dv-kc-boden](repertoire.md#v-dv-kc-boden),
+[v-dv-kc-wiederbeleben](repertoire.md#v-dv-kc-wiederbeleben), [v-dv-kc-aufstehen](repertoire.md#v-dv-kc-aufstehen) · Wiederbeleben vom Ring bis Ring weg **391 Bilder (6,51 s) ±2**
+
+| Phase | Bild | Zeit | Körper | Arme / Waffe | Status |
+|---|---|---|---|---|---|
+| 1 Niedergehen (Episode 2) | 0 = Ring und „Give up / Stem Bleeding“ (n 836) → kniend ≈ 15–20 (n ≈ 851–857) | ≈ 0,25–0,35 s | Splitter-Effekt überdeckt den Fall, danach kniend | Langwaffe vorher in der Hand (nicht benannt) | [M] Marker, [O] Körper |
+| 2 Am Boden | Episode 1 n 0–690, Episode 2 ab n 851 (≥ 553 Bilder bis Clipende) | – | sitzend, Rumpf fast aufrecht, rechte Hand stützt; bzw. kniend, Rumpf ≈ 40–50° vor (Schätzung), rechte Hand am Boden | **keine Waffe in der Hand**, beide Langwaffen am Rucksack | [O] |
+| 3 Wiederbeleben (Episode 1) | 0 = türkiser Ringbogen (n 300) → 391 = Ring weg (n 691); ab Bodenscheibe (n 224) 467 | 0,00–6,51 s | bleibt sitzen | – | [M] |
+| 4 Aufstehen | 0 (n 692, liegend auf Rücken oder Seite) → ≈ 25–30 (n ≈ 716–722, aufrecht) | ≈ 0,45 s | Oberkörper hoch n 702–710, dann aufrecht | Langwaffen senkrecht am Rucksack | [O] ±4 |
+
+- **Schlüsselposen:** sitzend mit stützender rechter Hand; kniend mit vorgebeugtem Rumpf.
+- **Kurvenverlauf:** nicht gemessen – Effekte und Kameradrehung verdecken die Übergänge; gezählt sind nur die HUD- und Ring-Marker.
+- **Varianten:** kein kniender Helfer im Bild; ein Gegenstand am Boden deutet auf eine Wiederbelebungs-Fähigkeit (Lesart [O], Talente unbekannt).
+- **Lücken:** Wiederbeleben durch einen Mitspieler, Kriechen (nicht abgrenzbar, die Kamera folgt), KH am Boden, Ablaufzeit bis zum Tod; der Ring taugt nicht als lineare Uhr.
 
 <a id="nicht-beschreibbar"></a>
 ## 3. Nicht beschreibbar
@@ -806,7 +844,7 @@ Keine Messzeile mit Bild oder Form – deshalb kein Abschnitt. Gründe und Wege 
 | Destiny 2 | Ziehen und Wegstecken am Körper von außen | verdeckt oder dunkel |
 | Destiny 2 | Finisher, Emotes, Angeln | nur Form bei 24–34/s ([repertoire › 2.2](repertoire.md#22-destiny-2--messzeilen)) |
 | The Division 2 | freies Ducken, freier Sprung, Rutschen | gibt es in keiner der Quellen als freie Bewegung |
-| The Division 2 | Leiter, Abseilen, Kriechen, Wiederbeleben | nur 30/s-Clips |
+| The Division 2 | Leiter, Abseilen, Kriechen | nur 30/s-Clips (Wiederbeleben ohne knienden Helfer seit 0.46: [V13](#an-dv-boden)) |
 | The Division 2 | Granate/Fähigkeit, Blindfeuer, Hervorkommen zum Zielen | nicht bildgenau gefunden |
 | The Division 2 | Schulterwechsel | ≤ 35/s, Kamera springt, Figur dreht nicht |
 | The Division 2 | Nachladen in hoher Deckung, im Laufen, Sprint, Vault oder Rolle | nicht gefunden (Schießstand) |
@@ -819,7 +857,7 @@ Keine Messzeile mit Bild oder Form – deshalb kein Abschnitt. Gründe und Wege 
 2. **Steil neben dem Kopf** ist die häufigste Nachladeform der Langwaffen beider Spiele von außen ([D11](#an-d2-nachladen-primaer), [V07](#an-dv-nachladen-magazin)). Ausnahmen bei Langwaffen: Gurt-MG
    (waagrecht, [V08](#an-dv-nachladen-gurt)), Röhrenflinte (tief, [V09](#an-dv-nachladen-einzel)), Destiny-Granatwerfer von außen (≈ waagrecht, keine steile Phase sichtbar, [D16](#an-d2-nachladen-werfer))
    und Division kniend in niedriger Deckung (≈ −30°, ein Beispiel mit Talenten, [V01](#an-dv-deckung)). Seitenwaffen in Division: im Stand steil, in der Deckung waagrecht oder tief ([V10](#an-dv-nachladen-seitenwaffe)).
-3. **Kurze Übergänge beim Rutschen und beim Ducken des Warlocks:** Rutschen 3 + 25 + 5 Bilder ([D03](#an-d2-rutschen)); Ducken hinunter 9–11, hinauf über den Schwertschlag 5 Bilder (Warlock, Glitch, [D01](#an-d2-ducken)) – die Dauer der Hocke ist nicht gemessen. Gegenbeispiel: das Titan-Aufstehen im Schritt dauert ≈ 20 Bilder (0,33 s, [O] 30/s).
+3. **Kurze Übergänge beim Rutschen und beim Ducken des Warlocks:** Rutschen 3 + 25 + 5 Bilder ([D03](#an-d2-rutschen)); Ducken ohne Glitch hinunter und hinauf je 12–13 Bilder, im Glitch hinunter 9–11, hinauf über den Schwertschlag 5 Bilder ([D01](#an-d2-ducken)) – wie lange die Hocke gehalten wird, entscheidet der Spieler. Gegenbeispiel: das Titan-Aufstehen im Schritt dauert ≈ 20 Bilder (0,33 s, [O] 30/s).
 4. **Landungen aus dem Lauf ohne Hocke, nach Angriff oder großer Höhe mit Hocke:** Titan 4–7 Bilder bis Laufschritt ([D04](#an-d2-landung)), Lift ohne Abfanghocke ([D06](#an-d2-titan-lift)); Hocke nach
    Luftangriff 8 Bilder ([D05](#an-d2-jaeger-schwertsprung)), Division Mauer +18 bzw. Rolle +48 ([V04](#an-dv-hindernis)).
 5. **Division-Akrobatik mit freien Händen** (Rolle, Mauer, Seil), **Destiny-Schwert in der Hand** (Hocke, Rutschen, Sprung) – zwei Lösungen für Waffe und Bewegung.
@@ -832,3 +870,5 @@ Keine Messzeile mit Bild oder Form – deshalb kein Abschnitt. Gründe und Wege 
 - **Neue Anker in Bestandsdocs:** 49 Messzeilen ohne Anker in [repertoire.md](repertoire.md) und [aussenansicht.md](aussenansicht.md) haben einen benannten Anker bekommen (Inhalt unverändert), damit jede Zahl hier
   über einen Anker verweist.
 - **Zählung:** 32 Beschreibungen (Destiny 20, Division 12), 14 Zeilen „nicht beschreibbar“; `data/animationen.json` › `animations` mit denselben 32 Einträgen.
+- **0.46 „Killcam“:** D01, D06, D11, D18 und V12 um neue Messzeilen aus [repertoire › 8](repertoire.md#8-ref-046-killcam--todeskamera-fishing-glitch-und-twitch) ergänzt, V13 neu (Grundlage ist dort jetzt eine 60/s-Messung);
+  **33 Beschreibungen (Destiny 20, Division 13), 14 Zeilen „nicht beschreibbar“** (Wiederbeleben in der Division-Zeile gestrichen).

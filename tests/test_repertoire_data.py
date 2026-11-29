@@ -7,6 +7,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = json.loads((ROOT / "data/repertoire.json").read_text(encoding="utf-8"))
 STATUS = {"M", "O", "C", "S", "B"}
+# YouTube video or Twitch clip (since 0.46 "Killcam": clips of a second player's view); the slug is the clip id. The short form
+# clips.twitch.tv/<slug> is the one data/clips.json already uses, so both Twitch spellings are accepted.
+SOURCE_URL = r"^https://(www\.youtube\.com/watch\?v=[\w-]{11}$|www\.twitch\.tv/\w+/clip/[\w-]+$|clips\.twitch\.tv/[\w-]+$)"
 REQUIRED = ("game", "subject", "category", "status", "source_url", "timestamp", "notes")
 CATEGORIES = {"stance", "locomotion", "crouch", "slide", "jump", "fall_land", "climb", "evade", "cover", "traverse", "ability",
               "emote", "finisher", "reload", "draw", "fire_pose", "hold_pose"}
@@ -26,7 +29,7 @@ class ShapeTests(unittest.TestCase):
                 self.assertIn(field, entry, f"{where}: {field} fehlt")
             self.assertIn(entry["status"], STATUS, where)
             self.assertIn(entry["category"], CATEGORIES, where)
-            self.assertTrue(entry["source_url"].startswith("https://www.youtube.com/watch?v="), where)
+            self.assertRegex(entry["source_url"], SOURCE_URL, where)
 
     def test_both_goals_and_both_games_are_covered(self):
         games = {e["game"] for e in DATA["examples"]}

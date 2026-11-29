@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "version": "0.45.0",
-  "name": "Cadence",
+  "version": "0.46.0",
+  "name": "Killcam",
   "date": "2026-11-29",
   "doc": "docs/animationen.md",
   "consumer": [
@@ -9,7 +9,7 @@
     "Critic",
     "Toolgen"
   ],
-  "note": "Aus vorhandenen Messzeilen REF 0.25–0.44 zusammengesetzt, keine neue Messung. Bild 0 = erstes Bild der Bewegung; Bildnummern der Quelle in Klammern. Startwerte entscheidet das abnehmende Repo.",
+  "note": "Aus vorhandenen Messzeilen REF 0.25–0.46 zusammengesetzt, keine neue Messung. Bild 0 = erstes Bild der Bewegung; Bildnummern der Quelle in Klammern. Startwerte entscheidet das abnehmende Repo.",
   "status": {
     "M": "in der Messzeile am Einzelbild bei echter Rate ≥ 55/s gemessen",
     "O": "beobachtet, ohne belastbare Zahl (auch jede Zeit aus 30/s)",
@@ -22,8 +22,8 @@
       "id": "an-d2-ducken",
       "code": "D01",
       "game": "Destiny 2",
-      "title": "Ducken: Stand → Hocke → Stand (Warlock mit Schwert, Titan mit Primärwaffe)",
-      "source_line": "Quelle MD6-RB (59/s, Gleit-Glitch, Warlock, Schwert Arc in der Hand) · Messzeilen v-d2-rb-ab, v-d2-rb-kh, v-d2-rb-auf, v-d2-rb-schwert; Titan MD5-JB (echt ≈ 30/s): v-d2-titan-hocke-kh, v-d2-titan-aufstehen · Hinunter 9–11 Bilder (0,15–0,18 s) ±2, hinauf je nach Fall 5 Bilder oder ≈ 20 Bilder",
+      "title": "Ducken: Stand → Hocke → Stand (Warlock ohne Glitch und mit Schwert im Glitch, Titan mit Primärwaffe)",
+      "source_line": "Quelle D-KC (60/s, Trials-Todeskamera, Warlock-Gegner mit Scout, ohne Glitch) · Messzeilen v-d2-kc-ab, v-d2-kc-hocke-kh, v-d2-kc-auf; Quelle MD6-RB (59/s, Gleit-Glitch, Warlock, Schwert Arc in der Hand) · Messzeilen v-d2-rb-ab, v-d2-rb-kh, v-d2-rb-auf, v-d2-rb-schwert; Titan MD5-JB (echt ≈ 30/s): v-d2-titan-hocke-kh, v-d2-titan-aufstehen · Ohne Glitch hinunter und hinauf je 12–13 Bilder (0,20 s) ±1; im Glitch hinunter 9–11 Bilder (0,15–0,18 s) ±2, hinauf je nach Fall 5 Bilder oder ≈ 20 Bilder",
       "kind": "sequence",
       "tables": [
         {
@@ -36,6 +36,30 @@
             "Status"
           ],
           "rows": [
+            {
+              "Phase": "A1 Absenken (Warlock, ohne Glitch)",
+              "Bild": "0 → 12 (8 Zyklen: 13 / 12 / 12 / 12 / 12 / 12 / 12 / 12; z. B. n 817 → 829)",
+              "Zeit": "0,00–0,20 s",
+              "Körper": "Kopf sinkt am Anfang und am Ende je ≈ 2,1 pp H je Bild (Mitte nicht lesbar); der linke Fuß bleibt stehen",
+              "Arme / Waffe": "Scout im Anschlag, Schaft an der rechten Schulter, sinkt nur mit den Schultern",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "A2 Hocke (Warlock, ohne Glitch)",
+              "Bild": "Halt 2–5 Bilder (z. B. n 829–831)",
+              "Zeit": "–",
+              "Körper": "0,62 KH am stehenden linken Fuß; am versetzten rechten Fuß ≈ 0,70 (Zweitablesung 0,65–0,77); ±0,03 ist nur der Ablesefehler; beide Knie stark gebeugt",
+              "Arme / Waffe": "Bildwinkel der Waffe 28,6° im Stand, 27° in der Hocke (±5°)",
+              "Status": "[M] KH, [O] Form"
+            },
+            {
+              "Phase": "A3 Aufstehen ohne Angriff (Warlock, ohne Glitch)",
+              "Bild": "0 → 12 (8 Zyklen: 12 / 12 / 13 / 13 / 12 / 12 / 13 / 12; z. B. n 831 → 843)",
+              "Zeit": "0,00–0,20 s",
+              "Körper": "symmetrisch zum Absenken, am Anfang und am Ende je ≈ 2,1 pp H je Bild (Mitte nicht lesbar)",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
             {
               "Phase": "1 Absenken (Warlock)",
               "Bild": "0 → 11 / 11 / 9 (n 526 → 537; 1265 → 1276; 1390 → 1399)",
@@ -90,9 +114,15 @@
         "docs/repertoire.md#r-sentinel",
         "docs/repertoire.md#r-teabag",
         "docs/repertoire.md#r-d2-gegner-hocke",
-        "docs/repertoire.md#5-offen-und-nicht-messbar"
+        "docs/repertoire.md#5-offen-und-nicht-messbar",
+        "docs/repertoire.md#v-d2-kc-ab",
+        "docs/repertoire.md#v-d2-kc-auf",
+        "docs/repertoire.md#v-d2-kc-form",
+        "docs/repertoire.md#v-d2-kc-hocke-kh",
+        "docs/repertoire.md#v-d2-kc-kamera",
+        "docs/repertoire.md#v-d2-kc-takt"
       ],
-      "gaps": "Ein Aufstehen ohne Angriff kommt im Warlock-Clip nicht vor. Ob die eingefrorene Glitch-Hockpose der normalen Hocke entspricht, ist nicht belegt. Hocke ohne Glitch bei 60/s, Titan-Absenken (der Glitch beginnt in Ego) und der Unterschied Klasse gegen Waffe sind offen (repertoire › 5)."
+      "gaps": "Ein Aufstehen ohne Angriff kommt im Glitch-Clip nicht vor (ohne Glitch: A3). Ob die eingefrorene Glitch-Hockpose der normalen Hocke entspricht, ist nicht belegt (Höhe 0,65 im Glitch gegen 0,62 ohne – die KH ohne Glitch hängt am Bezugsfuß; die Beinseiten sind gespiegelt). Mitte der Bewegung, Rumpfneigung (Rückansicht), Hocke anderer Klassen ohne Glitch, Titan-Absenken (der Glitch beginnt in Ego) und der Unterschied Klasse gegen Waffe sind offen (repertoire › 5)."
     },
     {
       "id": "an-d2-geduckt",
@@ -389,9 +419,11 @@
       ],
       "refs": [
         "docs/repertoire.md#v-d2-titan-lift",
-        "docs/repertoire.md#v-d2-titan-lift-ablauf"
+        "docs/repertoire.md#v-d2-titan-lift-ablauf",
+        "docs/repertoire.md#v-d2-kc-jb-lift1",
+        "docs/repertoire.md#v-d2-kc-jb-lift2"
       ],
-      "gaps": "Gipfelhöhe und -zeit (die Kamera folgt), Armhaltung im Lift über „vorn“ hinaus, Zeiten bei 60/s."
+      "gaps": "Gipfelhöhe und -zeit (die Kamera folgt), Armhaltung im Lift über „vorn“ hinaus, Körperzeiten bei 60/s außerhalb eines Glitches."
     },
     {
       "id": "an-d2-warlock-gleiten",
@@ -708,9 +740,14 @@
         "docs/repertoire.md#r-trommel",
         "docs/repertoire.md#r-batterie",
         "docs/repertoire.md#v-d2-d1-hochnehmen",
-        "docs/aussenansicht.md#a-h-finger"
+        "docs/aussenansicht.md#a-h-finger",
+        "docs/repertoire.md#v-d2-kc-jb-nachladen",
+        "docs/repertoire.md#v-d2-kc-jb-nachladen-koerper",
+        "docs/repertoire.md#v-d2-kc-tb-nachladen-leer",
+        "docs/repertoire.md#v-d2-kc-tb-steil",
+        "docs/repertoire.md#v-d2-kc-tb-teil"
       ],
-      "gaps": "Seite (links bei H-CC, rechts bei MD4-JB – Kamera, Klasse oder Waffe?); wo die Hand am Magazin greift (von außen nicht lesbar, a-h-finger); Untertypen Automatik/Impuls/Scout/MP im Ego-Katalog (keine Waffennamen im Video)."
+      "gaps": "Seite (links bei H-CC, rechts bei MD4-JB und KC-TB – Kamera, Klasse oder Waffe?); wo die Hand am Magazin greift (von außen nicht lesbar, a-h-finger); Untertypen Automatik/Impuls/Scout/MP im Ego-Katalog (keine Waffennamen im Video)."
     },
     {
       "id": "an-d2-nachladen-pistole",
@@ -1269,7 +1306,9 @@
         "docs/aussenansicht.md#a-h-wechsel",
         "docs/repertoire.md#v-d2-wechsel-koerper",
         "docs/wechsel.md#4-muster",
-        "docs/wechsel.md#sw-h06"
+        "docs/wechsel.md#sw-h06",
+        "docs/repertoire.md#v-d2-kc-tb-wechsel-hud",
+        "docs/repertoire.md#v-d2-kc-tb-wechsel-nachladen"
       ],
       "gaps": "Ziehen und Wegstecken am Körper von außen (kein Fenster ohne Verdeckung)."
     },
@@ -2385,6 +2424,20 @@
               "Messzeile": "a-dv-holster"
             },
             {
+              "Körperpose": "Holster am Rucksack, Unterhebel-Langwaffe",
+              "Haltung": "kopfüber: Kolben über der linken Schulter, Mündung unten zur rechten Hüfte; zweite Langwaffe senkrecht, Mündung oben",
+              "Winkel": "−69 bis −79° (im Bild)",
+              "Status": "[M Lage], ein Beispiel",
+              "Messzeile": "v-dv-kc-ruecken"
+            },
+            {
+              "Körperpose": "Am Boden (sitzend, kniend)",
+              "Haltung": "keine Waffe in der Hand, beide Langwaffen am Rucksack",
+              "Winkel": "–",
+              "Status": "[O]",
+              "Messzeile": "V13"
+            },
+            {
               "Körperpose": "Gehen mit gezogenem Revolver",
               "Haltung": "hängend an der rechten Hüfte",
               "Winkel": "≈ −90°",
@@ -2422,9 +2475,71 @@
         "docs/repertoire.md#r-dv-geduckt",
         "docs/repertoire.md#r-dv-hochziehen",
         "docs/aussenansicht.md#a-dv-aim",
-        "docs/aussenansicht.md#a-dv-holster"
+        "docs/aussenansicht.md#a-dv-holster",
+        "docs/repertoire.md#v-dv-kc-ruecken"
       ],
       "gaps": "Je Klasse fehlen die meisten Posen (LMG, Schrot, MP, Pistole in Lauf oder Vault) – die Schießstand-Showcases zeigen nur den Stand."
+    },
+    {
+      "id": "an-dv-boden",
+      "code": "V13",
+      "game": "The Division 2",
+      "title": "Am Boden und Wiederbeleben ohne knienden Helfer (Raid, Twitch-Clip)",
+      "source_line": "Quelle V-KC2 (≈ 60/s, Twitch, zwei Episoden am Boden) · Messzeilen v-dv-kc-niedergehen, v-dv-kc-boden, v-dv-kc-wiederbeleben, v-dv-kc-aufstehen · Wiederbeleben vom Ring bis Ring weg 391 Bilder (6,51 s) ±2",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Niedergehen (Episode 2)",
+              "Bild": "0 = Ring und „Give up / Stem Bleeding“ (n 836) → kniend ≈ 15–20 (n ≈ 851–857)",
+              "Zeit": "≈ 0,25–0,35 s",
+              "Körper": "Splitter-Effekt überdeckt den Fall, danach kniend",
+              "Arme / Waffe": "Langwaffe vorher in der Hand (nicht benannt)",
+              "Status": "[M] Marker, [O] Körper"
+            },
+            {
+              "Phase": "2 Am Boden",
+              "Bild": "Episode 1 n 0–690, Episode 2 ab n 851 (≥ 553 Bilder bis Clipende)",
+              "Zeit": "–",
+              "Körper": "sitzend, Rumpf fast aufrecht, rechte Hand stützt; bzw. kniend, Rumpf ≈ 40–50° vor (Schätzung), rechte Hand am Boden",
+              "Arme / Waffe": "keine Waffe in der Hand, beide Langwaffen am Rucksack",
+              "Status": "[O]"
+            },
+            {
+              "Phase": "3 Wiederbeleben (Episode 1)",
+              "Bild": "0 = türkiser Ringbogen (n 300) → 391 = Ring weg (n 691); ab Bodenscheibe (n 224) 467",
+              "Zeit": "0,00–6,51 s",
+              "Körper": "bleibt sitzen",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "4 Aufstehen",
+              "Bild": "0 (n 692, liegend auf Rücken oder Seite) → ≈ 25–30 (n ≈ 716–722, aufrecht)",
+              "Zeit": "≈ 0,45 s",
+              "Körper": "Oberkörper hoch n 702–710, dann aufrecht",
+              "Arme / Waffe": "Langwaffen senkrecht am Rucksack",
+              "Status": "[O] ±4"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#v-dv-kc-aufstehen",
+        "docs/repertoire.md#v-dv-kc-boden",
+        "docs/repertoire.md#v-dv-kc-niedergehen",
+        "docs/repertoire.md#v-dv-kc-wiederbeleben"
+      ],
+      "gaps": "Wiederbeleben durch einen Mitspieler, Kriechen (nicht abgrenzbar, die Kamera folgt), KH am Boden, Ablaufzeit bis zum Tod; der Ring taugt nicht als lineare Uhr."
     }
   ],
   "not_describable": [
@@ -2475,8 +2590,8 @@
     },
     {
       "game": "The Division 2",
-      "animation": "Leiter, Abseilen, Kriechen, Wiederbeleben",
-      "reason": "nur 30/s-Clips"
+      "animation": "Leiter, Abseilen, Kriechen",
+      "reason": "nur 30/s-Clips (Wiederbeleben ohne knienden Helfer seit 0.46: V13)"
     },
     {
       "game": "The Division 2",
