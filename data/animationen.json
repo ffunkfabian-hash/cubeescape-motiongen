@@ -1,0 +1,2491 @@
+{
+  "schema_version": 1,
+  "version": "0.45.0",
+  "name": "Cadence",
+  "date": "2026-11-29",
+  "doc": "docs/animationen.md",
+  "consumer": [
+    "Cube Escape",
+    "Critic",
+    "Toolgen"
+  ],
+  "note": "Aus vorhandenen Messzeilen REF 0.25–0.44 zusammengesetzt, keine neue Messung. Bild 0 = erstes Bild der Bewegung; Bildnummern der Quelle in Klammern. Startwerte entscheidet das abnehmende Repo.",
+  "status": {
+    "M": "in der Messzeile am Einzelbild bei echter Rate ≥ 55/s gemessen",
+    "O": "beobachtet, ohne belastbare Zahl (auch jede Zeit aus 30/s)",
+    "B": "Entwicklerquelle",
+    "–": "nicht belegt",
+    "o. M.": "in der Quelle ohne Statusmarke"
+  },
+  "animations": [
+    {
+      "id": "an-d2-ducken",
+      "code": "D01",
+      "game": "Destiny 2",
+      "title": "Ducken: Stand → Hocke → Stand (Warlock mit Schwert, Titan mit Primärwaffe)",
+      "source_line": "Quelle MD6-RB (59/s, Gleit-Glitch, Warlock, Schwert Arc in der Hand) · Messzeilen v-d2-rb-ab, v-d2-rb-kh, v-d2-rb-auf, v-d2-rb-schwert; Titan MD5-JB (echt ≈ 30/s): v-d2-titan-hocke-kh, v-d2-titan-aufstehen · Hinunter 9–11 Bilder (0,15–0,18 s) ±2, hinauf je nach Fall 5 Bilder oder ≈ 20 Bilder",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Absenken (Warlock)",
+              "Bild": "0 → 11 / 11 / 9 (n 526 → 537; 1265 → 1276; 1390 → 1399)",
+              "Zeit": "0,00–0,18 s",
+              "Körper": "Knie knicken zuerst, der Rumpf sinkt fast senkrecht; Ende = Plateau der Rückenwaffen-Unterkante",
+              "Arme / Waffe": "Schwert steht senkrecht und erlischt",
+              "Status": "[M] Glitch-Zustand"
+            },
+            {
+              "Phase": "2 Hocke (Warlock)",
+              "Bild": "Lage n 1276–1284",
+              "Zeit": "–",
+              "Körper": "0,65 KH (±0,04; Helm 43,0 → 56,8 % H über demselben Bodenpunkt, 26 gegen 40 pp)",
+              "Arme / Waffe": "Klinge senkrecht (< 1°), rechte Hand vor der rechten Schulter; das Schwert sinkt nur ≈ 0,06–0,09 KH, der Kopf 0,35 KH",
+              "Status": "[M] Glitch-Zustand"
+            },
+            {
+              "Phase": "3 Aufstehen (Warlock)",
+              "Bild": "0 → 5 (n 444 → 449; 1184 → 1189)",
+              "Zeit": "0,00–0,08 s",
+              "Körper": "richtet sich beim Ausholen eines Schwertschlags auf",
+              "Arme / Waffe": "Klinge schwingt über die rechte Schulter",
+              "Status": "[M] Glitch-Zustand"
+            },
+            {
+              "Phase": "2′ Hocke (Titan)",
+              "Bild": "Lage n 1786–1798",
+              "Zeit": "–",
+              "Körper": "geduckt gehend 0,78–0,85 KH, kniend 0,74–0,80 KH (±0,04)",
+              "Arme / Waffe": "Primärwaffe gezogen",
+              "Status": "[O] 30/s"
+            },
+            {
+              "Phase": "3′ Aufstehen (Titan)",
+              "Bild": "0 → ≈ 20 (n 1798 → 1818–1824)",
+              "Zeit": "≈ 0,33 s",
+              "Körper": "Aufstehen im Schritt, ohne Halt",
+              "Arme / Waffe": "–",
+              "Status": "[O] 30/s, ±4"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#v-d2-rb-ab",
+        "docs/repertoire.md#v-d2-rb-kh",
+        "docs/repertoire.md#v-d2-rb-auf",
+        "docs/repertoire.md#v-d2-rb-schwert",
+        "docs/repertoire.md#v-d2-titan-hocke-kh",
+        "docs/repertoire.md#v-d2-titan-aufstehen",
+        "docs/repertoire.md#v-d2-rb-gleiten",
+        "docs/repertoire.md#r-sentinel",
+        "docs/repertoire.md#r-teabag",
+        "docs/repertoire.md#r-d2-gegner-hocke",
+        "docs/repertoire.md#5-offen-und-nicht-messbar"
+      ],
+      "gaps": "Ein Aufstehen ohne Angriff kommt im Warlock-Clip nicht vor. Ob die eingefrorene Glitch-Hockpose der normalen Hocke entspricht, ist nicht belegt. Hocke ohne Glitch bei 60/s, Titan-Absenken (der Glitch beginnt in Ego) und der Unterschied Klasse gegen Waffe sind offen (repertoire › 5)."
+    },
+    {
+      "id": "an-d2-geduckt",
+      "code": "D02",
+      "game": "Destiny 2",
+      "title": "Geduckt Gehen (Jäger im Turm, Titan im Einsatz)",
+      "source_line": "Quelle MD3-GH (30/s, Glitch-Kamera, Turm), MD5-JB (echt ≈ 30/s, Mars) · Messzeilen v-d2-geduckt, v-d2-titan-geduckt-gehen, v-d2-titan-hocke-kh, v-d2-titan-aufstehen · keine Gesamtdauer",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Übergang in den geduckten Gang (Jäger)",
+              "Bild": "0 → ≈ 14 bei 30/s (n 126 → 140)",
+              "Zeit": "–",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[O] 30/s, Größenordnung"
+            },
+            {
+              "Phase": "2 Gang (Jäger)",
+              "Bild": "n 140–152",
+              "Zeit": "–",
+              "Körper": "Knie stark gebeugt, kurze Schritte, Rumpf ≈ 15–25° vorgeneigt (Schätzung)",
+              "Arme / Waffe": "Arme angewinkelt; im Turm sind Waffen stets verstaut",
+              "Status": "[O] 30/s"
+            },
+            {
+              "Phase": "2′ Gang (Titan)",
+              "Bild": "n 1540–1798",
+              "Zeit": "–",
+              "Körper": "beide Knie stark gebeugt, kurze Schritte; 0,78–0,85 KH",
+              "Arme / Waffe": "Arme vorn auf Brusthöhe, Waffe vor dem Körper verdeckt",
+              "Status": "[O] 30/s"
+            },
+            {
+              "Phase": "3 Aufstehen im Schritt (Titan)",
+              "Bild": "0 → ≈ 20 (n 1798 → 1818–1824)",
+              "Zeit": "≈ 0,33 s",
+              "Körper": "ohne Halt",
+              "Arme / Waffe": "–",
+              "Status": "[O] 30/s, ±4"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#v-d2-geduckt",
+        "docs/repertoire.md#v-d2-titan-geduckt-gehen",
+        "docs/repertoire.md#v-d2-titan-hocke-kh",
+        "docs/repertoire.md#v-d2-titan-aufstehen"
+      ],
+      "gaps": "Takt und Schrittlänge; Jäger-KH (die Kamera ändert beim Ducken den Abstand); geduckt Gehen bei 60/s; Armhaltung mit Waffe im Einsatz außer „vorn auf Brusthöhe“. Hände leer im Turm sagen nichts über das geduckte Gehen im Einsatz (LESSONS)."
+    },
+    {
+      "id": "an-d2-rutschen",
+      "code": "D03",
+      "game": "Destiny 2",
+      "title": "Rutschen aus dem Lauf (PvP, Handkanone laut HUD aktiv)",
+      "source_line": "Quelle H-NC n 2290–2327 (60/s, Bug-Kamera) · Messzeile a-m-rutschen · Gesamt ≈ 33 Bilder (0,55 s) ±3 vom Absenken bis aufrecht",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "0 Lauf",
+              "Bild": "n 2290",
+              "Zeit": "–",
+              "Körper": "aufrecht",
+              "Arme / Waffe": "goldene Langwaffe auf dem Rücken (n 2290: 41°)",
+              "Status": "[M] Lage"
+            },
+            {
+              "Phase": "1 Absenken",
+              "Bild": "0 → 3 (n 2293 → 2296)",
+              "Zeit": "0,00–0,05 s",
+              "Körper": "Einsatz n 2293 (±2), tief ab n 2296",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Rutschlage",
+              "Bild": "3 → 28 (n 2296 → 2321)",
+              "Zeit": "0,05–0,47 s",
+              "Körper": "tief; Haltung n 2314: sitzt tief, ein Bein gestreckt nach vorn, das andere untergeschlagen, Rumpf aufrecht bis leicht zurück",
+              "Arme / Waffe": "ein Arm nach vorn gestreckt, Hand leer; Langwaffe bleibt auf dem Rücken; die Handkanone ist in keinem Bild zu sehen",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "3 Aufrichten",
+              "Bild": "28 → 33 (n 2321 → 2326)",
+              "Zeit": "0,47–0,55 s",
+              "Körper": "aufrecht n 2326 (±2)",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "Anschluss",
+              "Bild": "ab 34 (n 2327)",
+              "Zeit": "–",
+              "Körper": "Übergang in einen Sprung",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/aussenansicht.md#a-m-rutschen",
+        "docs/repertoire.md#v-d2-rutschen-waffe",
+        "docs/repertoire.md#r-rutschen-vorn",
+        "docs/repertoire.md#v-d2-rutschen-umriss",
+        "docs/repertoire.md#34-waffenhaltung-je-körperpose",
+        "docs/repertoire.md#v-d2-rb-gleiten"
+      ],
+      "gaps": "Tempo in m/s, KH der Rutschlage, Ausrollen ohne Sprung. Ob die Waffe beim Rutschen in der Hand bleibt oder verstaut wird, zeigen die zwei Beispiele gegensätzlich – keine Regel. Für den Waffen-Fall sind die Marker n 1336, 1346, 1350–1358 und 1362 in der Messzeile nicht einzeln benannt."
+    },
+    {
+      "id": "an-d2-landung",
+      "code": "D04",
+      "game": "Destiny 2",
+      "title": "Fall und Landung aus dem Lauf (Titan)",
+      "source_line": "Quelle H-CC (59,94/s, Bug-Kamera) · Messzeile a-m-landung · Fall ≈ 80 Bilder (Absprung ±5), Aufsatz → Laufschritt 4–7 Bilder",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Fall",
+              "Bild": "0 → ≈ 80 (Absprung n ≈ 3405 ±5 → Aufsatz n 3487 ±1)",
+              "Zeit": "≈ 1,3 s",
+              "Körper": "ein Knie hochgezogen, Unterschenkel hängen",
+              "Arme / Waffe": "Rückenwaffe unverändert",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Aufsatz",
+              "Bild": "n 3487",
+              "Zeit": "–",
+              "Körper": "keine sichtbare Abfanghocke",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "3 Laufschritt",
+              "Bild": "Aufsatz + 4 → + 7 (n 3491–3494)",
+              "Zeit": "0,07–0,12 s nach dem Aufsatz",
+              "Körper": "nächster Laufschritt",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/aussenansicht.md#a-m-landung",
+        "docs/repertoire.md#r-d2-stufe",
+        "docs/repertoire.md#v-d2-super-landung",
+        "docs/repertoire.md#1-quellen-und-methode"
+      ],
+      "gaps": "Fallhöhe, Gipfel, harte Landung aus großer Höhe ohne Fähigkeit. Eine Falldauer von ≈ 50 Bildern aus einer Zuarbeit wurde verworfen (repertoire › 1)."
+    },
+    {
+      "id": "an-d2-jaeger-schwertsprung",
+      "code": "D05",
+      "game": "Destiny 2",
+      "title": "Jäger: Sprung mit Schwert und Luftangriff",
+      "source_line": "Quelle MD-SW n 7524–7597 (60/s, Showcase, Normaltempo nicht über eine Uhr belegt) · Messzeile r-schwertsprung · Gesamt ≈ 73 Bilder bis aufrecht",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Absprung",
+              "Bild": "0 (n 7524)",
+              "Zeit": "0,00 s",
+              "Körper": "–",
+              "Arme / Waffe": "Klinge −11° rechts-hinten",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Luft mit Angriff",
+              "Bild": "0 → ≈ 65 (n 7524 → 7589)",
+              "Zeit": "0,00–1,08 s (±2 Bilder)",
+              "Körper": "Luftphase einschließlich Angriff in der Luft – keine reine Sprungdauer",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "3 Aufsatz",
+              "Bild": "≈ 65 (n 7589)",
+              "Zeit": "1,08 s",
+              "Körper": "tiefe Kniebeuge, Staub",
+              "Arme / Waffe": "Klinge +7° waagrecht rechts",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "4 Aufrichten",
+              "Bild": "≈ 65 → ≈ 73 (n 7589 → ≈ 7597)",
+              "Zeit": "1,08–≈ 1,22 s",
+              "Körper": "8 Bilder bis aufrecht (±2)",
+              "Arme / Waffe": "Stand −14°",
+              "Status": "[M]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#r-schwertsprung",
+        "docs/repertoire.md#22-destiny-2--messzeilen"
+      ],
+      "gaps": "Sprunghöhe in KH (die Figur läuft von der Kamera weg), Jäger-Sprung ohne Schwert, Doppel- und Dreifachsprung."
+    },
+    {
+      "id": "an-d2-titan-lift",
+      "code": "D06",
+      "game": "Destiny 2",
+      "title": "Titan: Sprung mit Lift (zwei Fälle)",
+      "source_line": "Quelle MD5-JB (60er-Container, echt ≈ 30/s, Mars, Glitch) · Messzeilen v-d2-titan-lift, v-d2-titan-lift-ablauf · Absprung → Landung ≈ 104 Bilder (1,73 s) bzw. ≈ 160 Bilder (≈ 2,7 s), ±0,1 s",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Fall A (Bild)",
+            "Fall B, von einer Dachkante (Bild)",
+            "Körper",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Absprung, Laufsprung",
+              "Fall A (Bild)": "0 → 32 (n ≈ 4576 → 4608), 0,53 s",
+              "Fall B, von einer Dachkante (Bild)": "0 → ≈ 61 (n ≈ 1970 → 2031)",
+              "Körper": "Laufsprung, ein Knie hoch",
+              "Status": "[O] 30/s"
+            },
+            {
+              "Phase": "2 Lift-Zündung",
+              "Fall A (Bild)": "32 (n 4608)",
+              "Fall B, von einer Dachkante (Bild)": "≈ 61 (n 2031)",
+              "Körper": "beide Beine fast gestreckt senkrecht nach unten, eng zusammen, Rumpf aufrecht – symmetrisch",
+              "Status": "[O], 8 Lifts gesehen"
+            },
+            {
+              "Phase": "3 Lift",
+              "Fall A (Bild)": "32 → ≈ 104",
+              "Fall B, von einer Dachkante (Bild)": "≈ 61 → ≈ 160",
+              "Körper": "danach Sitzhaltung: Knie gebeugt, Beine zusammen",
+              "Status": "[O]"
+            },
+            {
+              "Phase": "4 Landung",
+              "Fall A (Bild)": "≈ 104 (n ≈ 4680), 1,73 s",
+              "Fall B, von einer Dachkante (Bild)": "≈ 160 (n ≈ 2128–2134), ≈ 2,7 s",
+              "Körper": "ohne Abfanghocke direkt in den Lauf",
+              "Status": "[O]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#v-d2-titan-lift",
+        "docs/repertoire.md#v-d2-titan-lift-ablauf"
+      ],
+      "gaps": "Gipfelhöhe und -zeit (die Kamera folgt), Armhaltung im Lift über „vorn“ hinaus, Zeiten bei 60/s."
+    },
+    {
+      "id": "an-d2-warlock-gleiten",
+      "code": "D07",
+      "game": "Destiny 2",
+      "title": "Warlock: Gleiten und Landung",
+      "source_line": "Quelle H-KW (56–60/s, Glitch, Figur 8–10 % H im Gegenlicht), D-JV (57,8/s, Glitch) · Messzeilen a-m-gleiten, a-g-d2-gleiten · keine Gesamtdauer",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Gleiten",
+              "Bild": "vor Bild 0; Luftphase gesehen ab n ≈ 39350 (H-KW)",
+              "Zeit": "–",
+              "Körper": "Knie angezogen, Unterschenkel hängen (H-KW); schwebt mit hängenden Beinen, Silhouette sinkt langsam (D-JV)",
+              "Arme / Waffe": "rechter Arm gebeugt vor der Brust, hält etwas vor dem Körper",
+              "Status": "[O]"
+            },
+            {
+              "Phase": "2 Aufsatz",
+              "Bild": "0 (n ≈ 39521 ±3)",
+              "Zeit": "0,00 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[O]"
+            },
+            {
+              "Phase": "3 Laufschritt",
+              "Bild": "≈ 8 (n ≈ 39529)",
+              "Zeit": "≈ 0,13 s",
+              "Körper": "nächster Laufschritt ohne beschriebene Hocke",
+              "Arme / Waffe": "–",
+              "Status": "[O]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/aussenansicht.md#a-m-gleiten",
+        "docs/aussenansicht.md#a-g-d2-gleiten",
+        "docs/repertoire.md#v-d2-nachladen-steil"
+      ],
+      "gaps": "Absprung, Gleitdauer und Sinkrate (bei D-JV sind Absprung und Landung nicht getrennt), Robe gegen Beine (die Robe verdeckt die Beine), was der rechte Arm hält."
+    },
+    {
+      "id": "an-d2-super",
+      "code": "D08",
+      "game": "Destiny 2",
+      "title": "Super-Aktivierung (Kamera Ego → dritte Person bis Blitz)",
+      "source_line": "Quelle MD-AB (60/s, Showcase, Normaltempo nicht über eine Uhr belegt) · Messzeilen r-super, r-sentinel, r-wirkposen · meist 35–37 Bilder (0,58–0,62 s), über 12 Supers 12–55 Bilder (±2)",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild (Beispiel Sentinel Shield)",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Schnitt in die dritte Person",
+              "Bild (Beispiel Sentinel Shield)": "0 (n 18856)",
+              "Zeit": "0,00 s",
+              "Körper": "harter Schnitt, danach weicht die Kamera zurück",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Ausholhocke",
+              "Bild (Beispiel Sentinel Shield)": "18 (n 18874)",
+              "Zeit": "0,30 s",
+              "Körper": "≤ 0,68 KH (±0,06) gegen den Stand mit Schild",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "3 Blitz",
+              "Bild (Beispiel Sentinel Shield)": "36 (n 18892)",
+              "Zeit": "0,60 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "4 Stand mit Schild",
+              "Bild (Beispiel Sentinel Shield)": "56 (n 18912)",
+              "Zeit": "0,93 s",
+              "Körper": "Ausfallschritt (Bezug der KH)",
+              "Arme / Waffe": "Schild",
+              "Status": "[M]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#r-super",
+        "docs/repertoire.md#r-sentinel",
+        "docs/repertoire.md#r-wirkposen",
+        "docs/repertoire.md#r-arcstaff"
+      ],
+      "gaps": "Normaltempo; Bezug der Sentinel-Hocke ist ein Ausfallschritt (die volle Standhöhe liegt eher höher); Rift- und Barrikaden-Animation nicht gemessen."
+    },
+    {
+      "id": "an-d2-schwert",
+      "code": "D09",
+      "game": "Destiny 2",
+      "title": "Schwert in der Schulteransicht (Ruhe, Angriffe, Block, Kamerawechsel)",
+      "source_line": "Quelle Io (Adaptive, „w/ Slow-Motion“ im Titel), Ultraclocked 2026 (Lightweight) · Messzeilen n-s-ein, n-s-aus, n-s-ruhe, n-s-leicht, n-s-schwer, n-s-block · alle Zeiten Medienzeit, Normaltempo für keinen Schwertablauf belegt – Größenordnung",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "Einstieg (Menüschnitt → Schulter)",
+              "Bild": "0 → 9 Ego ohne Waffe, dann Rückzug 20 Bilder (f17367 → f17396)",
+              "Zeit": "Medienzeit",
+              "Körper": "Figur bildfüllend links, Kamera fährt zurück",
+              "Arme / Waffe": "–",
+              "Status": "[M] Medienzeit"
+            },
+            {
+              "Phase": "Ruhe (Adaptive)",
+              "Bild": "f17808, f18000",
+              "Zeit": "–",
+              "Körper": "Figur links der Mitte",
+              "Arme / Waffe": "Schwert senkrecht in der rechten Hand rechts neben der Figur, Spitze unter dem Mittenkreuz",
+              "Status": "[M] Lage"
+            },
+            {
+              "Phase": "Leichter Angriff (Adaptive)",
+              "Bild": "0 (f17440) → über den Kopf 2 → erste Bahn bis 12 → zweite Bahn 14–26 seitlich tief → Ruhe ≈ 54",
+              "Zeit": "erster Schlag ≈ 14 Bilder, Folge bis Ruhe ≈ 54 (0,90 s)",
+              "Körper": "Ausfallschritt nach vorn",
+              "Arme / Waffe": "Schwert über den Kopf, dann zwei Bahnen",
+              "Status": "[M] Medienzeit"
+            },
+            {
+              "Phase": "Schwerer Angriff (Adaptive)",
+              "Bild": "0 (f17734) → Ducken mit Klinge tief hinten bis 4 → Aufwärtsbahn 6–12 → Weißblitz 14–22 → Effekt bis 28 → Rückkehr bis ≈ 50",
+              "Zeit": "14 Bilder Ausholen, 50 gesamt (0,83 s)",
+              "Körper": "Ducken beim Ausholen",
+              "Arme / Waffe": "Klinge tief hinten, dann aufwärts",
+              "Status": "[M] Medienzeit"
+            },
+            {
+              "Phase": "Block",
+              "Bild": "Kuppel ≤ 9 Bilder nach f11808, gehalten ≥ 90 Bilder",
+              "Zeit": "–",
+              "Körper": "–",
+              "Arme / Waffe": "Klinge aus der Tiefe vor die Brust",
+              "Status": "[M] Medienzeit"
+            },
+            {
+              "Phase": "Ausstieg (Schulter → Ego)",
+              "Bild": "0 → 6 (f2660 → f2666)",
+              "Zeit": "–",
+              "Körper": "Kamera fährt auf die Figur zu",
+              "Arme / Waffe": "–",
+              "Status": "[M] Medienzeit"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/nahkampf.md#n-s-ein",
+        "docs/nahkampf.md#n-s-aus",
+        "docs/nahkampf.md#n-s-ruhe",
+        "docs/nahkampf.md#n-s-leicht",
+        "docs/nahkampf.md#n-s-schwer",
+        "docs/nahkampf.md#n-s-block",
+        "docs/nahkampf.md#4-destiny-schwert-in-der-schulteransicht",
+        "docs/repertoire.md#r-schwert-titan"
+      ],
+      "gaps": "Normaltempo; Zahl der Schläge im leichten Angriff (2–3, im 2-Bild-Bogen nicht sicher); Ablegen des Blocks (Schnitt); Sprint mit Schwert."
+    },
+    {
+      "id": "an-d2-sparrow",
+      "code": "D10",
+      "game": "Destiny 2",
+      "title": "Sparrow aufsteigen und absteigen",
+      "source_line": "Quelle MD-SP (Fenster 54–57/s, Showcase) · Messzeile r-sparrow · Aufsteigen ≈ 10–12 Bilder, Absteigen 22 Bilder bis Fuß am Boden",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "Aufsteigen",
+              "Bild": "0 → ≈ 10–12 (n 38 → 48)",
+              "Zeit": "≈ 0,17–0,20 s",
+              "Körper": "seitlicher Sprung vom Kamerawechsel bis Sitzen",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "Absteigen",
+              "Bild": "0 (Sitzen n 8758) → 22 (n 8780, Figur neben dem Fahrzeug)",
+              "Zeit": "0,37 s",
+              "Körper": "Fuß am Boden – bei n 8780 am Bild nicht sicher",
+              "Arme / Waffe": "–",
+              "Status": "[M], teilweise bestätigt"
+            },
+            {
+              "Phase": "Schnitt in Ego",
+              "Bild": "36 (n 8794)",
+              "Zeit": "0,60 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#r-sparrow"
+      ],
+      "gaps": "Normaltempo, Armhaltung auf dem Sparrow."
+    },
+    {
+      "id": "an-d2-nachladen-primaer",
+      "code": "D11",
+      "game": "Destiny 2",
+      "title": "Nachladen Primärwaffe (Gewehr, MP, Scout) – Ego und von außen",
+      "source_line": "Quellen Ego WD-NIS (60/s, Normaltempo vierfach belegt), außen H-CT (60/s, Bug, Warlock), H-CC (59,94/s, Bug, Titan), MD4-JB (echt 26–38/s, Warlock) · Messzeilen r-gewehr, a-h-nachladen, r-d2-nachladen-aussen, v-d2-nachladen-steil, v-d2-primaer-hud, a-h-scout-nachladen · Ego: MP und Gewehre 1,77–3,35 s (Median 2,39, 18 Abschnitte) bis ruhig; außen am HUD 51–72 Bilder vom letzten Schuss bis voll",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Drehen",
+              "Bild": "0 → 6 (n ≈ 8350 → 8356)",
+              "Zeit": "0,00–0,10 s",
+              "Körper": "Rumpf und Beine stehen (Muster 3.5)",
+              "Arme / Waffe": "Waffe dreht",
+              "Status": "[O] Ablauf"
+            },
+            {
+              "Phase": "2 Senkrecht",
+              "Bild": "6 → 39 (n 8356–8389)",
+              "Zeit": "0,10–0,65 s",
+              "Körper": "–",
+              "Arme / Waffe": "Waffe steht senkrecht neben dem Kopf",
+              "Status": "[O] Ablauf"
+            },
+            {
+              "Phase": "3 Gesenkt",
+              "Bild": "42 → 57 (n 8392–8407)",
+              "Zeit": "0,70–0,95 s",
+              "Körper": "–",
+              "Arme / Waffe": "zur rechten Hüfte gesenkt",
+              "Status": "[O] Ablauf"
+            },
+            {
+              "Phase": "4 Wieder senkrecht",
+              "Bild": "60 → 75 (n 8410–8425)",
+              "Zeit": "1,00–1,25 s",
+              "Körper": "–",
+              "Arme / Waffe": "wieder senkrecht; Zähler voll bei n 8413 (Bild 63)",
+              "Status": "[O] Ablauf, [M] HUD"
+            },
+            {
+              "Phase": "5 Zurück",
+              "Bild": "→ ≈ 78 (n ≈ 8428, ±3)",
+              "Zeit": "≈ 1,3 s",
+              "Körper": "–",
+              "Arme / Waffe": "schräg nach vorn-oben",
+              "Status": "[M] Dauer"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#r-gewehr",
+        "docs/aussenansicht.md#a-h-nachladen",
+        "docs/repertoire.md#r-d2-nachladen-aussen",
+        "docs/repertoire.md#v-d2-nachladen-steil",
+        "docs/repertoire.md#v-d2-primaer-hud",
+        "docs/aussenansicht.md#a-h-scout-nachladen",
+        "docs/repertoire.md#r-trommel",
+        "docs/repertoire.md#r-batterie",
+        "docs/repertoire.md#v-d2-d1-hochnehmen",
+        "docs/aussenansicht.md#a-h-finger"
+      ],
+      "gaps": "Seite (links bei H-CC, rechts bei MD4-JB – Kamera, Klasse oder Waffe?); wo die Hand am Magazin greift (von außen nicht lesbar, a-h-finger); Untertypen Automatik/Impuls/Scout/MP im Ego-Katalog (keine Waffennamen im Video)."
+    },
+    {
+      "id": "an-d2-nachladen-pistole",
+      "code": "D12",
+      "game": "Destiny 2",
+      "title": "Nachladen Handkanone und Seitenwaffe – Ego und von außen",
+      "source_line": "Quellen Ego WD-NIS (60/s), H-HK (Ego); außen MD2-AN (60/s, Bug), MD3-HD (60/s, Dawning-Glitch) · Messzeilen r-revolver, r-klapp, r-seitenwaffe, a-h-hk-ego, r-d2-hk-aussen, v-d2-hk-nachladen, v-d2-hk-koerper · Ego: Pistolen 2,07–3,10 s (Median 2,41, 6 Abschnitte); außen am HUD 92 Bilder (leer)",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Kippen",
+              "Bild": "ab 0 (n 622)",
+              "Zeit": "0,00 s",
+              "Körper": "–",
+              "Arme / Waffe": "einhändig; Mündung kippt hoch",
+              "Status": "[M]/[O]"
+            },
+            {
+              "Phase": "2 Trommel aus",
+              "Bild": "≈ 30 (≈ n 652)",
+              "Zeit": "≈ 0,50 s",
+              "Körper": "–",
+              "Arme / Waffe": "Trommel schwenkt nach links aus",
+              "Status": "[M]/[O]"
+            },
+            {
+              "Phase": "3 Senkrecht",
+              "Bild": "–",
+              "Zeit": "–",
+              "Körper": "–",
+              "Arme / Waffe": "Waffe steht senkrecht, Hülsen fallen",
+              "Status": "[O]"
+            },
+            {
+              "Phase": "4 Quer",
+              "Bild": "–",
+              "Zeit": "–",
+              "Körper": "–",
+              "Arme / Waffe": "Waffe quer vor die Brust",
+              "Status": "[O]"
+            },
+            {
+              "Phase": "5 Schnelllader",
+              "Bild": "–",
+              "Zeit": "–",
+              "Körper": "–",
+              "Arme / Waffe": "linke Hand bringt den Schnelllader von links",
+              "Status": "[O]"
+            },
+            {
+              "Phase": "6 Schließen",
+              "Bild": "→ 135 (n 757)",
+              "Zeit": "2,25 s",
+              "Körper": "–",
+              "Arme / Waffe": "Trommel schließt per Aufwärtsschwung; Ende der großen Bewegung",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "7 Ruhig",
+              "Bild": "148 (n 770)",
+              "Zeit": "2,47 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#r-revolver",
+        "docs/repertoire.md#r-klapp",
+        "docs/repertoire.md#r-seitenwaffe",
+        "docs/aussenansicht.md#a-h-hk-ego",
+        "docs/repertoire.md#r-d2-hk-aussen",
+        "docs/repertoire.md#v-d2-hk-nachladen",
+        "docs/repertoire.md#v-d2-hk-koerper"
+      ],
+      "gaps": "Ablauf der Handkanone von außen ohne Glitch; Seitenwaffe von außen; ob die Außen-Handkanone einhändig lädt."
+    },
+    {
+      "id": "an-d2-nachladen-schrot",
+      "code": "D13",
+      "game": "Destiny 2",
+      "title": "Nachladen Schrotflinte (Einzelhülsen, Ego)",
+      "source_line": "Quelle Ultraclocked Hawthorne (60/s, Showcase) · Messzeile rl-d2-hawthorne-native · Gesamt 5,88 s (5,83–5,98) bis ruhig, 7 Hülsen",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Beginn",
+              "Bild": "0 (322,283 s)",
+              "Zeit": "0,00 s",
+              "Körper": "–",
+              "Arme / Waffe": "Waffe verlässt die Hüftlage",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Öffnung zur Kamera",
+              "Bild": "7 (322,400 s)",
+              "Zeit": "0,12 s",
+              "Körper": "–",
+              "Arme / Waffe": "Ladeöffnung dreht zur Kamera",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "3 Hülsen 1–7",
+              "Bild": "36 → 260 (Hülse 1 322,883 s … Hülse 7 326,617 s)",
+              "Zeit": "0,60–4,33 s",
+              "Körper": "–",
+              "Arme / Waffe": "eine Hülse je 37–38 Bilder",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "4 Repetieren",
+              "Bild": "323 (327,667 s)",
+              "Zeit": "5,38 s",
+              "Körper": "–",
+              "Arme / Waffe": "ein Repetieren erst nach der siebten Hülse",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "5 Hüfte",
+              "Bild": "347 (328,067 s)",
+              "Zeit": "5,78 s",
+              "Körper": "–",
+              "Arme / Waffe": "zurück hüftähnlich",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "6 Ruhig",
+              "Bild": "353 (328,167 s)",
+              "Zeit": "5,88 s",
+              "Körper": "–",
+              "Arme / Waffe": "ruhige Hüftlage, weiches Ende",
+              "Status": "[M]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/nachladen.md#rl-d2-hawthorne-native",
+        "docs/nachladen.md#rl-d2-baligant-native",
+        "docs/repertoire.md#r-pumpe",
+        "docs/repertoire.md#v-d2-schrot-huelse",
+        "docs/nachladen.md#rl-d2-shotgun-three-round-hud",
+        "docs/repertoire.md#5-offen-und-nicht-messbar"
+      ],
+      "gaps": "von außen nicht gefunden (repertoire › 5); Normaltempo des Hawthorne-Clips über eine Uhr."
+    },
+    {
+      "id": "an-d2-nachladen-sniper",
+      "code": "D14",
+      "game": "Destiny 2",
+      "title": "Nachladen Scharfschützengewehr (Ego)",
+      "source_line": "Quelle Ultraclocked Far Future (60/s, Showcase, aus der Hüfte) · Messzeile rl-r-h01 · Gesamt 2,18 s (2,12–2,25) bis ruhig",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Beginn",
+              "Bild": "0 (15,867 s)",
+              "Zeit": "0,00 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Magazin heraus",
+              "Bild": "17 (16,150 s)",
+              "Zeit": "0,28 s",
+              "Körper": "–",
+              "Arme / Waffe": "Luftspalt sichtbar",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "3 Magazin ein",
+              "Bild": "42 (16,567 s)",
+              "Zeit": "0,70 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "4 Kammer",
+              "Bild": "72 (17,067 s)",
+              "Zeit": "1,20 s",
+              "Körper": "–",
+              "Arme / Waffe": "Griff am Kammerstängel",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "5 Hüfte",
+              "Bild": "124 (17,933 s)",
+              "Zeit": "2,07 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "6 Ruhig",
+              "Bild": "131 (18,050 s)",
+              "Zeit": "2,18 s",
+              "Körper": "–",
+              "Arme / Waffe": "Ende der großen Rückkehrbewegung",
+              "Status": "[M]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/nachladen.md#rl-r-h01",
+        "docs/repertoire.md#r-sniper",
+        "docs/nachladen.md#rl-r-h02",
+        "docs/repertoire.md#31-destiny-2--nachladen-je-waffentyp-ego",
+        "docs/repertoire.md#v-d2-sniper-hand",
+        "docs/repertoire.md#v-d2-power-nachladen"
+      ],
+      "gaps": "Nachladen von außen; die Power-Waffe mit Magazin 3 (112 Bilder am HUD) ist nach Typ nicht bestimmbar (v-d2-power-nachladen)."
+    },
+    {
+      "id": "an-d2-nachladen-fusion",
+      "code": "D15",
+      "game": "Destiny 2",
+      "title": "Nachladen Fusions- und Linearfusionsgewehr (Batterie, Ego)",
+      "source_line": "Quelle Ultraclocked Cartesian Coordinate (60/s, Showcase) · Messzeile rl-d2-cartesian-native · Gesamt 1,92 s (1,88–1,98) bis ruhig",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Beginn",
+              "Bild": "0 (161,317 s)",
+              "Zeit": "0,00 s",
+              "Körper": "–",
+              "Arme / Waffe": "Waffe verlässt die Hüftlage",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Batterie ab",
+              "Bild": "19 (161,633 s)",
+              "Zeit": "0,32 s",
+              "Körper": "–",
+              "Arme / Waffe": "Batterie sichtbar vom Schacht getrennt",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "3 Neue Batterie",
+              "Bild": "57 → 60 (162,267 → 162,317 s)",
+              "Zeit": "0,95–1,00 s",
+              "Körper": "–",
+              "Arme / Waffe": "vor dem Schacht → sitzt",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "4 Hand löst",
+              "Bild": "71 (162,500 s)",
+              "Zeit": "1,18 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "5 Schlag",
+              "Bild": "85 (162,733 s)",
+              "Zeit": "1,42 s",
+              "Körper": "–",
+              "Arme / Waffe": "Handballenschlag gegen die Seite",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "6 Hüfte",
+              "Bild": "104 (163,050 s)",
+              "Zeit": "1,73 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "7 Ruhig",
+              "Bild": "115 (163,233 s)",
+              "Zeit": "1,92 s",
+              "Körper": "–",
+              "Arme / Waffe": "weiches Ende",
+              "Status": "[M]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/nachladen.md#rl-d2-cartesian-native",
+        "docs/nachladen.md#rl-d2-shock-awe-native",
+        "docs/nachladen.md#rl-r-h04",
+        "docs/repertoire.md#r-fusion"
+      ],
+      "gaps": "von außen nicht gefunden; die orange Modellanzeige ist kein HUD-Zähler."
+    },
+    {
+      "id": "an-d2-nachladen-werfer",
+      "code": "D16",
+      "game": "Destiny 2",
+      "title": "Nachladen Werfer (Granatwerfer, Raketenwerfer) – Ego und von außen",
+      "source_line": "Quellen Ego WD-NIS und Ultraclocked Prospector (60/s); außen MD3-IG (58–60/s), MD4-AN (60/s) · Messzeilen r-rakete, r-granat, rl-r-h05, v-d2-rl-nachladen, v-d2-rl-zieh, v-d2-rl-koerper, v-d2-gl-zieh, v-d2-gl-koerper · Ego Werfer 2,85–3,72 s (Median 3,33, 6 Abschnitte); Raketenwerfer außen am HUD 169 Bilder",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Beginn",
+              "Bild": "0 (14,267 s)",
+              "Zeit": "0,00 s",
+              "Körper": "–",
+              "Arme / Waffe": "Start überlappt den Schussrücklauf",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Trommel offen",
+              "Bild": "14 (14,500 s)",
+              "Zeit": "0,23 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "3 Magazin heraus",
+              "Bild": "47 (15,050 s)",
+              "Zeit": "0,78 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "4 Magazin ein",
+              "Bild": "118 (16,233 s)",
+              "Zeit": "1,97 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "5 Hüfte",
+              "Bild": "265 (18,683 s)",
+              "Zeit": "4,42 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "6 Ruhig",
+              "Bild": "277 (18,883 s)",
+              "Zeit": "4,62 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#r-rakete",
+        "docs/repertoire.md#r-granat",
+        "docs/nachladen.md#rl-r-h05",
+        "docs/repertoire.md#v-d2-rl-nachladen",
+        "docs/repertoire.md#v-d2-rl-zieh",
+        "docs/repertoire.md#v-d2-rl-koerper",
+        "docs/repertoire.md#v-d2-gl-zieh",
+        "docs/repertoire.md#v-d2-gl-koerper",
+        "docs/nachladen.md#rl-r-h06"
+      ],
+      "gaps": "Körperablauf von außen ohne Glitch; die Phasenzeiten zwischen Beginn und Ende beim Raketenwerfer."
+    },
+    {
+      "id": "an-d2-nachladen-mg",
+      "code": "D17",
+      "game": "Destiny 2",
+      "title": "Nachladen Maschinengewehr (Deckel und Gurt, Ego)",
+      "source_line": "Quelle Ultraclocked Shattered Cipher (60/s, Showcase, Mai 2021) · Messzeile rl-r-h03 · Gesamt 4,87 s (4,80–4,93) bis ruhig",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Beginn",
+              "Bild": "0 (11,800 s)",
+              "Zeit": "0,00 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Deckel auf",
+              "Bild": "38 (12,433 s)",
+              "Zeit": "0,63 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "3 Trommel hoch",
+              "Bild": "79 (13,117 s)",
+              "Zeit": "1,32 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "4 Gurt",
+              "Bild": "102 (13,500 s)",
+              "Zeit": "1,70 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "5 Deckel zu",
+              "Bild": "167 (14,583 s)",
+              "Zeit": "2,78 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "6 Seitliche Hand",
+              "Bild": "214 (15,367 s)",
+              "Zeit": "3,57 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "7 Hüfte",
+              "Bild": "265 (16,217 s)",
+              "Zeit": "4,42 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "8 Ruhig",
+              "Bild": "292 (16,667 s)",
+              "Zeit": "4,87 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/nachladen.md#rl-r-h03",
+        "docs/repertoire.md#r-mg"
+      ],
+      "gaps": "von außen nicht gefunden; die Quelle von 2021 belegt keine heutigen MG-Regeln."
+    },
+    {
+      "id": "an-d2-wechsel",
+      "code": "D18",
+      "game": "Destiny 2",
+      "title": "Waffenwechsel: Wegstecken, leere Sicht, Ziehen (Ego) und was außen zu sehen ist",
+      "source_line": "Quellen Ego DFP und weitere (60/s), außen H-CT, MD3-HD/IG/LA · Messzeilen sw-d01, sw-h01, sw-h02, sw-d05, a-h-wechsel, v-d2-wechsel-koerper · Beispiel Scoutgewehr → Schrotflinte 40 Bilder bis zur ersten hüftähnlichen Passage",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Wegstecken",
+              "Bild": "0 → 11 (f27422 → f27433, letztes Bild mit alter Waffe)",
+              "Zeit": "0,00–0,18 s",
+              "Körper": "–",
+              "Arme / Waffe": "alte Waffe verlässt das Bild (12 Bilder)",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Leere Sicht",
+              "Bild": "12 → 25 (f27434 → f27447)",
+              "Zeit": "0,20–0,42 s",
+              "Körper": "–",
+              "Arme / Waffe": "keine Waffe im Bild (14 Bilder)",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "3 Ziehen",
+              "Bild": "26 → 40 (f27448 → f27462)",
+              "Zeit": "0,43–0,67 s",
+              "Körper": "–",
+              "Arme / Waffe": "neue Waffe bis zur ersten hüftähnlichen Passage (14 Bilder)",
+              "Status": "[M]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/wechsel.md#sw-d01",
+        "docs/wechsel.md#sw-h01",
+        "docs/wechsel.md#sw-h02",
+        "docs/wechsel.md#sw-d05",
+        "docs/aussenansicht.md#a-h-wechsel",
+        "docs/repertoire.md#v-d2-wechsel-koerper",
+        "docs/wechsel.md#4-muster",
+        "docs/wechsel.md#sw-h06"
+      ],
+      "gaps": "Ziehen und Wegstecken am Körper von außen (kein Fenster ohne Verdeckung)."
+    },
+    {
+      "id": "an-d2-lauf",
+      "code": "D19",
+      "game": "Destiny 2",
+      "title": "Lauf von hinten (Titan, Warlock): Takt und Arme",
+      "source_line": "Quellen H-CC (59,94/s, Bug, Titan, Waffe auf dem Rücken), D-HG (60/s, Titan mit Schwert), D-JV (57,8/s, Warlock) · Messzeilen a-m-takt, a-s-titan-lauf, a-s-titan-hub, a-g-d2-lauf, a-m-lauf-scout · Zyklus 35,1 Bilder (0,585 s) = 3,41 Schritte/s [M, vorläufig]",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "Zyklus (Titan, H-CC)",
+              "Bild": "0 → 35 / 70 / 105 / 141 (n 3560 / 3595 / 3630 / 3665 / 3701)",
+              "Zeit": "Zyklen 35 / 35 / 35 / 36 Bilder",
+              "Körper": "ganze Figur an fester Vorlage, vier Zyklen",
+              "Arme / Waffe": "Langwaffe auf dem Rücken",
+              "Status": "[M, vorläufig]"
+            },
+            {
+              "Phase": "Auf und Ab (Titan, D-HG)",
+              "Bild": "Hochpunkte im Abstand 16–18 Bilder",
+              "Zeit": "–",
+              "Körper": "ein Ausschlag je Schritt senkrecht, einer je Zyklus seitlich (≈ 35 Bilder)",
+              "Arme / Waffe": "–",
+              "Status": "[O]"
+            },
+            {
+              "Phase": "Haltung (Titan, D-HG)",
+              "Bild": "n 4260",
+              "Zeit": "–",
+              "Körper": "hinterer Fuß schwingt mit der Sohle zur Kamera bis etwa Kniehöhe, Schultern rollen",
+              "Arme / Waffe": "Ellbogen stark gebeugt und seitlich abstehend – zum gezogenen Schwert gehörig",
+              "Status": "[O]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/aussenansicht.md#a-m-takt",
+        "docs/aussenansicht.md#a-s-titan-lauf",
+        "docs/aussenansicht.md#a-s-titan-hub",
+        "docs/aussenansicht.md#a-g-d2-lauf",
+        "docs/aussenansicht.md#a-m-lauf-scout",
+        "docs/aussenansicht.md#a-s-titan-turm"
+      ],
+      "gaps": "Lauf gegen Sprint (keine Eingabeanzeige); Schrittlänge, Fußaufsatz, Kniehub; Gehen; Sprinthaltung mit Waffe."
+    },
+    {
+      "id": "an-d2-halteposen",
+      "code": "D20",
+      "game": "Destiny 2",
+      "title": "Halteposen je Körperpose (von außen)",
+      "source_line": "Keine Phasen – Einzelposen aus den Messzeilen. Winkel zur Waagrechten, wo nicht anders genannt.",
+      "kind": "poses",
+      "tables": [
+        {
+          "columns": [
+            "Körperpose",
+            "Haltung",
+            "Winkel / Maß",
+            "Status",
+            "Messzeile"
+          ],
+          "rows": [
+            {
+              "Körperpose": "Stand im Nav-Modus (Titan)",
+              "Haltung": "Hände leer, Langwaffe schräg auf dem Rücken, oberes Ende rechts über der Schulter",
+              "Winkel / Maß": "54°, 0,65 KH",
+              "Status": "[M]",
+              "Messzeile": "a-h-ruecken"
+            },
+            {
+              "Körperpose": "Kampf, verstaute zweite Waffe (Warlock)",
+              "Haltung": "aktive Waffe in der Hand, schwere Waffe zugleich auf dem Rücken",
+              "Winkel / Maß": "59°, ≤ 0,91 KH",
+              "Status": "[M]",
+              "Messzeile": "a-h-ruecken-ct"
+            },
+            {
+              "Körperpose": "Rücken, PvE / PvP",
+              "Haltung": "Langwaffe auf dem Rücken",
+              "Winkel / Maß": "48° bzw. ≈ 58°",
+              "Status": "[M]",
+              "Messzeile": "a-h-ruecken-nc"
+            },
+            {
+              "Körperpose": "Feuern, Langwaffe",
+              "Haltung": "vorn an der rechten Schulter, Mündung zum Fadenkreuz, rechter Ellbogen seitlich abgespreizt; Mündungsfeuer auf Kopf-/Kinnhöhe",
+              "Winkel / Maß": "–",
+              "Status": "[O]/[M Lage]",
+              "Messzeile": "a-h-feuern"
+            },
+            {
+              "Körperpose": "Lauf mit Scout (Warlock)",
+              "Haltung": "vorn an der rechten Schulter, Mündung neben dem Kopf; schwere Waffe steil links am Rücken",
+              "Winkel / Maß": "≈ 32°; Rücken ≈ 77°",
+              "Status": "[M]",
+              "Messzeile": "a-m-lauf-scout"
+            },
+            {
+              "Körperpose": "Handkanone im Anschlag, Hocke (Jäger, Sicht eines zweiten Spielers)",
+              "Haltung": "Arme fast gestreckt, linke Hand stützt unter/um die rechte",
+              "Winkel / Maß": "≈ 11° nach unten (Kamera von oben)",
+              "Status": "[M Lage], 30/s",
+              "Messzeile": "a-h-hk-beidhaendig"
+            },
+            {
+              "Körperpose": "Menü-Pose (Jäger / Warlock)",
+              "Haltung": "Jäger: schräg aufrecht vor der rechten Schulter, linke Hand hängt; Warlock: gesenkt einhändig an der Hüfte, linke Hand erhoben",
+              "Winkel / Maß": "≈ 54° / −44 bis −48°",
+              "Status": "[M]",
+              "Messzeile": "a-h-menue"
+            },
+            {
+              "Körperpose": "Emote „Gun Flip“",
+              "Haltung": "einhändig von unten am Griff, Arm fast gestreckt, Hände 0,54 KH auseinander",
+              "Winkel / Maß": "≈ 25°",
+              "Status": "[M]",
+              "Messzeile": "a-h-emote"
+            },
+            {
+              "Körperpose": "Schwere Waffe auf der Schulter (Turm)",
+              "Haltung": "diagonal auf der linken Schulter",
+              "Winkel / Maß": "24° gegen die Senkrechte, ≈ 0,8–0,9 KH",
+              "Status": "[M]",
+              "Messzeile": "a-d2-schulter"
+            },
+            {
+              "Körperpose": "Glitch-Diagonale (Trageform, kein Anschlag)",
+              "Haltung": "Gehäuse auf der rechten Schulter, Lauf diagonal zur linken Hüfte bzw. nach vorn-unten",
+              "Winkel / Maß": "31–48°",
+              "Status": "[M Winkel]",
+              "Messzeile": "a-h-trage"
+            },
+            {
+              "Körperpose": "Kurzwaffe verstaut (Titan)",
+              "Haltung": "waagrecht quer über dem unteren Rücken",
+              "Winkel / Maß": "–",
+              "Status": "[O]",
+              "Messzeile": "v-d2-kreuz-verstaut"
+            },
+            {
+              "Körperpose": "Schwert, Stand / Hocke / Rutschen",
+              "Haltung": "senkrecht in der rechten Hand",
+              "Winkel / Maß": "< 1° Abweichung in der Hocke",
+              "Status": "[M Lage]",
+              "Messzeile": "v-d2-rb-schwert, r-rutschen-vorn"
+            },
+            {
+              "Körperpose": "Schwert, Titan (Lament)",
+              "Haltung": "schräg vor dem Körper, Griff rechts unten auf Bauchhöhe",
+              "Winkel / Maß": "≈ 58°",
+              "Status": "[M Winkel]",
+              "Messzeile": "r-schwert-titan"
+            },
+            {
+              "Körperpose": "Super-Waffe Arc Staff",
+              "Haltung": "beidhändig quer, links oben nach rechts unten",
+              "Winkel / Maß": "≈ 25°",
+              "Status": "[M Lage]",
+              "Messzeile": "r-arcstaff"
+            },
+            {
+              "Körperpose": "Rutschen mit Langwaffe",
+              "Haltung": "beidhändig vor der Brust",
+              "Winkel / Maß": "≈ −30 bis −40°",
+              "Status": "[O] 30/s",
+              "Messzeile": "v-d2-rutschen-waffe"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/aussenansicht.md#a-h-ruecken",
+        "docs/aussenansicht.md#a-h-ruecken-ct",
+        "docs/aussenansicht.md#a-h-ruecken-nc",
+        "docs/aussenansicht.md#a-h-feuern",
+        "docs/aussenansicht.md#a-m-lauf-scout",
+        "docs/aussenansicht.md#a-h-hk-beidhaendig",
+        "docs/aussenansicht.md#a-h-menue",
+        "docs/aussenansicht.md#a-h-emote",
+        "docs/aussenansicht.md#a-d2-schulter",
+        "docs/aussenansicht.md#a-h-trage",
+        "docs/repertoire.md#v-d2-kreuz-verstaut",
+        "docs/repertoire.md#v-d2-rb-schwert",
+        "docs/repertoire.md#r-rutschen-vorn",
+        "docs/repertoire.md#r-schwert-titan",
+        "docs/repertoire.md#r-arcstaff",
+        "docs/repertoire.md#v-d2-rutschen-waffe",
+        "docs/repertoire.md#v-d2-titan-hocke-waffe"
+      ],
+      "gaps": "Sprinthaltung und Hüfthaltung mit Feuerwaffe von außen; Haltung im Ducken mit sichtbarer Waffe (beim Titan verdeckt, Projektionen beim Kameraschwenk ≈ −22° / ≈ −54° sind kein Haltungswinkel, v-d2-titan-hocke-waffe); im Turm sind Waffen stets verstaut (LESSONS)."
+    },
+    {
+      "id": "an-dv-deckung",
+      "code": "V01",
+      "game": "The Division 2",
+      "title": "Einrasten in die Deckung und Höhen in der Deckung",
+      "source_line": "Quellen MV-TM (57–60/s in den Messfenstern, linkes Teilbild), MV-LG (Fenster 52–60/s) · Messzeilen r-dv-deckung, r-dv-einrasten, repertoire › 3.4 · Einrasten 22 Bilder (0,37 s) ±3 [M, vorläufig]; Hocke 0,64 KH",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Abbremsen → ruhige Hocke (Auto)",
+              "Bild": "0 → 22 (n 25748 → 25770)",
+              "Zeit": "0,00–0,37 s",
+              "Körper": "Abbremsen → ruhige Hocke; Figur ≈ 25 % H, Kamera dreht mit",
+              "Arme / Waffe": "–",
+              "Status": "[M, vorläufig]"
+            },
+            {
+              "Phase": "2a Hoch an der Barrikade",
+              "Bild": "n 5494",
+              "Zeit": "–",
+              "Körper": "aufrecht, Bezug 1,0 KH (59 pp)",
+              "Arme / Waffe": "schräg vor der Hüfte −45°, rechte Hand am Griff, linke am Handschutz",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2b Seitlich am Pfeiler",
+              "Bild": "n 6456 / 6500",
+              "Zeit": "–",
+              "Körper": "angelehnt 0,92 KH",
+              "Arme / Waffe": "senkrecht dicht am Körper ≈ −90°, beidhändig",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2c Niedrig (Hocke)",
+              "Bild": "n 5650",
+              "Zeit": "–",
+              "Körper": "0,64 KH (±0,05; Koordinator 0,63)",
+              "Arme / Waffe": "vor dem Oberschenkel ≈ −35° (Verlauf n 5630–5670 −25 bis −38°), beidhändig",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2d Niedrig, Bereitschaft (Präzisionsgewehr)",
+              "Bild": "MV-AB n 9120",
+              "Zeit": "–",
+              "Körper": "–",
+              "Arme / Waffe": "steil vor Brust und Gesicht ≈ +70°",
+              "Status": "o. M., ein Beispiel"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#r-dv-deckung",
+        "docs/repertoire.md#r-dv-einrasten",
+        "docs/repertoire.md#34-waffenhaltung-je-körperpose",
+        "docs/repertoire.md#r-dv-nachladen-deckung"
+      ],
+      "gaps": "Einrasten in hohe Deckung, Hervorkommen zum Zielen, Blindfeuer; freies Ducken gibt es in keiner der neun Quellen (als Spielregel unbelegt)."
+    },
+    {
+      "id": "an-dv-c2c",
+      "code": "V02",
+      "game": "The Division 2",
+      "title": "Deckung zu Deckung (geduckter Lauf)",
+      "source_line": "Quelle MV-TM (57–60/s in den Messfenstern) · Messzeilen r-dv-c2c, r-dv-geduckt, r-dv-deckung · Gesamt 78 Bilder (1,30 s) ±2",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Hohe Deckung verlassen",
+              "Bild": "0 (n 5548)",
+              "Zeit": "0,00 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Geduckter Lauf",
+              "Bild": "0 → 78",
+              "Zeit": "–",
+              "Körper": "Rumpf ≈ 45° vorgeneigt, Kopf vor den Hüften, Knie tief (Lage MV-TM n 6404, seitlich)",
+              "Arme / Waffe": "Gewehr tief zweihändig ≈ −50°",
+              "Status": "[M Lage]"
+            },
+            {
+              "Phase": "3 Ruhige Hocke in niedriger Deckung",
+              "Bild": "78 (n 5626)",
+              "Zeit": "1,30 s",
+              "Körper": "Hocke (0,64 KH, V01)",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#r-dv-c2c",
+        "docs/repertoire.md#r-dv-geduckt",
+        "docs/repertoire.md#r-dv-deckung",
+        "docs/repertoire.md#v-dv-93r-wechsel"
+      ],
+      "gaps": "Strecke (Lauf von der Kamera weg), Takt des geduckten Laufs, Haltung von vorn."
+    },
+    {
+      "id": "an-dv-rolle",
+      "code": "V03",
+      "game": "The Division 2",
+      "title": "Ausweichrolle (aus der Deckung, aus dem Lauf)",
+      "source_line": "Quellen MV-AB (59/s im Fenster), V-DS (50–59/s) · Messzeilen r-dv-rolle, a-g-rolle · bis Boden 18–28 Bilder, bis Hocke 28–48 Bilder, je nach Start",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "aus der Deckung (Bild)",
+            "aus dem Lauf (Bild)",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Absprung",
+              "aus der Deckung (Bild)": "0 (n 3117)",
+              "aus dem Lauf (Bild)": "0 (n 3335)",
+              "Körper": "waagrechter Hechtsprung",
+              "Arme / Waffe": "Waffe bleibt am Rucksack",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Boden",
+              "aus der Deckung (Bild)": "28 (n 3145), Hände/Schulter am Boden",
+              "aus dem Lauf (Bild)": "18 (n 3353)",
+              "Körper": "Überschlag",
+              "Arme / Waffe": "Hände stützen",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "3 Hocke",
+              "aus der Deckung (Bild)": "48 (n 3165), 0,80 s",
+              "aus dem Lauf (Bild)": "28 (n 3363), 0,47 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "4 Aufrecht",
+              "aus der Deckung (Bild)": "54",
+              "aus dem Lauf (Bild)": "–",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#r-dv-rolle",
+        "docs/aussenansicht.md#a-g-rolle"
+      ],
+      "gaps": "Strecke in KH (kein Weltmaßstab), Richtung zur Kamera."
+    },
+    {
+      "id": "an-dv-hindernis",
+      "code": "V04",
+      "game": "The Division 2",
+      "title": "Über Hindernisse: Mauersprung, Geländer, Vault, Hochziehen",
+      "source_line": "Quellen MV-AB (59–60/s in 87–99 und 106–113 s; 30/s für Hochziehen), MV-SH · Messzeilen r-dv-mauer, r-dv-gelaender, r-dv-hochziehen · Mauer: Landung ≈ 66 Bilder ab der Krone, danach Hocke +18 oder Abrollen +48",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild (n)",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Hände auf der Mauer",
+              "Bild (n)": "n 6487–6490",
+              "Zeit": "–",
+              "Körper": "–",
+              "Arme / Waffe": "Hände auf der Mauer",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Oben",
+              "Bild (n)": "n 6499–6505",
+              "Zeit": "–",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "3 Luft",
+              "Bild (n)": "bis n ≈ 6556",
+              "Zeit": "–",
+              "Körper": "laufende Beine",
+              "Arme / Waffe": "Arme seitlich ausgestreckt",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "4 Landung",
+              "Bild (n)": "n ≈ 6556 (≈ 66 Bilder ab Krone)",
+              "Zeit": "–",
+              "Körper": "links: Hocke; rechts: Abrollen",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "5 Aufrecht",
+              "Bild (n)": "links Landung + 18, rechts Landung + 48",
+              "Zeit": "–",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#r-dv-mauer",
+        "docs/repertoire.md#r-dv-gelaender",
+        "docs/repertoire.md#r-dv-hochziehen"
+      ],
+      "gaps": "Die Lesart „weiche gegen harte Landung“ beim Mauersprung ist ohne Sprechertext nicht gesichert; Höhe der Mauer; Vault-Dauer."
+    },
+    {
+      "id": "an-dv-seil",
+      "code": "V05",
+      "game": "The Division 2",
+      "title": "Seil klettern",
+      "source_line": "Quelle V-HC (60/s ab 7,9 s, PvP) · Messzeile v-dv-seil · Gesamt 240 Bilder (4,0 s), Marker ±6",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Abheben",
+              "Bild": "0 (n ≈ 604)",
+              "Zeit": "0,00 s",
+              "Körper": "Arme hoch",
+              "Arme / Waffe": "beide Langwaffen bleiben am Rucksack",
+              "Status": "[M] Dauer, [O] Form"
+            },
+            {
+              "Phase": "2 Klettern",
+              "Bild": "0 → ≈ 160–168",
+              "Zeit": "–",
+              "Körper": "Beine angezogen; Fußhübe 16–32 Bilder ohne festen Takt (vorläufig)",
+              "Arme / Waffe": "Hände über dem Kopf",
+              "Status": "[O]"
+            },
+            {
+              "Phase": "3 Hand an der Kante",
+              "Bild": "≈ 160–168 (n ≈ 764–772)",
+              "Zeit": "≈ 2,7 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M] Dauer"
+            },
+            {
+              "Phase": "4 Hochziehen",
+              "Bild": "208 → 236 (n 812–840)",
+              "Zeit": "–",
+              "Körper": "über die Kante",
+              "Arme / Waffe": "–",
+              "Status": "[O]"
+            },
+            {
+              "Phase": "5 Auf dem Dach",
+              "Bild": "240 (n ≈ 844)",
+              "Zeit": "4,0 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M] Dauer"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#v-dv-seil"
+      ],
+      "gaps": "Höhe des Seils, Takt der Hände."
+    },
+    {
+      "id": "an-dv-lauf-wende",
+      "code": "V06",
+      "game": "The Division 2",
+      "title": "Lauf, Sprint und Wende mit Anschlag",
+      "source_line": "Quellen V-DZ (Twitch-Clip, 60/s), MV-AB (59–60/s abschnittsweise) · Messzeilen a-dv-wende, a-dv-sprint, a-dv-aim, r-dv-takt · Wende bis Laufschritt 12 Bilder (0,20 s) ±1",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Sprint nach links",
+              "Bild": "0 (f926)",
+              "Zeit": "0,00 s",
+              "Körper": "Oberkörper vorgeneigt",
+              "Arme / Waffe": "Gewehr tief vor dem Bauch, Mündung 30–45° unter der Waagrechten",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Frontal",
+              "Bild": "3 (f929)",
+              "Zeit": "0,05 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "3 Silhouette steht",
+              "Bild": "4 → 7 (f930–f933)",
+              "Zeit": "0,07–0,12 s",
+              "Körper": "steht 4 Bilder",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "4 Anschlag",
+              "Bild": "9 (f935)",
+              "Zeit": "0,15 s",
+              "Körper": "–",
+              "Arme / Waffe": "Waffe waagrecht nach rechts angelegt",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "5 Laufschritt nach rechts",
+              "Bild": "12 (f938)",
+              "Zeit": "0,20 s",
+              "Körper": "Beine im Laufschritt",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/aussenansicht.md#a-dv-wende",
+        "docs/aussenansicht.md#a-dv-sprint",
+        "docs/aussenansicht.md#a-dv-aim",
+        "docs/repertoire.md#r-dv-takt"
+      ],
+      "gaps": "Sprint gegen Lauf nicht trennbar (keine Eingabeanzeige), Sprinttakt, Schrittlänge."
+    },
+    {
+      "id": "an-dv-nachladen-magazin",
+      "code": "V07",
+      "game": "The Division 2",
+      "title": "Nachladen Magazinwaffen (MP, Sturmgewehr, Gewehr, Magazin-LMG, Magazin-Schrot, SR-1)",
+      "source_line": "Quelle OrcCorp-Showcases V-OC1–3 (60/s, Schießstand, Basiswaffen, Talente unbekannt) · Messzeilen in repertoire › 3.3 · Start = Kamera und Figur verlassen den Anschlag (±2), Ende = HUD springt (±1); das Ende der Körperanimation ist in keinem Fall sichtbar",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Start",
+              "Bild": "0 (n 881)",
+              "Zeit": "0,00 s",
+              "Körper": "Figur verlässt den Anschlag",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Steile Haltung",
+              "Bild": "–",
+              "Zeit": "–",
+              "Körper": "Figur geht dabei weg",
+              "Arme / Waffe": "Waffe steil vor der rechten Schulter, Mündung oben",
+              "Status": "[M Lage]"
+            },
+            {
+              "Phase": "3 HUD",
+              "Bild": "90 (n 971, Reserve 714 → 678)",
+              "Zeit": "1,50 s",
+              "Körper": "Nachladen läuft beim Weggehen weiter",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            }
+          ]
+        },
+        {
+          "columns": [
+            "Waffe",
+            "bis HUD",
+            "Haltung",
+            "Messzeile"
+          ],
+          "rows": [
+            {
+              "Waffe": "MP Converted SMG-9",
+              "bis HUD": "72 Bilder (1,20 s)",
+              "Haltung": "aufrecht vor der rechten Schulter, linke Hand am Magazin",
+              "Messzeile": "r-dv-smg9"
+            },
+            {
+              "Waffe": "MP MP5-N",
+              "bis HUD": "83 Bilder (1,38 s)",
+              "Haltung": "schräg ≈ 60°, dann aufrecht neben dem Kopf",
+              "Messzeile": "r-dv-mp5"
+            },
+            {
+              "Waffe": "Sturmgewehr FAMAS 2010",
+              "bis HUD": "90 Bilder (1,50 s)",
+              "Haltung": "steil vor der rechten Schulter",
+              "Messzeile": "r-dv-famas"
+            },
+            {
+              "Waffe": "Gewehr SOCOM M1A",
+              "bis HUD": "113 Bilder (1,88 s)",
+              "Haltung": "fast senkrecht ≈ 80°, linke Hand unten am Schacht",
+              "Messzeile": "r-dv-socom"
+            },
+            {
+              "Waffe": "LMG Classic RPK-74",
+              "bis HUD": "117 Bilder (1,95 s); zurück in den Anschlag +137",
+              "Haltung": "senkrecht ≈ 85° rechts neben dem Kopf (n 1997), linke Hand am Schacht",
+              "Messzeile": "r-dv-rpk"
+            },
+            {
+              "Waffe": "Magazin-Schrot ACS-12",
+              "bis HUD": "93 Bilder (1,55 s)",
+              "Haltung": "steil ≈ 75° rechts neben dem Kopf, Hände verdeckt; Start ohne Pause nach dem letzten Schuss",
+              "Messzeile": "r-dv-acs"
+            },
+            {
+              "Waffe": "Magazin-Schrot Tactical SASG-12 K",
+              "bis HUD": "113–122 Bilder (1,9–2,0 s), bereit 147",
+              "Haltung": "Lauf fast senkrecht ≈ 85° vor der rechten Schulter",
+              "Messzeile": "r-dv-sasg"
+            },
+            {
+              "Waffe": "Magazin-Schrot Black Market SASG-12 S",
+              "bis HUD": "128 Bilder (2,13 s), bereit 153",
+              "Haltung": "≈ 85°",
+              "Messzeile": "r-dv-sasg-s"
+            },
+            {
+              "Waffe": "Präzisionsgewehr SR-1",
+              "bis HUD": "136 Bilder (2,27 s)",
+              "Haltung": "fast senkrecht ≈ 84° vor der rechten Schulter",
+              "Messzeile": "r-dv-sr1"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#33-the-division-2--nachladen-je-waffenklasse-dritte-person",
+        "docs/repertoire.md#r-dv-famas",
+        "docs/repertoire.md#r-dv-smg9",
+        "docs/repertoire.md#r-dv-mp5",
+        "docs/repertoire.md#r-dv-socom",
+        "docs/repertoire.md#r-dv-rpk",
+        "docs/repertoire.md#r-dv-acs",
+        "docs/repertoire.md#r-dv-sasg",
+        "docs/repertoire.md#r-dv-sasg-s",
+        "docs/repertoire.md#r-dv-sr1",
+        "docs/repertoire.md#35-muster-beobachtung"
+      ],
+      "gaps": "Ende der Körperanimation (die Figur dreht ab, geht weg oder legt wieder an); Nachladen in hoher Deckung, im Laufen, Sprint, Vault, Rolle; links/rechts. Sturmgewehr AK-M und MP P90 ohne Abschluss (repertoire › 3.3)."
+    },
+    {
+      "id": "an-dv-nachladen-gurt",
+      "code": "V08",
+      "game": "The Division 2",
+      "title": "Nachladen Gurt-MG (Classic M60)",
+      "source_line": "Quelle V-OC2 (60/s, Schießstand) · Messzeile r-dv-m60 · bis HUD 186 Bilder (3,10 s)",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Start",
+              "Bild": "0 (n 1749)",
+              "Zeit": "0,00 s",
+              "Körper": "Figur dreht seitlich",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Haltung",
+              "Bild": "–",
+              "Zeit": "–",
+              "Körper": "–",
+              "Arme / Waffe": "Waffe waagrecht in Hüfthöhe, beide Hände oben am Gehäuse",
+              "Status": "[M Lage]"
+            },
+            {
+              "Phase": "3 HUD",
+              "Bild": "186 (n 1935)",
+              "Zeit": "3,10 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#r-dv-m60",
+        "docs/repertoire.md#41-quellen-der-bewertung"
+      ],
+      "gaps": "Teilschritte (Deckel, Gurt) von außen; Ende der Körperanimation."
+    },
+    {
+      "id": "an-dv-nachladen-einzel",
+      "code": "V09",
+      "game": "The Division 2",
+      "title": "Nachladen Einzelpatronen und Repetieren (Pumpflinte, Röhrenflinte, Repetierer)",
+      "source_line": "Quellen V-OC2, V-OC3 (55–60/s in den Messfenstern) · Messzeilen r-dv-m870, r-dv-super90, r-dv-m700, r-dv-bolt · ≈ 28–43 Bilder je Patrone, Repetieren 66–67 Bilder außerhalb des Fernrohrs",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Schuss",
+              "Bild": "0",
+              "Zeit": "0,00 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Fernrohr verlassen",
+              "Bild": "11",
+              "Zeit": "0,18 s",
+              "Körper": "–",
+              "Arme / Waffe": "Waffe bleibt an der Schulter, Hand am Kammerstängel",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "3 Rückkehr ins Fernrohr beginnt",
+              "Bild": "77–78 (Verlassen + 66–67)",
+              "Zeit": "1,28–1,30 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            }
+          ]
+        },
+        {
+          "columns": [
+            "Waffe",
+            "je Patrone",
+            "Haltung",
+            "Messzeile"
+          ],
+          "rows": [
+            {
+              "Waffe": "Pumpflinte M870",
+              "je Patrone": "28 / 36 / 29–30 Bilder (≈ 0,5 s)",
+              "Haltung": "steil vor der rechten Schulter, projiziert ≈ 45° (Blick von links hinten), linke Hand lädt von unten",
+              "Messzeile": "r-dv-m870"
+            },
+            {
+              "Waffe": "Röhrenflinte Super 90",
+              "je Patrone": "29 / 29 / 29 / 28 Bilder (0,48 s) im 57/s-Fenster; 7 Patronen ab Start 180",
+              "Haltung": "tief vor der Hüfte ≈ +20 bis +30°, rechte Hand am Griff",
+              "Messzeile": "r-dv-super90"
+            },
+            {
+              "Waffe": "Repetierer Model 700",
+              "je Patrone": "43 / 43 / 37 Bilder (0,62–0,72 s)",
+              "Haltung": "steil ≈ 70°",
+              "Messzeile": "r-dv-m700"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#r-dv-m870",
+        "docs/repertoire.md#r-dv-super90",
+        "docs/repertoire.md#r-dv-m700",
+        "docs/repertoire.md#r-dv-bolt"
+      ],
+      "gaps": "Abschluss (Pumpen/Kammer schließen) nach der letzten Patrone; Halbautomat von außen (die SVD wird im Showcase nicht nachgeladen)."
+    },
+    {
+      "id": "an-dv-nachladen-seitenwaffe",
+      "code": "V10",
+      "game": "The Division 2",
+      "title": "Nachladen Pistole und Revolver",
+      "source_line": "Quellen V-DF (59–60/s, 93R), V-DS2 (≈ 60/s, Diceros, DCH), V-EK (≈ 60/s, Regulus, DCH, Normaltempo über die TTK-Uhr) · Messzeilen v-dv-93r-leer, v-dv-93r-teil, v-dv-93r-deckung, v-dv-diceros-leer, v-dv-regulus-leer, v-dv-sb-pose · 93R leer 94 Bilder (1,57 s) vom letzten Schuss bis Füllung",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Letzter Schuss",
+              "Bild": "0 (n 2872, 01 → 00)",
+              "Zeit": "0,00 s",
+              "Körper": "Hocke hinter Deckung",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Start (Ziffern gedimmt)",
+              "Bild": "+ 7 bis + 10 (dieser Fall n 2880 = Bild 8)",
+              "Zeit": "≈ 0,13 s",
+              "Körper": "–",
+              "Arme / Waffe": "Pistole waagrecht vor der Brust ≈ +4° bzw. tief am rechten Oberschenkel ≈ −10°, eine Hand unten am Griff",
+              "Status": "[M] / [M Lage]"
+            },
+            {
+              "Phase": "3 Füllung",
+              "Bild": "94 (n 2966, 00 → 31)",
+              "Zeit": "1,57 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#v-dv-93r-leer",
+        "docs/repertoire.md#v-dv-93r-teil",
+        "docs/repertoire.md#v-dv-93r-deckung",
+        "docs/repertoire.md#v-dv-diceros-leer",
+        "docs/repertoire.md#v-dv-regulus-leer",
+        "docs/repertoire.md#v-dv-sb-pose",
+        "docs/repertoire.md#v-dv-93r-kampf",
+        "docs/repertoire.md#v-dv-93r-wechsel",
+        "docs/repertoire.md#r-dv-regulus",
+        "docs/repertoire.md#v-dv-sb-seiten"
+      ],
+      "gaps": "welche Hand die 93R in der Deckung hält (von hinten nicht sicher); Wirkung des Holster-Talents (DCH); Streuung beim Regulus."
+    },
+    {
+      "id": "an-dv-ziehen",
+      "code": "V11",
+      "game": "The Division 2",
+      "title": "Ziehen und Wegstecken der Seitenwaffe",
+      "source_line": "Quelle V-DS6 (60/s, 0 Doppelbilder, Holster nicht genannt, Build unbekannt) · Messzeilen v-dv-zieh-rev, v-dv-weg-rev, a-r-dv-wechsel, r-dv-ziehen, v-dv-weg-abbruch, v-dv-zieh-lauf · Ziehen 19 Bilder (0,32 s), Wegstecken 22–24 Bilder (≈ 0,38 s)",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Start",
+              "Bild": "0 (n 193 ±1)",
+              "Zeit": "0,00 s",
+              "Körper": "–",
+              "Arme / Waffe": "Unterarm senkt sich",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Hand an der Hüfte",
+              "Bild": "3 → 10 (n 196–203)",
+              "Zeit": "0,05–0,17 s",
+              "Körper": "–",
+              "Arme / Waffe": "Hand an der rechten Hüfte",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "3 Nach vorn",
+              "Bild": "11 → 14 (n 204–207, JSON-Eintrag „Ziehen Langwaffe → Revolver“)",
+              "Zeit": "0,18–0,23 s",
+              "Körper": "–",
+              "Arme / Waffe": "Hand kommt tief vor dem Bauch nach vorn",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "4 Anschlag",
+              "Bild": "19 (n 212)",
+              "Zeit": "0,32 s",
+              "Körper": "–",
+              "Arme / Waffe": "Arm wieder im Anschlag",
+              "Status": "[M]"
+            }
+          ]
+        },
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Start",
+              "Bild": "0 (n 318 ±2)",
+              "Zeit": "0,00 s",
+              "Körper": "Gehen",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Hand leer",
+              "Bild": "4 (n 322)",
+              "Zeit": "0,07 s",
+              "Körper": "–",
+              "Arme / Waffe": "Revolver im Holster",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "3 Langwaffe vom Rücken",
+              "Bild": "12 → 14 (n 330–332)",
+              "Zeit": "0,20–0,23 s",
+              "Körper": "–",
+              "Arme / Waffe": "Langwaffe kippt vom Rücken",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "4 Anschlag",
+              "Bild": "22 → 24 (n 340–342)",
+              "Zeit": "0,37–0,40 s",
+              "Körper": "–",
+              "Arme / Waffe": "Langwaffe im Anschlag",
+              "Status": "[M]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#v-dv-zieh-rev",
+        "docs/repertoire.md#v-dv-weg-rev",
+        "docs/aussenansicht.md#a-r-dv-wechsel",
+        "docs/repertoire.md#r-dv-ziehen",
+        "docs/repertoire.md#v-dv-weg-abbruch",
+        "docs/repertoire.md#v-dv-zieh-lauf"
+      ],
+      "gaps": "Weg der Langwaffe beim Ziehen (vor dem Körper verdeckt), Wirkung des Holster-Talents, Ziehen der Langwaffe aus dem Stand ohne Seitenwaffe."
+    },
+    {
+      "id": "an-dv-halteposen",
+      "code": "V12",
+      "game": "The Division 2",
+      "title": "Halteposen je Körperpose",
+      "source_line": "Keine Phasen – Einzelposen. Sturmgewehr/Gewehr, wo nicht anders genannt; Winkel zur Waagrechten, − = Mündung unten; „o. M.“ = in der Quelle ohne Statusmarke. Quelle der Zeilen: repertoire › 3.4, dazu die genannten Anker.",
+      "kind": "poses",
+      "tables": [
+        {
+          "columns": [
+            "Körperpose",
+            "Haltung",
+            "Winkel",
+            "Status",
+            "Messzeile"
+          ],
+          "rows": [
+            {
+              "Körperpose": "Menü / Inventar",
+              "Haltung": "diagonal vor der Brust, beidhändig",
+              "Winkel": "≈ −20°",
+              "Status": "[M] (Katalog 2.1)",
+              "Messzeile": "3.4 (V-OC1 n 60, 1100)"
+            },
+            {
+              "Körperpose": "Gehen (Tragen)",
+              "Haltung": "tief, Schaft an der Hüfte bzw. Brust",
+              "Winkel": "−22 bis −45°",
+              "Status": "[M Lage] (Katalog 2.1)",
+              "Messzeile": "3.4"
+            },
+            {
+              "Körperpose": "Tragen frontal",
+              "Haltung": "tief vor dem Körper, Schaft an der rechten Schulter, Mündung schräg unten-vorn, projiziert 0,58 KH",
+              "Winkel": "–",
+              "Status": "[M]",
+              "Messzeile": "a-dv-trage"
+            },
+            {
+              "Körperpose": "Sprint",
+              "Haltung": "tief vor dem Bauch, beidhändig",
+              "Winkel": "−30 bis −45°",
+              "Status": "[M]",
+              "Messzeile": "a-dv-sprint"
+            },
+            {
+              "Körperpose": "Geduckter Lauf",
+              "Haltung": "tief zweihändig",
+              "Winkel": "≈ −50°",
+              "Status": "[M Lage]",
+              "Messzeile": "r-dv-geduckt"
+            },
+            {
+              "Körperpose": "Deckung hoch / seitlich / niedrig",
+              "Haltung": "schräg vor der Hüfte / senkrecht dicht am Körper / vor dem Oberschenkel",
+              "Winkel": "−45° / ≈ −90° / ≈ −35°",
+              "Status": "[M]",
+              "Messzeile": "V01"
+            },
+            {
+              "Körperpose": "Deckung niedrig, Bereitschaft (Präzisionsgewehr)",
+              "Haltung": "steil vor Brust und Gesicht",
+              "Winkel": "≈ +70°",
+              "Status": "o. M., ein Beispiel",
+              "Messzeile": "V01"
+            },
+            {
+              "Körperpose": "Vault",
+              "Haltung": "senkrecht in der rechten Hand",
+              "Winkel": "+90°",
+              "Status": "[O]",
+              "Messzeile": "r-dv-hochziehen"
+            },
+            {
+              "Körperpose": "Zielen im Laufen",
+              "Haltung": "angelegt",
+              "Winkel": "−15 bis −20°",
+              "Status": "[M]",
+              "Messzeile": "a-dv-aim"
+            },
+            {
+              "Körperpose": "Rolle, Sprung, Fall, Hochziehen, Seil",
+              "Haltung": "keine Waffe in der Hand, Waffen am Rucksack",
+              "Winkel": "–",
+              "Status": "[M]/[O]",
+              "Messzeile": "V03, V05"
+            },
+            {
+              "Körperpose": "Holster am Rucksack",
+              "Haltung": "zwei Langwaffen senkrecht bis steil, Mündung oben, links und rechts der Rucksackmitte",
+              "Winkel": "60–80°",
+              "Status": "[M Lage]",
+              "Messzeile": "a-dv-holster"
+            },
+            {
+              "Körperpose": "Gehen mit gezogenem Revolver",
+              "Haltung": "hängend an der rechten Hüfte",
+              "Winkel": "≈ −90°",
+              "Status": "[O]",
+              "Messzeile": "3.4 (V-TB n 1200)"
+            },
+            {
+              "Körperpose": "Pistole mit Ballistikschild",
+              "Haltung": "gestreckter rechter Arm auf Augenhöhe, einhändig",
+              "Winkel": "≈ 0°",
+              "Status": "[O]",
+              "Messzeile": "3.4 (V-TB n 1440)"
+            },
+            {
+              "Körperpose": "Pistole im Menü",
+              "Haltung": "senkrecht hängend rechts",
+              "Winkel": "−90°",
+              "Status": "o. M.",
+              "Messzeile": "3.4 (MV-NB n 30960)"
+            },
+            {
+              "Körperpose": "Emote",
+              "Haltung": "Waffen am Rucksack, Hände frei",
+              "Winkel": "–",
+              "Status": "[O]",
+              "Messzeile": "3.4 (MV-SB)"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#34-waffenhaltung-je-körperpose",
+        "docs/aussenansicht.md#a-dv-trage",
+        "docs/aussenansicht.md#a-dv-sprint",
+        "docs/repertoire.md#r-dv-geduckt",
+        "docs/repertoire.md#r-dv-hochziehen",
+        "docs/aussenansicht.md#a-dv-aim",
+        "docs/aussenansicht.md#a-dv-holster"
+      ],
+      "gaps": "Je Klasse fehlen die meisten Posen (LMG, Schrot, MP, Pistole in Lauf oder Vault) – die Schießstand-Showcases zeigen nur den Stand."
+    }
+  ],
+  "not_describable": [
+    {
+      "game": "Destiny 2",
+      "animation": "Jäger-Ausweichen",
+      "reason": "nur Ego bekannt, von außen nicht gefunden"
+    },
+    {
+      "game": "Destiny 2",
+      "animation": "Doppel- und Dreifachsprung (Jäger), Warlock-Sprung ohne Gleiten",
+      "reason": "nur Destiny 1 als Form (v-d2-d1-doppelsprung)"
+    },
+    {
+      "game": "Destiny 2",
+      "animation": "Hochziehen an Kanten (Mantle)",
+      "reason": "im Spiel vorhanden, von außen nicht gefunden"
+    },
+    {
+      "game": "Destiny 2",
+      "animation": "Sprint und Sprinthaltung von außen",
+      "reason": "vom Lauf nicht trennbar, Waffe beim Laufen meist nicht zu sehen"
+    },
+    {
+      "game": "Destiny 2",
+      "animation": "Nahkampf ohne Schwert (Schlag, Fähigkeitsnahkampf)",
+      "reason": "keine Messzeile"
+    },
+    {
+      "game": "Destiny 2",
+      "animation": "Nachladen Schrot, Scharfschütze, Fusion, MG von außen",
+      "reason": "nicht gefunden"
+    },
+    {
+      "game": "Destiny 2",
+      "animation": "Ziehen und Wegstecken am Körper von außen",
+      "reason": "verdeckt oder dunkel"
+    },
+    {
+      "game": "Destiny 2",
+      "animation": "Finisher, Emotes, Angeln",
+      "reason": "nur Form bei 24–34/s (repertoire › 2.2)"
+    },
+    {
+      "game": "The Division 2",
+      "animation": "freies Ducken, freier Sprung, Rutschen",
+      "reason": "gibt es in keiner der Quellen als freie Bewegung"
+    },
+    {
+      "game": "The Division 2",
+      "animation": "Leiter, Abseilen, Kriechen, Wiederbeleben",
+      "reason": "nur 30/s-Clips"
+    },
+    {
+      "game": "The Division 2",
+      "animation": "Granate/Fähigkeit, Blindfeuer, Hervorkommen zum Zielen",
+      "reason": "nicht bildgenau gefunden"
+    },
+    {
+      "game": "The Division 2",
+      "animation": "Schulterwechsel",
+      "reason": "≤ 35/s, Kamera springt, Figur dreht nicht"
+    },
+    {
+      "game": "The Division 2",
+      "animation": "Nachladen in hoher Deckung, im Laufen, Sprint, Vault oder Rolle",
+      "reason": "nicht gefunden (Schießstand)"
+    },
+    {
+      "game": "The Division 2",
+      "animation": "Nachladen Halbautomat Präzision",
+      "reason": "SVD wird im Showcase nicht nachgeladen"
+    }
+  ]
+}

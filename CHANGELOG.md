@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.45.0 „Cadence“ – Animationsbeschreibungen aus vorhandenen Messwerten (Destiny 2, The Division 2)
+
+- **Neu:** [animationen.md](docs/animationen.md) – 32 Beschreibungen im Animator-Steckbrief (Destiny 20, Division 12): Phasen mit Bild ab Bild 0, Zeit, Körper,
+  Arme/Waffe und Status je Phase, Schlüsselposen, gezählte Abstände, Varianten und Lücken; jede Zahl mit Anker auf ihre Messzeile, keine neue Messung.
+  Dazu eine Liste „nicht beschreibbar“ (14 Zeilen, z. B. Jäger-Ausweichen, Division-Leiter).
+- **Daten:** `data/animationen.json` (schema_version 1, Index mit Tabellen, Ankern und Lücken), Test `tests/test_animationen_data.py` (Anker vorhanden, Doc und Index ohne Abweichung).
+- **Anker:** 47 Messzeilen in `repertoire.md` und `aussenansicht.md` ohne benannten Anker haben einen bekommen (Inhalt unverändert).
+- Bericht: [versions/0.md › 0.45.0](docs/versions/0.md#0450-cadence--2026-11-29).
+
 ## 0.44.0 „Vantage“ – neue Quellen für die offenen Posen- und Nachladepunkte (Destiny 2, The Division 2)
 
 - **Neu:** [repertoire.md › 7](docs/repertoire.md#7-ref-044-vantage--neue-quellen-für-die-offenen-punkte) – Destiny 2 von außen am HUD: Raketenwerfer 169 Bilder
