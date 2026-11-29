@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "version": "0.47.0",
-  "name": "Prowl",
+  "version": "0.48.0",
+  "name": "Fieldwork",
   "date": "2026-11-29",
   "doc": "docs/animationen.md",
   "consumer": [
@@ -9,7 +9,7 @@
     "Critic",
     "Toolgen"
   ],
-  "note": "Aus vorhandenen Messzeilen REF 0.25–0.46 zusammengesetzt, keine neue Messung. Bild 0 = erstes Bild der Bewegung; Bildnummern der Quelle in Klammern. Startwerte entscheidet das abnehmende Repo.",
+  "note": "Aus vorhandenen Messzeilen REF 0.25–0.48 zusammengesetzt, keine neue Messung. Bild 0 = erstes Bild der Bewegung; Bildnummern der Quelle in Klammern. Startwerte entscheidet das abnehmende Repo.",
   "status": {
     "M": "in der Messzeile am Einzelbild bei echter Rate ≥ 55/s gemessen",
     "O": "beobachtet, ohne belastbare Zahl (auch jede Zeit aus 30/s)",
@@ -1802,15 +1802,16 @@
       "refs": [
         "docs/repertoire.md#r-dv-mauer",
         "docs/repertoire.md#r-dv-gelaender",
-        "docs/repertoire.md#r-dv-hochziehen"
+        "docs/repertoire.md#r-dv-hochziehen",
+        "docs/repertoire.md#v-dv-fw3-vault"
       ],
-      "gaps": "Die Lesart „weiche gegen harte Landung“ beim Mauersprung ist ohne Sprechertext nicht gesichert; Höhe der Mauer; Vault-Dauer."
+      "gaps": "Die Lesart „weiche gegen harte Landung“ beim Mauersprung ist ohne Sprechertext nicht gesichert; Höhe der Mauer; Vault-Dauer nur [O] (Kamera dreht mit); ob die Waffe beim Vault in der Hand bleibt, unterscheidet sich zwischen den Beispielen."
     },
     {
       "id": "an-dv-seil",
       "code": "V05",
       "game": "The Division 2",
-      "title": "Seil klettern",
+      "title": "Seil und Leiter klettern",
       "source_line": "Quelle V-HC (60/s ab 7,9 s, PvP) · Messzeile v-dv-seil · Gesamt 240 Bilder (4,0 s), Marker ±6",
       "kind": "sequence",
       "tables": [
@@ -1865,12 +1866,73 @@
               "Status": "[M] Dauer"
             }
           ]
+        },
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Arm hoch",
+              "Bild": "0 (n 11246 ±2)",
+              "Zeit": "0,00 s",
+              "Körper": "–",
+              "Arme / Waffe": "rechter Arm hoch",
+              "Status": "[M] Dauer"
+            },
+            {
+              "Phase": "2 Hand an der Leiter",
+              "Bild": "6 (n ≈ 11252)",
+              "Zeit": "0,10 s",
+              "Körper": "Knie hoch bei 10 (n 11256)",
+              "Arme / Waffe": "keine Waffe in der Hand, Langwaffen am Rucksack",
+              "Status": "[M] Marker, [O] Form"
+            },
+            {
+              "Phase": "3 Klettern",
+              "Bild": "6 → 138",
+              "Zeit": "–",
+              "Körper": "–",
+              "Arme / Waffe": "Hände an Holmen und Sprossen",
+              "Status": "[O]"
+            },
+            {
+              "Phase": "4 Haltebügel",
+              "Bild": "138 → 144 (n 11384–11390)",
+              "Zeit": "2,30–2,40 s",
+              "Körper": "–",
+              "Arme / Waffe": "beide Hände an den Haltebügeln",
+              "Status": "[O]"
+            },
+            {
+              "Phase": "5 Über die Kante",
+              "Bild": "147 → 153 (n 11393–11399)",
+              "Zeit": "–",
+              "Körper": "Körper über die Kante",
+              "Arme / Waffe": "–",
+              "Status": "[O]"
+            },
+            {
+              "Phase": "6 Aufrecht auf dem Dach",
+              "Bild": "156 (n 11402 ±3)",
+              "Zeit": "2,60 s",
+              "Körper": "Gehen ab 159",
+              "Arme / Waffe": "–",
+              "Status": "[M] Dauer"
+            }
+          ]
         }
       ],
       "refs": [
-        "docs/repertoire.md#v-dv-seil"
+        "docs/repertoire.md#v-dv-seil",
+        "docs/repertoire.md#v-dv-fw2-leiter"
       ],
-      "gaps": "Höhe des Seils, Takt der Hände."
+      "gaps": "Höhe des Seils und der Leiter (kein Maßstab), Takt der Hände, Leiter hinab."
     },
     {
       "id": "an-dv-lauf-wende",
@@ -1946,7 +2008,7 @@
       "code": "V07",
       "game": "The Division 2",
       "title": "Nachladen Magazinwaffen (MP, Sturmgewehr, Gewehr, Magazin-LMG, Magazin-Schrot, SR-1)",
-      "source_line": "Quelle OrcCorp-Showcases V-OC1–3 (60/s, Schießstand, Basiswaffen, Talente unbekannt) · Messzeilen in repertoire › 3.3 · Start = Kamera und Figur verlassen den Anschlag (±2), Ende = HUD springt (±1); das Ende der Körperanimation ist in keinem Fall sichtbar",
+      "source_line": "Quelle OrcCorp-Showcases V-OC1–3 (60/s, Schießstand, Basiswaffen, Talente unbekannt) · Messzeilen in repertoire › 3.3 · Start = Kamera und Figur verlassen den Anschlag (±2), Ende = HUD springt (±1); das Ende der Körperanimation ist in den Showcases nicht sichtbar – einmal seit 0.48 im Kampf (FW-NR, unten)",
       "kind": "sequence",
       "tables": [
         {
@@ -2048,6 +2110,104 @@
               "Messzeile": "r-dv-sr1"
             }
           ]
+        },
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "0 Letzter Schuss",
+              "Bild": "−13 (n 20457, Zähler 01 → 00)",
+              "Zeit": "–",
+              "Körper": "im Anschlag",
+              "Arme / Waffe": "–",
+              "Status": "[M HUD]"
+            },
+            {
+              "Phase": "1 Start",
+              "Bild": "0 (n 20470 ±2)",
+              "Zeit": "0,00 s",
+              "Körper": "Kopf neigt sich zur Waffe",
+              "Arme / Waffe": "Mündung verlässt die Ziellinie",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Steile Haltung",
+              "Bild": "30 → 70 (n 20500–20540)",
+              "Zeit": "0,50–1,17 s",
+              "Körper": "–",
+              "Arme / Waffe": "steil vor der rechten Schulter, ≈ +70 bis +80°",
+              "Status": "[M Lage]"
+            },
+            {
+              "Phase": "3 HUD",
+              "Bild": "81 (n 20551, Reserve schon bei 77)",
+              "Zeit": "1,35 s",
+              "Körper": "–",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "4 Wieder im Anschlag",
+              "Bild": "≈ 92 (n 20562 ±3)",
+              "Zeit": "≈ 1,53 s",
+              "Körper": "–",
+              "Arme / Waffe": "Mündung ruht auf Zielhöhe",
+              "Status": "[M]"
+            }
+          ]
+        },
+        {
+          "columns": [
+            "Lage",
+            "bis HUD",
+            "Haltung",
+            "Messzeile"
+          ],
+          "rows": [
+            {
+              "Lage": "Sturmgewehr, Deckungswechsel (geduckter Lauf → Hocke)",
+              "bis HUD": "75 Bilder ab Start ±3 (letzter Schuss 115)",
+              "Haltung": "steil ≈ +70° im Lauf, ≈ +40–45° beim Einrasten, in der Hocke verdeckt",
+              "Messzeile": "v-dv-fw1-nl-deckung"
+            },
+            {
+              "Lage": "Sturmgewehr, Stand → Deckungswechsel",
+              "bis HUD": "86 Bilder ab Start ±2",
+              "Haltung": "≈ +85° rechts neben dem Kopf, in der Deckung nach vorn bis waagrecht",
+              "Messzeile": "v-dv-fw1-nl-stand-deckung"
+            },
+            {
+              "Lage": "Sturmgewehr, Laufen (2 Schuss Rest)",
+              "bis HUD": "108 Bilder ab Start ±1",
+              "Haltung": "schräg ≈ +35°, dann waagrecht links vor dem Körper",
+              "Messzeile": "v-dv-fw1-nl-lauf"
+            },
+            {
+              "Lage": "Langwaffe Magazin 42, niedrige Deckung",
+              "bis HUD": "94 / ≈ 98 ab letztem Schuss",
+              "Haltung": "tief vor der Brust, fast waagrecht (0 bis −10°)",
+              "Messzeile": "v-dv-fw2-nachladen-deckung"
+            },
+            {
+              "Lage": "Langwaffe Magazin 71, niedrige Deckung",
+              "bis HUD": "72 / 69 Bilder ab Start ±1",
+              "Haltung": "fast waagrecht vor der Brust (−15 bis +5°)",
+              "Messzeile": "v-dv-fw3-nachladen-deckung, 2"
+            },
+            {
+              "Lage": "Magazin-Schrot (20), hinter dem Ballistikschild, leer",
+              "bis HUD": "92 Bilder ab Start (letzter Schuss 101)",
+              "Haltung": "Hände verdeckt",
+              "Messzeile": "v-dv-fw3-schild-nachladen"
+            }
+          ]
         }
       ],
       "refs": [
@@ -2061,9 +2221,17 @@
         "docs/repertoire.md#r-dv-sasg",
         "docs/repertoire.md#r-dv-sasg-s",
         "docs/repertoire.md#r-dv-sr1",
-        "docs/repertoire.md#35-muster-beobachtung"
+        "docs/repertoire.md#35-muster-beobachtung",
+        "docs/repertoire.md#v-dv-fw1-nl-deckung",
+        "docs/repertoire.md#v-dv-fw1-nl-lauf",
+        "docs/repertoire.md#v-dv-fw1-nl-stand-deckung",
+        "docs/repertoire.md#v-dv-fw2-nachladen-deckung",
+        "docs/repertoire.md#v-dv-fw2-nachladen-stand",
+        "docs/repertoire.md#v-dv-fw3-nachladen-deckung",
+        "docs/repertoire.md#v-dv-fw3-nachladen-deckung2",
+        "docs/repertoire.md#v-dv-fw3-schild-nachladen"
       ],
-      "gaps": "Ende der Körperanimation (die Figur dreht ab, geht weg oder legt wieder an); Nachladen in hoher Deckung, im Laufen, Sprint, Vault, Rolle; links/rechts. Sturmgewehr AK-M und MP P90 ohne Abschluss (repertoire › 3.3)."
+      "gaps": "Ende der Körperanimation in Deckung (fällt mit dem Hervorkommen zusammen) und in Bewegung; Nachladen in hoher Deckung, Sprint, Vault, Rolle; links/rechts. Sturmgewehr AK-M und MP P90 ohne Abschluss (repertoire › 3.3)."
     },
     {
       "id": "an-dv-nachladen-gurt",
@@ -2269,7 +2437,7 @@
       "id": "an-dv-ziehen",
       "code": "V11",
       "game": "The Division 2",
-      "title": "Ziehen und Wegstecken der Seitenwaffe",
+      "title": "Ziehen und Wegstecken der Seitenwaffe, Wechsel der Langwaffen",
       "source_line": "Quelle V-DS6 (60/s, 0 Doppelbilder, Holster nicht genannt, Build unbekannt) · Messzeilen v-dv-zieh-rev, v-dv-weg-rev, a-r-dv-wechsel, r-dv-ziehen, v-dv-weg-abbruch, v-dv-zieh-lauf · Ziehen 19 Bilder (0,32 s), Wegstecken 22–24 Bilder (≈ 0,38 s)",
       "kind": "sequence",
       "tables": [
@@ -2360,6 +2528,102 @@
               "Status": "[M]"
             }
           ]
+        },
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Start",
+              "Bild": "0 (n 37783 ±2)",
+              "Zeit": "0,00 s",
+              "Körper": "erste Rumpf-/Armbewegung",
+              "Arme / Waffe": "Waffenleiste bei 3",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Gewehr an der Seite",
+              "Bild": "5 → 13 (n 37788–37796)",
+              "Zeit": "0,08–0,22 s",
+              "Körper": "–",
+              "Arme / Waffe": "Gewehr senkrecht an der rechten Körperseite, Mündung unten (≈ −90°), rechte Hand in Hüfthöhe",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "3 Gewehr auf dem Rücken, Pistole in der Hand",
+              "Bild": "14 → 16 (n 37797–37799)",
+              "Zeit": "0,23–0,27 s",
+              "Körper": "–",
+              "Arme / Waffe": "Gewehr senkrecht hinter der linken Schulter, Mündung oben; Pistole rechts an der Hüfte; leere Hand nicht sichtbar (≤ 2 Bilder)",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "4 Ruhe",
+              "Bild": "≈ 30 (n ≈ 37813)",
+              "Zeit": "≈ 0,50 s",
+              "Körper": "–",
+              "Arme / Waffe": "Pistole hängend an der rechten Hüfte (≈ −90°)",
+              "Status": "[M]"
+            }
+          ]
+        },
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "0 Waffenleiste",
+              "Bild": "−4 (n 1204)",
+              "Zeit": "–",
+              "Körper": "Hocke",
+              "Arme / Waffe": "alte Waffe diagonal tief in den Händen",
+              "Status": "[M HUD]"
+            },
+            {
+              "Phase": "1 Start",
+              "Bild": "0 (n 1208 ±2)",
+              "Zeit": "0,00 s",
+              "Körper": "–",
+              "Arme / Waffe": "alte Waffe senkrecht an der linken Körperseite (2), oben an Rücken/Schulter (6)",
+              "Status": "[M] Marker, [O] Weg"
+            },
+            {
+              "Phase": "2 Hände ohne Waffe",
+              "Bild": "10 → 30 (n 1218–1238)",
+              "Zeit": "0,17–0,50 s",
+              "Körper": "–",
+              "Arme / Waffe": "Hände an der Brust, keine Waffe erkennbar (Figur ≈ 15 % H)",
+              "Status": "[O]"
+            },
+            {
+              "Phase": "3 Neue Waffe",
+              "Bild": "32 → 33 (HUD n 1240, Waffe n 1241)",
+              "Zeit": "0,53–0,55 s",
+              "Körper": "–",
+              "Arme / Waffe": "neue Waffe senkrecht vorn links, Mündung unten",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "4 Bereit",
+              "Bild": "≈ 40 (n 1248 ±2)",
+              "Zeit": "≈ 0,67 s",
+              "Körper": "–",
+              "Arme / Waffe": "tief diagonal in Bereitschaft",
+              "Status": "[M]"
+            }
+          ]
         }
       ],
       "refs": [
@@ -2368,9 +2632,14 @@
         "docs/aussenansicht.md#a-r-dv-wechsel",
         "docs/repertoire.md#r-dv-ziehen",
         "docs/repertoire.md#v-dv-weg-abbruch",
-        "docs/repertoire.md#v-dv-zieh-lauf"
+        "docs/repertoire.md#v-dv-zieh-lauf",
+        "docs/repertoire.md#v-dv-fw1-weg-gewehr",
+        "docs/repertoire.md#v-dv-fw1-zieh-gewehr",
+        "docs/repertoire.md#v-dv-fw2-wechsel",
+        "docs/repertoire.md#v-dv-fw3-wechsel-ab",
+        "docs/repertoire.md#v-dv-fw3-wechsel-ba"
       ],
-      "gaps": "Lage der Hand beim Wegstecken (die Messzeile sagt nur „Hand leer, Revolver im Holster“), Weg der Langwaffe beim Ziehen (vor dem Körper verdeckt), Wirkung des Holster-Talents, Ziehen der Langwaffe aus dem Stand ohne Seitenwaffe."
+      "gaps": "Lage der Hand beim Wegstecken (die Messzeile sagt nur „Hand leer, Revolver im Holster“), Weg der Langwaffe beim Ziehen aus dem Anschlag (vor dem Körper verdeckt), Wirkung des Holster-Talents, wann die Hand beim Langwaffenwechsel leer ist (nur FW-NR [O], Figur klein), Weg der neuen Langwaffe vom Rücken."
     },
     {
       "id": "an-dv-halteposen",
@@ -2446,6 +2715,27 @@
               "Messzeile": "r-dv-hochziehen"
             },
             {
+              "Körperpose": "Vault durch ein Fenster (Magazin-Schrot)",
+              "Haltung": "stützende Hand leer, Langwaffe diagonal über dem Rucksack",
+              "Winkel": "–",
+              "Status": "[O]",
+              "Messzeile": "v-dv-fw3-vault"
+            },
+            {
+              "Körperpose": "Nachladen in niedriger Deckung (Langwaffe)",
+              "Haltung": "tief vor der Brust, fast waagrecht",
+              "Winkel": "−15 bis +5°",
+              "Status": "[M Lage]",
+              "Messzeile": "v-dv-fw2-nachladen-deckung, v-dv-fw3-nachladen-deckung"
+            },
+            {
+              "Körperpose": "Nachladen im Laufen (Sturmgewehr)",
+              "Haltung": "schräg, Mündung oben links über der linken Schulter",
+              "Winkel": "≈ +35°",
+              "Status": "[M Lage], ein Beispiel",
+              "Messzeile": "v-dv-fw1-nl-lauf"
+            },
+            {
               "Körperpose": "Zielen im Laufen",
               "Haltung": "angelegt",
               "Winkel": "−15 bis −20°",
@@ -2453,7 +2743,7 @@
               "Messzeile": "a-dv-aim"
             },
             {
-              "Körperpose": "Rolle, Sprung, Fall, Hochziehen, Seil",
+              "Körperpose": "Rolle, Sprung, Fall, Hochziehen, Seil, Leiter",
               "Haltung": "keine Waffe in der Hand, Waffen am Rucksack",
               "Winkel": "–",
               "Status": "[M]/[O]",
@@ -2488,6 +2778,13 @@
               "Messzeile": "3.4 (V-TB n 1200)"
             },
             {
+              "Körperpose": "Stand mit gezogener Pistole",
+              "Haltung": "hängend an der rechten Hüfte; Gewehr senkrecht hinter der linken Schulter, Mündung oben",
+              "Winkel": "≈ −90°",
+              "Status": "[O]",
+              "Messzeile": "v-dv-fw1-pistole-haengend"
+            },
+            {
               "Körperpose": "Pistole mit Ballistikschild",
               "Haltung": "gestreckter rechter Arm auf Augenhöhe, einhändig",
               "Winkel": "≈ 0°",
@@ -2519,7 +2816,12 @@
         "docs/repertoire.md#r-dv-hochziehen",
         "docs/aussenansicht.md#a-dv-aim",
         "docs/aussenansicht.md#a-dv-holster",
-        "docs/repertoire.md#v-dv-kc-ruecken"
+        "docs/repertoire.md#v-dv-kc-ruecken",
+        "docs/repertoire.md#v-dv-fw1-nl-lauf",
+        "docs/repertoire.md#v-dv-fw1-pistole-haengend",
+        "docs/repertoire.md#v-dv-fw2-nachladen-deckung",
+        "docs/repertoire.md#v-dv-fw3-nachladen-deckung",
+        "docs/repertoire.md#v-dv-fw3-vault"
       ],
       "gaps": "Je Klasse fehlen die meisten Posen (LMG, Schrot, MP, Pistole in Lauf oder Vault) – die Schießstand-Showcases zeigen nur den Stand."
     },
@@ -2583,6 +2885,83 @@
         "docs/repertoire.md#v-dv-kc-wiederbeleben"
       ],
       "gaps": "Wiederbeleben durch einen Mitspieler, Kriechen (nicht abgrenzbar, die Kamera folgt), KH am Boden, Ablaufzeit bis zum Tod; der Ring taugt nicht als lineare Uhr."
+    },
+    {
+      "id": "an-dv-faehigkeit",
+      "code": "V14",
+      "game": "The Division 2",
+      "title": "Fähigkeit auslösen: Geschütz setzen, Drohne, Ballistikschild",
+      "source_line": "Quellen FW-NR (60/s; zweites Geschütz 54/s), FW-HO (59/s) · Messzeilen v-dv-fw2-geschuetz, v-dv-fw2-geschuetz2, v-dv-fw2-drohne, v-dv-fw3-schild · Geschütz aus niedriger Deckung: Aufrichten → Hocke 32 Bilder (0,53 s) ±3",
+      "kind": "sequence",
+      "tables": [
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "0 Hocke",
+              "Bild": "−4 (n 17354)",
+              "Zeit": "–",
+              "Körper": "Hocke hinter der Barriere",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "1 Aufrichten",
+              "Bild": "0 (n 17358 ±2)",
+              "Zeit": "0,00 s",
+              "Körper": "Rumpf halb aufrecht",
+              "Arme / Waffe": "Geschützfeld am HUD rot bei 4",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "2 Arm gestreckt",
+              "Bild": "6 → 18 (n 17364–17376)",
+              "Zeit": "0,10–0,30 s",
+              "Körper": "–",
+              "Arme / Waffe": "rechte Hand mit dem Gerät nach vorn-rechts und abwärts gestreckt, größte Streckung 10 → 14",
+              "Status": "[M] Marker, [O] Form"
+            },
+            {
+              "Phase": "3 Hand zurück",
+              "Bild": "20 → 24 (n 17378–17382)",
+              "Zeit": "0,33–0,40 s",
+              "Körper": "–",
+              "Arme / Waffe": "Hand an der Brust",
+              "Status": "[O]"
+            },
+            {
+              "Phase": "4 Gerät steht",
+              "Bild": "30 (n 17388)",
+              "Zeit": "0,50 s",
+              "Körper": "–",
+              "Arme / Waffe": "Gerät auf der Barriere",
+              "Status": "[M]"
+            },
+            {
+              "Phase": "5 Hocke",
+              "Bild": "32 (n 17390)",
+              "Zeit": "0,53 s",
+              "Körper": "wieder in der Hocke",
+              "Arme / Waffe": "–",
+              "Status": "[M]"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        "docs/repertoire.md#v-dv-fw2-drohne",
+        "docs/repertoire.md#v-dv-fw2-geschuetz",
+        "docs/repertoire.md#v-dv-fw2-geschuetz2",
+        "docs/repertoire.md#v-dv-fw3-schild"
+      ],
+      "gaps": "Granatenwurf; die Hand der Langwaffe beim Setzen (gehalten oder am Rucksack); Auslösen von Drohne und Schild am Körper; KH (Beine verdeckt)."
     }
   ],
   "not_describable": [
@@ -2633,13 +3012,13 @@
     },
     {
       "game": "The Division 2",
-      "animation": "Leiter, Abseilen, Kriechen",
-      "reason": "nur 30/s-Clips (Wiederbeleben ohne knienden Helfer seit 0.46: V13)"
+      "animation": "Abseilen, Kriechen",
+      "reason": "nur 30/s-Clips (Wiederbeleben ohne knienden Helfer seit 0.46: V13; Leiter seit 0.48: V05)"
     },
     {
       "game": "The Division 2",
-      "animation": "Granate/Fähigkeit, Blindfeuer, Hervorkommen zum Zielen",
-      "reason": "nicht bildgenau gefunden"
+      "animation": "Granatenwurf, Blindfeuer",
+      "reason": "nicht bildgenau gefunden (Fähigkeiten seit 0.48: V14; Hervorkommen zeigt keinen Körperübergang, v-dv-fw1-hervor)"
     },
     {
       "game": "The Division 2",
@@ -2648,8 +3027,8 @@
     },
     {
       "game": "The Division 2",
-      "animation": "Nachladen in hoher Deckung, im Laufen, Sprint, Vault oder Rolle",
-      "reason": "nicht gefunden (Schießstand)"
+      "animation": "Nachladen in hoher Deckung, im Sprint, Vault oder Rolle",
+      "reason": "nicht gefunden (niedrige Deckung und Laufen seit 0.48: V07)"
     },
     {
       "game": "The Division 2",

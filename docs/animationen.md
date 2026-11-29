@@ -3,7 +3,8 @@
 REF 0.45 „Cadence“ (29.11.2026). Jede Beschreibung hier ist **aus vorhandenen Messzeilen von REF 0.25–0.44 zusammengesetzt** –
 keine neue Videomessung, kein Download. REF 0.46 „Killcam“ ergänzt D01, D06, D11, D18 und V12 und fügt V13 hinzu – aus den Messzeilen in
 [repertoire › 8](repertoire.md#8-ref-046-killcam--todeskamera-fishing-glitch-und-twitch); REF 0.47 „Prowl“ ergänzt D06, D07, D11 und D18 aus
-[repertoire › 9](repertoire.md#9-ref-047-prowl--zwei-glitch-clips-bei-60s). Abnehmer sind Cube Escape (`Docs/FIRST_PERSON_EQUIPMENT.md`, Isometrie-Roboter), Critic und Toolgen
+[repertoire › 9](repertoire.md#9-ref-047-prowl--zwei-glitch-clips-bei-60s); REF 0.48 „Fieldwork“ ergänzt V04, V05, V07, V11 und V12 und fügt V14 hinzu – aus
+[repertoire › 10](repertoire.md#10-ref-048-fieldwork--division-2-aus-drei-60s-clips). Abnehmer sind Cube Escape (`Docs/FIRST_PERSON_EQUIPMENT.md`, Isometrie-Roboter), Critic und Toolgen
 (Hände, Clips): Hier steht, **was zu sehen ist**, mit Bildnummern und Zeiten aus den Messzeilen. Keyframes, Kurven und Startwerte entscheidet
 das abnehmende Repo. Maschinenlesbar: [`data/animationen.json`](../data/animationen.json) (Index mit Phasen, Ankern und Lücken).
 
@@ -616,12 +617,13 @@ Quellen MV-AB (59–60/s in 87–99 und 106–113 s; 30/s für Hochziehen), MV-S
 - **Varianten:**
   - **Hinabspringen über Geländer:** Hand aufs Geländer, Beine darüber, Fall mit hängenden Beinen, Landung aufrecht, ≈ 32 Bilder (±3) ([r-dv-gelaender](repertoire.md#r-dv-gelaender), [M, vorläufig]).
   - **Hochziehen an der Mauerkrone:** beide Hände auf der Krone, ein Knie hoch ([r-dv-hochziehen](repertoire.md#r-dv-hochziehen), [O] 30/s).
-  - **Vault:** Gewehr senkrecht in der rechten Hand, Mündung oben ([r-dv-hochziehen](repertoire.md#r-dv-hochziehen), MV-SH, [O]).
+  - **Vault:** Gewehr senkrecht in der rechten Hand, Mündung oben ([r-dv-hochziehen](repertoire.md#r-dv-hochziehen), MV-SH, [O]). 0.48 durch ein Schaufenster mit Magazin-Schrot (FW-HO, 59/s):
+    rechte Hand stützt **leer** auf der Fensterbank, Langwaffe diagonal über dem Rucksack, Hand an der Bank → drüben **≈ 24–28 Bilder** ([v-dv-fw3-vault](repertoire.md#v-dv-fw3-vault), [O]).
   - **Fall aus großer Höhe:** Landung in tiefer Hocke, dann Rolle oder Bauchlage ([r-dv-hochziehen](repertoire.md#r-dv-hochziehen), [O] 30/s).
-- **Lücken:** Die Lesart „weiche gegen harte Landung“ beim Mauersprung ist ohne Sprechertext nicht gesichert; Höhe der Mauer; Vault-Dauer.
+- **Lücken:** Die Lesart „weiche gegen harte Landung“ beim Mauersprung ist ohne Sprechertext nicht gesichert; Höhe der Mauer; Vault-Dauer nur [O] (Kamera dreht mit); ob die Waffe beim Vault in der Hand bleibt, unterscheidet sich zwischen den Beispielen.
 
 <a id="an-dv-seil"></a>
-### V05 · The Division 2 · Seil klettern
+### V05 · The Division 2 · Seil und Leiter klettern
 
 Quelle V-HC (60/s ab 7,9 s, PvP) · Messzeile [v-dv-seil](repertoire.md#v-dv-seil) · Gesamt **240 Bilder (4,0 s)**, Marker ±6
 
@@ -633,9 +635,20 @@ Quelle V-HC (60/s ab 7,9 s, PvP) · Messzeile [v-dv-seil](repertoire.md#v-dv-sei
 | 4 Hochziehen | 208 → 236 (n 812–840) | – | über die Kante | – | [O] |
 | 5 Auf dem Dach | 240 (n ≈ 844) | 4,0 s | – | – | [M] Dauer |
 
-- **Schlüsselpose:** Hände über dem Kopf, Beine angezogen.
-- **Kurvenverlauf:** gezählt nur Abheben, Kante und Dach (±6); kein Takt.
-- **Lücken:** Höhe des Seils, Takt der Hände.
+**Leiter hinauf (FW-NR, 59,6/s, 0.48, [v-dv-fw2-leiter](repertoire.md#v-dv-fw2-leiter)):** gesamt **156 Bilder (2,60 s)** ±4
+
+| Phase | Bild | Zeit | Körper | Arme / Waffe | Status |
+|---|---|---|---|---|---|
+| 1 Arm hoch | 0 (n 11246 ±2) | 0,00 s | – | rechter Arm hoch | [M] Dauer |
+| 2 Hand an der Leiter | 6 (n ≈ 11252) | 0,10 s | Knie hoch bei 10 (n 11256) | **keine Waffe in der Hand**, Langwaffen am Rucksack | [M] Marker, [O] Form |
+| 3 Klettern | 6 → 138 | – | – | Hände an Holmen und Sprossen | [O] |
+| 4 Haltebügel | 138 → 144 (n 11384–11390) | 2,30–2,40 s | – | beide Hände an den Haltebügeln | [O] |
+| 5 Über die Kante | 147 → 153 (n 11393–11399) | – | Körper über die Kante | – | [O] |
+| 6 Aufrecht auf dem Dach | 156 (n 11402 ±3) | 2,60 s | Gehen ab 159 | – | [M] Dauer |
+
+- **Schlüsselpose:** Seil: Hände über dem Kopf, Beine angezogen; Leiter: Hände an den Holmen, oben an den Haltebügeln.
+- **Kurvenverlauf:** gezählt nur Abheben, Kante und Dach (±6) bzw. Arm hoch und Dach (±4); kein Takt.
+- **Lücken:** Höhe des Seils und der Leiter (kein Maßstab), Takt der Hände, Leiter hinab.
 
 <a id="an-dv-lauf-wende"></a>
 ### V06 · The Division 2 · Lauf, Sprint und Wende mit Anschlag
@@ -663,7 +676,7 @@ Quellen V-DZ (Twitch-Clip, 60/s), MV-AB (59–60/s abschnittsweise) · Messzeile
 ### V07 · The Division 2 · Nachladen Magazinwaffen (MP, Sturmgewehr, Gewehr, Magazin-LMG, Magazin-Schrot, SR-1)
 
 Quelle OrcCorp-Showcases V-OC1–3 (60/s, Schießstand, Basiswaffen, Talente unbekannt) · Messzeilen in [repertoire › 3.3](repertoire.md#33-the-division-2--nachladen-je-waffenklasse-dritte-person) ·
-Start = Kamera und Figur verlassen den Anschlag (±2), Ende = HUD springt (±1); **das Ende der Körperanimation ist in keinem Fall sichtbar**
+Start = Kamera und Figur verlassen den Anschlag (±2), Ende = HUD springt (±1); **das Ende der Körperanimation ist in den Showcases nicht sichtbar** – einmal seit 0.48 im Kampf (FW-NR, unten)
 
 **Ablauf, Beispiel FAMAS 2010 ([r-dv-famas](repertoire.md#r-dv-famas)):**
 
@@ -687,10 +700,32 @@ Start = Kamera und Figur verlassen den Anschlag (±2), Ende = HUD springt (±1);
 | Magazin-Schrot Black Market SASG-12 S | 128 Bilder (2,13 s), bereit 153 | ≈ 85° | [r-dv-sasg-s](repertoire.md#r-dv-sasg-s) |
 | Präzisionsgewehr SR-1 | 136 Bilder (2,27 s) | fast senkrecht ≈ 84° vor der rechten Schulter | [r-dv-sr1](repertoire.md#r-dv-sr1) |
 
-- **Schlüsselpose (alle):** Waffe steil bis senkrecht (60–85°) vor der rechten Schulter bzw. neben dem Kopf, linke Hand am Schacht (wo sichtbar).
-- **Kurvenverlauf:** gezählt nur Start → HUD; die steile Phase ist nicht in Bildern begrenzt.
+**Ablauf mit Ende, Langwaffe Magazin 42 im Stand (FW-NR, 58/s, 0.48, [v-dv-fw2-nachladen-stand](repertoire.md#v-dv-fw2-nachladen-stand)):**
+
+| Phase | Bild | Zeit | Körper | Arme / Waffe | Status |
+|---|---|---|---|---|---|
+| 0 Letzter Schuss | −13 (n 20457, Zähler 01 → 00) | – | im Anschlag | – | [M HUD] |
+| 1 Start | 0 (n 20470 ±2) | 0,00 s | Kopf neigt sich zur Waffe | Mündung verlässt die Ziellinie | [M] |
+| 2 Steile Haltung | 30 → 70 (n 20500–20540) | 0,50–1,17 s | – | **steil vor der rechten Schulter, ≈ +70 bis +80°** | [M Lage] |
+| 3 HUD | 81 (n 20551, Reserve schon bei 77) | 1,35 s | – | – | [M] |
+| 4 Wieder im Anschlag | ≈ 92 (n 20562 ±3) | ≈ 1,53 s | – | Mündung ruht auf Zielhöhe | [M] |
+
+**Außerhalb des Schießstands (0.48, alle 57–60/s, Waffennamen nicht eingeblendet):**
+
+| Lage | bis HUD | Haltung | Messzeile |
+|---|---|---|---|
+| Sturmgewehr, Deckungswechsel (geduckter Lauf → Hocke) | 75 Bilder ab Start ±3 (letzter Schuss 115) | steil ≈ +70° im Lauf, ≈ +40–45° beim Einrasten, in der Hocke verdeckt | [v-dv-fw1-nl-deckung](repertoire.md#v-dv-fw1-nl-deckung) |
+| Sturmgewehr, Stand → Deckungswechsel | 86 Bilder ab Start ±2 | ≈ +85° rechts neben dem Kopf, in der Deckung nach vorn bis waagrecht | [v-dv-fw1-nl-stand-deckung](repertoire.md#v-dv-fw1-nl-stand-deckung) |
+| Sturmgewehr, Laufen (2 Schuss Rest) | 108 Bilder ab Start ±1 | schräg ≈ +35°, dann waagrecht links vor dem Körper | [v-dv-fw1-nl-lauf](repertoire.md#v-dv-fw1-nl-lauf) |
+| Langwaffe Magazin 42, niedrige Deckung | 94 / ≈ 98 ab letztem Schuss | **tief vor der Brust, fast waagrecht (0 bis −10°)** | [v-dv-fw2-nachladen-deckung](repertoire.md#v-dv-fw2-nachladen-deckung) |
+| Langwaffe Magazin 71, niedrige Deckung | 72 / 69 Bilder ab Start ±1 | fast waagrecht vor der Brust (−15 bis +5°) | [v-dv-fw3-nachladen-deckung](repertoire.md#v-dv-fw3-nachladen-deckung), [2](repertoire.md#v-dv-fw3-nachladen-deckung2) |
+| Magazin-Schrot (20), hinter dem Ballistikschild, leer | 92 Bilder ab Start (letzter Schuss 101) | Hände verdeckt | [v-dv-fw3-schild-nachladen](repertoire.md#v-dv-fw3-schild-nachladen) |
+
+- **Schlüsselpose (alle):** Waffe steil bis senkrecht (60–85°) vor der rechten Schulter bzw. neben dem Kopf, linke Hand am Schacht (wo sichtbar) – **im Stand und in Bewegung**;
+  in ruhiger niedriger Deckung liegt die Langwaffe fast waagrecht vor der Brust (0.48, zwei Clips), im Laufen schräg (≈ +35°, ein Fall).
+- **Kurvenverlauf:** gezählt nur Start → HUD, einmal HUD → Anschlag (+11, FW-NR); die steile Phase ist nicht in Bildern begrenzt.
 - **Varianten:** Die Klasse ändert in diesen Beispielen vor allem die Dauer, nicht die Form ([repertoire › 3.5](repertoire.md#35-muster-beobachtung)). Ausnahmen mit anderer Form: [V08](#an-dv-nachladen-gurt) (Gurt), [V09](#an-dv-nachladen-einzel) (Röhrenflinte).
-- **Lücken:** Ende der Körperanimation (die Figur dreht ab, geht weg oder legt wieder an); Nachladen in hoher Deckung, im Laufen, Sprint, Vault, Rolle; links/rechts.
+- **Lücken:** Ende der Körperanimation in Deckung (fällt mit dem Hervorkommen zusammen) und in Bewegung; Nachladen in hoher Deckung, Sprint, Vault, Rolle; links/rechts.
   Sturmgewehr AK-M und MP P90 ohne Abschluss ([repertoire › 3.3](repertoire.md#33-the-division-2--nachladen-je-waffenklasse-dritte-person)).
 
 <a id="an-dv-nachladen-gurt"></a>
@@ -765,7 +800,7 @@ Quellen V-DF (59–60/s, 93R), V-DS2 (≈ 60/s, Diceros, DCH), V-EK (≈ 60/s, R
 - **Lücken:** welche Hand die 93R in der Deckung hält (von hinten nicht sicher); Wirkung des Holster-Talents (DCH); Streuung beim Regulus.
 
 <a id="an-dv-ziehen"></a>
-### V11 · The Division 2 · Ziehen und Wegstecken der Seitenwaffe
+### V11 · The Division 2 · Ziehen und Wegstecken der Seitenwaffe, Wechsel der Langwaffen
 
 Quelle V-DS6 (60/s, 0 Doppelbilder, Holster nicht genannt, Build unbekannt) · Messzeilen [v-dv-zieh-rev](repertoire.md#v-dv-zieh-rev), [v-dv-weg-rev](repertoire.md#v-dv-weg-rev),
 [a-r-dv-wechsel](aussenansicht.md#a-r-dv-wechsel), [r-dv-ziehen](repertoire.md#r-dv-ziehen), [v-dv-weg-abbruch](repertoire.md#v-dv-weg-abbruch), [v-dv-zieh-lauf](repertoire.md#v-dv-zieh-lauf) ·
@@ -798,7 +833,31 @@ HUD: ∞ nach 7, Magazinzahl nach 17 Bildern. Die Langwaffe ist dabei vor dem K�
   - **Pistole TDI Kard (24–28/s, [O]):** Gewehr über die rechte Schulter zum Rucksack → rechte Hand an die rechte Hüfte → Pistole in der Hand, dann einhändig tief vor der Hüfte; ≈ 18–20 Bilder ab Gewehr weg ([r-dv-ziehen](repertoire.md#r-dv-ziehen)).
   - **Wechsel mit Abbruch des Nachladens (DCH):** Revolver steil über der rechten Schulter, vom Verschwinden des Revolvers bis Langwaffe im Anschlag ≈ 12 Bilder ([v-dv-weg-abbruch](repertoire.md#v-dv-weg-abbruch)).
   - **Im geduckten Lauf (DCH, [O]):** rechter Arm vorn in Schulterhöhe, Langwaffe senkrecht am Rücken, ≤ 9 Bilder, Beginn verdeckt ([v-dv-zieh-lauf](repertoire.md#v-dv-zieh-lauf)).
-- **Lücken:** Lage der Hand beim Wegstecken (die Messzeile sagt nur „Hand leer, Revolver im Holster“), Weg der Langwaffe beim Ziehen (vor dem Körper verdeckt), Wirkung des Holster-Talents, Ziehen der Langwaffe aus dem Stand ohne Seitenwaffe.
+  - **Pistole → Langwaffe im Gehen (FW-MK, 52/s, [O]):** Leiste → Gewehr tief vor dem Körper ≈ 28 Bilder, Weg vom Rücken hinter dem Rucksack verdeckt ([v-dv-fw1-zieh-gewehr](repertoire.md#v-dv-fw1-zieh-gewehr)).
+
+**Ziehen: Gewehr → Pistole im Stand, ohne Anschlag (FW-MK, Messteil ohne Doppelbild ≈ 60/s, Fenster 54,8/s, Kamera steht, 0.48, [v-dv-fw1-weg-gewehr](repertoire.md#v-dv-fw1-weg-gewehr)):**
+
+| Phase | Bild | Zeit | Körper | Arme / Waffe | Status |
+|---|---|---|---|---|---|
+| 1 Start | 0 (n 37783 ±2) | 0,00 s | erste Rumpf-/Armbewegung | Waffenleiste bei 3 | [M] |
+| 2 Gewehr an der Seite | 5 → 13 (n 37788–37796) | 0,08–0,22 s | – | **Gewehr senkrecht an der rechten Körperseite, Mündung unten** (≈ −90°), rechte Hand in Hüfthöhe | [M] |
+| 3 Gewehr auf dem Rücken, Pistole in der Hand | 14 → 16 (n 37797–37799) | 0,23–0,27 s | – | Gewehr senkrecht hinter der linken Schulter, Mündung oben; Pistole rechts an der Hüfte; **leere Hand nicht sichtbar** (≤ 2 Bilder) | [M] |
+| 4 Ruhe | ≈ 30 (n ≈ 37813) | ≈ 0,50 s | – | Pistole hängend an der rechten Hüfte (≈ −90°) | [M] |
+
+**Wechsel Langwaffe → Langwaffe in niedriger Deckung (FW-NR, 60/s, 0.48, [v-dv-fw2-wechsel](repertoire.md#v-dv-fw2-wechsel)):**
+
+| Phase | Bild | Zeit | Körper | Arme / Waffe | Status |
+|---|---|---|---|---|---|
+| 0 Waffenleiste | −4 (n 1204) | – | Hocke | alte Waffe diagonal tief in den Händen | [M HUD] |
+| 1 Start | 0 (n 1208 ±2) | 0,00 s | – | alte Waffe senkrecht an der linken Körperseite (2), oben an Rücken/Schulter (6) | [M] Marker, [O] Weg |
+| 2 Hände ohne Waffe | 10 → 30 (n 1218–1238) | 0,17–0,50 s | – | Hände an der Brust, keine Waffe erkennbar (Figur ≈ 15 % H) | [O] |
+| 3 Neue Waffe | 32 → 33 (HUD n 1240, Waffe n 1241) | 0,53–0,55 s | – | neue Waffe senkrecht vorn links, Mündung unten | [M] |
+| 4 Bereit | ≈ 40 (n 1248 ±2) | ≈ 0,67 s | – | tief diagonal in Bereitschaft | [M] |
+
+- **Varianten Langwaffe ↔ Langwaffe (FW-HO, 59–60/s, [M HUD], Körper [O]):** Waffenleiste → Magazinfeld **39–40** (A → B im Gehen) und **37 Bilder** (B → A im Stand);
+  eine Langwaffe steht dabei steil bis senkrecht an der rechten Rucksackseite ([v-dv-fw3-wechsel-ab](repertoire.md#v-dv-fw3-wechsel-ab), [v-dv-fw3-wechsel-ba](repertoire.md#v-dv-fw3-wechsel-ba)).
+  Langwaffe ↔ Langwaffe dauert damit rund doppelt so lang wie Langwaffe ↔ Seitenwaffe (16–24 Bilder).
+- **Lücken:** Lage der Hand beim Wegstecken (die Messzeile sagt nur „Hand leer, Revolver im Holster“), Weg der Langwaffe beim Ziehen aus dem Anschlag (vor dem Körper verdeckt), Wirkung des Holster-Talents, wann die Hand beim Langwaffenwechsel leer ist (nur FW-NR [O], Figur klein), Weg der neuen Langwaffe vom Rücken.
 
 <a id="an-dv-halteposen"></a>
 ### V12 · The Division 2 · Halteposen je Körperpose
@@ -815,12 +874,16 @@ Keine Phasen – Einzelposen. Sturmgewehr/Gewehr, wo nicht anders genannt; Winke
 | Deckung hoch / seitlich / niedrig | schräg vor der Hüfte / senkrecht dicht am Körper / vor dem Oberschenkel | −45° / ≈ −90° / ≈ −35° | [M] | [V01](#an-dv-deckung) |
 | Deckung niedrig, Bereitschaft (Präzisionsgewehr) | steil vor Brust und Gesicht | ≈ +70° | o. M., ein Beispiel | [V01](#an-dv-deckung) |
 | Vault | senkrecht in der rechten Hand | +90° | [O] | [r-dv-hochziehen](repertoire.md#r-dv-hochziehen) |
+| Vault durch ein Fenster (Magazin-Schrot) | **stützende Hand leer**, Langwaffe diagonal über dem Rucksack | – | [O] | [v-dv-fw3-vault](repertoire.md#v-dv-fw3-vault) |
+| Nachladen in niedriger Deckung (Langwaffe) | tief vor der Brust, fast waagrecht | −15 bis +5° | [M Lage] | [v-dv-fw2-nachladen-deckung](repertoire.md#v-dv-fw2-nachladen-deckung), [v-dv-fw3-nachladen-deckung](repertoire.md#v-dv-fw3-nachladen-deckung) |
+| Nachladen im Laufen (Sturmgewehr) | schräg, Mündung oben links über der linken Schulter | ≈ +35° | [M Lage], ein Beispiel | [v-dv-fw1-nl-lauf](repertoire.md#v-dv-fw1-nl-lauf) |
 | Zielen im Laufen | angelegt | −15 bis −20° | [M] | [a-dv-aim](aussenansicht.md#a-dv-aim) |
-| Rolle, Sprung, Fall, Hochziehen, Seil | **keine Waffe in der Hand**, Waffen am Rucksack | – | [M]/[O] | [V03](#an-dv-rolle), [V05](#an-dv-seil) |
+| Rolle, Sprung, Fall, Hochziehen, Seil, Leiter | **keine Waffe in der Hand**, Waffen am Rucksack | – | [M]/[O] | [V03](#an-dv-rolle), [V05](#an-dv-seil) |
 | Holster am Rucksack | zwei Langwaffen senkrecht bis steil, Mündung oben, links und rechts der Rucksackmitte | 60–80° | [M Lage] | [a-dv-holster](aussenansicht.md#a-dv-holster) |
 | Holster am Rucksack, Unterhebel-Langwaffe | kopfüber: Kolben über der linken Schulter, Mündung unten zur rechten Hüfte; zweite Langwaffe senkrecht, Mündung oben | −69 bis −79° (im Bild) | [M Lage], ein Beispiel | [v-dv-kc-ruecken](repertoire.md#v-dv-kc-ruecken) |
 | Am Boden (sitzend, kniend) | **keine Waffe in der Hand**, beide Langwaffen am Rucksack | – | [O] | [V13](#an-dv-boden) |
 | Gehen mit gezogenem Revolver | hängend an der rechten Hüfte | ≈ −90° | [O] | 3.4 (V-TB n 1200) |
+| Stand mit gezogener Pistole | hängend an der rechten Hüfte; Gewehr senkrecht hinter der linken Schulter, Mündung oben | ≈ −90° | [O] | [v-dv-fw1-pistole-haengend](repertoire.md#v-dv-fw1-pistole-haengend) |
 | Pistole mit Ballistikschild | gestreckter rechter Arm auf Augenhöhe, einhändig | ≈ 0° | [O] | 3.4 (V-TB n 1440) |
 | Pistole im Menü | senkrecht hängend rechts | −90° | o. M. | 3.4 (MV-NB n 30960) |
 | Emote | Waffen am Rucksack, Hände frei | – | [O] | 3.4 (MV-SB) |
@@ -845,6 +908,31 @@ Quelle V-KC2 (≈ 60/s, Twitch, zwei Episoden am Boden) · Messzeilen [v-dv-kc-n
 - **Varianten:** kein kniender Helfer im Bild; ein Gegenstand am Boden deutet auf eine Wiederbelebungs-Fähigkeit (Lesart [O], Talente unbekannt).
 - **Lücken:** Wiederbeleben durch einen Mitspieler, Kriechen (nicht abgrenzbar, die Kamera folgt), KH am Boden, Ablaufzeit bis zum Tod; der Ring taugt nicht als lineare Uhr.
 
+<a id="an-dv-faehigkeit"></a>
+### V14 · The Division 2 · Fähigkeit auslösen: Geschütz setzen, Drohne, Ballistikschild
+
+Quellen FW-NR (60/s; zweites Geschütz 54/s), FW-HO (59/s) · Messzeilen [v-dv-fw2-geschuetz](repertoire.md#v-dv-fw2-geschuetz), [v-dv-fw2-geschuetz2](repertoire.md#v-dv-fw2-geschuetz2),
+[v-dv-fw2-drohne](repertoire.md#v-dv-fw2-drohne), [v-dv-fw3-schild](repertoire.md#v-dv-fw3-schild) · Geschütz aus niedriger Deckung: Aufrichten → Hocke **32 Bilder (0,53 s)** ±3
+
+**Geschütz setzen aus niedriger Deckung (FW-NR):**
+
+| Phase | Bild | Zeit | Körper | Arme / Waffe | Status |
+|---|---|---|---|---|---|
+| 0 Hocke | −4 (n 17354) | – | Hocke hinter der Barriere | – | [M] |
+| 1 Aufrichten | 0 (n 17358 ±2) | 0,00 s | Rumpf halb aufrecht | Geschützfeld am HUD rot bei 4 | [M] |
+| 2 Arm gestreckt | 6 → 18 (n 17364–17376) | 0,10–0,30 s | – | **rechte Hand mit dem Gerät nach vorn-rechts und abwärts gestreckt**, größte Streckung 10 → 14 | [M] Marker, [O] Form |
+| 3 Hand zurück | 20 → 24 (n 17378–17382) | 0,33–0,40 s | – | Hand an der Brust | [O] |
+| 4 Gerät steht | 30 (n 17388) | 0,50 s | – | Gerät auf der Barriere | [M] |
+| 5 Hocke | 32 (n 17390) | 0,53 s | wieder in der Hocke | – | [M] |
+
+- **Schlüsselpose:** halb aufgerichtet über der Deckung, rechter Arm abwärts gestreckt – **Setzen, kein Wurf im Bogen**.
+- **Kurvenverlauf:** gezählt nur die Phasengrenzen.
+- **Varianten:**
+  - **Zweites Geschütz aus der Hocke am Geländer** (54/s, [O]): gleiche Form, Aufrichten → Arm zurück ≈ 20–25 Bilder.
+  - **Drohne:** startet **ohne Wurf- oder Handgeste**, die Waffe bleibt beidhändig vor dem Körper; Anschlag verlassen → Drohne sichtbar 12–16 Bilder (Marker [M], Form [O]).
+  - **Ballistikschild:** links vor dem Körper ≈ 25 Bilder nach dem Aufrichten; die Auslösung ist verdeckt (Kamera im Körper), danach einhändig mit der Langwaffe über den Schildrand ([O]).
+- **Lücken:** Granatenwurf; die Hand der Langwaffe beim Setzen (gehalten oder am Rucksack); Auslösen von Drohne und Schild am Körper; KH (Beine verdeckt).
+
 <a id="nicht-beschreibbar"></a>
 ## 3. Nicht beschreibbar
 
@@ -861,23 +949,23 @@ Keine Messzeile mit Bild oder Form – deshalb kein Abschnitt. Gründe und Wege 
 | Destiny 2 | Ziehen und Wegstecken am Körper von außen | verdeckt oder dunkel |
 | Destiny 2 | Finisher, Emotes, Angeln | nur Form bei 24–34/s ([repertoire › 2.2](repertoire.md#22-destiny-2--messzeilen)) |
 | The Division 2 | freies Ducken, freier Sprung, Rutschen | gibt es in keiner der Quellen als freie Bewegung |
-| The Division 2 | Leiter, Abseilen, Kriechen | nur 30/s-Clips (Wiederbeleben ohne knienden Helfer seit 0.46: [V13](#an-dv-boden)) |
-| The Division 2 | Granate/Fähigkeit, Blindfeuer, Hervorkommen zum Zielen | nicht bildgenau gefunden |
+| The Division 2 | Abseilen, Kriechen | nur 30/s-Clips (Wiederbeleben ohne knienden Helfer seit 0.46: [V13](#an-dv-boden); Leiter seit 0.48: [V05](#an-dv-seil)) |
+| The Division 2 | Granatenwurf, Blindfeuer | nicht bildgenau gefunden (Fähigkeiten seit 0.48: [V14](#an-dv-faehigkeit); Hervorkommen zeigt keinen Körperübergang, [v-dv-fw1-hervor](repertoire.md#v-dv-fw1-hervor)) |
 | The Division 2 | Schulterwechsel | ≤ 35/s, Kamera springt, Figur dreht nicht |
-| The Division 2 | Nachladen in hoher Deckung, im Laufen, Sprint, Vault oder Rolle | nicht gefunden (Schießstand) |
+| The Division 2 | Nachladen in hoher Deckung, im Sprint, Vault oder Rolle | nicht gefunden (niedrige Deckung und Laufen seit 0.48: [V07](#an-dv-nachladen-magazin)) |
 | The Division 2 | Nachladen Halbautomat Präzision | SVD wird im Showcase nicht nachgeladen |
 
 ## 4. Muster über die Beschreibungen (Beobachtung)
 
 1. **Zähler ≠ Ende der Animation:** In Destiny springt der Zähler in zwei Fällen 9–13 Bilder vor dem Ende der steilen Phase ([D11](#an-d2-nachladen-primaer)), bei H-CT liegt er in der zweiten steilen Phase
-   (Bild 63 von ≈ 78), in PR-LS (0.47, 60/s) 36 Bilder vor dem Ende einer 101 Bilder langen senkrechten Phase; in Division ist das Ende der Körperanimation nie sichtbar ([V07](#an-dv-nachladen-magazin)). Zeiten „bis HUD“ sind keine Animationsdauern.
+   (Bild 63 von ≈ 78), in PR-LS (0.47, 60/s) 36 Bilder vor dem Ende einer 101 Bilder langen senkrechten Phase; in Division ist das Ende der Körperanimation einmal sichtbar: Zähler 11 Bilder vor „wieder im Anschlag“ (FW-NR, 0.48, [V07](#an-dv-nachladen-magazin)). Zeiten „bis HUD“ sind keine Animationsdauern.
 2. **Steil neben dem Kopf** ist die häufigste Nachladeform der Langwaffen beider Spiele von außen ([D11](#an-d2-nachladen-primaer), [V07](#an-dv-nachladen-magazin)). Ausnahmen bei Langwaffen: Gurt-MG
    (waagrecht, [V08](#an-dv-nachladen-gurt)), Röhrenflinte (tief, [V09](#an-dv-nachladen-einzel)), Destiny-Granatwerfer von außen (≈ waagrecht, keine steile Phase sichtbar, [D16](#an-d2-nachladen-werfer))
-   und Division kniend in niedriger Deckung (≈ −30°, ein Beispiel mit Talenten, [V01](#an-dv-deckung)). Seitenwaffen in Division: im Stand steil, in der Deckung waagrecht oder tief ([V10](#an-dv-nachladen-seitenwaffe)).
+   und Division in niedriger Deckung (≈ −30° kniend mit Talenten, [V01](#an-dv-deckung); seit 0.48 in zwei Clips fast waagrecht, −15 bis +5°, [V07](#an-dv-nachladen-magazin)). Seitenwaffen in Division: im Stand steil, in der Deckung waagrecht oder tief ([V10](#an-dv-nachladen-seitenwaffe)).
 3. **Kurze Übergänge beim Rutschen und beim Ducken des Warlocks:** Rutschen 3 + 25 + 5 Bilder ([D03](#an-d2-rutschen)); Ducken ohne Glitch hinunter und hinauf je 12–13 Bilder, im Glitch hinunter 9–11, hinauf über den Schwertschlag 5 Bilder ([D01](#an-d2-ducken)) – wie lange die Hocke gehalten wird, entscheidet der Spieler. Gegenbeispiel: das Titan-Aufstehen im Schritt dauert ≈ 20 Bilder (0,33 s, [O] 30/s).
 4. **Landungen aus dem Lauf ohne Hocke, nach Angriff oder großer Höhe mit Hocke:** Titan 4–7 Bilder bis Laufschritt ([D04](#an-d2-landung)), Lift ohne Abfanghocke ([D06](#an-d2-titan-lift)); Hocke nach
    Luftangriff 8 Bilder ([D05](#an-d2-jaeger-schwertsprung)), Division Mauer +18 bzw. Rolle +48 ([V04](#an-dv-hindernis)).
-5. **Division-Akrobatik mit freien Händen** (Rolle, Mauer, Seil), **Destiny-Schwert in der Hand** (Hocke, Rutschen, Sprung) – zwei Lösungen für Waffe und Bewegung.
+5. **Division-Akrobatik mit freien Händen** (Rolle, Mauer, Seil, Leiter, Vault durchs Fenster; ein älteres Vault-Beispiel mit Gewehr in der Hand), **Destiny-Schwert in der Hand** (Hocke, Rutschen, Sprung) – zwei Lösungen für Waffe und Bewegung.
 
 ## 5. Prüfung und Zählung
 
@@ -891,3 +979,6 @@ Keine Messzeile mit Bild oder Form – deshalb kein Abschnitt. Gründe und Wege 
   **33 Beschreibungen (Destiny 20, Division 13), 14 Zeilen „nicht beschreibbar“** (Wiederbeleben in der Division-Zeile gestrichen).
 - **0.47 „Prowl“:** D06, D07, D11 (neue Phasentabelle PR-LS) und D18 um Messzeilen aus [repertoire › 9](repertoire.md#9-ref-047-prowl--zwei-glitch-clips-bei-60s) ergänzt; Zählung unverändert
   (33 Beschreibungen, 14 Zeilen „nicht beschreibbar“).
+- **0.48 „Fieldwork“:** V04, V05 (Leiter, Titel „Seil und Leiter klettern“), V07 (Ablauf mit Ende, Nachladen außerhalb des Schießstands), V11 (Gewehr → Pistole,
+  Langwaffe ↔ Langwaffe; Titel erweitert) und V12 aus [repertoire › 10](repertoire.md#10-ref-048-fieldwork--division-2-aus-drei-60s-clips) ergänzt, V14 neu;
+  **34 Beschreibungen (Destiny 20, Division 14), 14 Zeilen „nicht beschreibbar“** (drei Division-Zeilen eingeschränkt).
