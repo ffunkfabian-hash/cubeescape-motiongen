@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "version": "0.46.0",
-  "name": "Killcam",
+  "version": "0.47.0",
+  "name": "Prowl",
   "date": "2026-11-29",
   "doc": "docs/animationen.md",
   "consumer": [
@@ -421,7 +421,8 @@
         "docs/repertoire.md#v-d2-titan-lift",
         "docs/repertoire.md#v-d2-titan-lift-ablauf",
         "docs/repertoire.md#v-d2-kc-jb-lift1",
-        "docs/repertoire.md#v-d2-kc-jb-lift2"
+        "docs/repertoire.md#v-d2-kc-jb-lift2",
+        "docs/repertoire.md#v-d2-pr1-lift"
       ],
       "gaps": "Gipfelhöhe und -zeit (die Kamera folgt), Armhaltung im Lift über „vorn“ hinaus, Körperzeiten bei 60/s außerhalb eines Glitches."
     },
@@ -473,7 +474,8 @@
       "refs": [
         "docs/aussenansicht.md#a-m-gleiten",
         "docs/aussenansicht.md#a-g-d2-gleiten",
-        "docs/repertoire.md#v-d2-nachladen-steil"
+        "docs/repertoire.md#v-d2-nachladen-steil",
+        "docs/repertoire.md#v-d2-pr2-sprung"
       ],
       "gaps": "Absprung, Gleitdauer und Sinkrate (bei D-JV sind Absprung und Landung nicht getrennt), Robe gegen Beine (die Robe verdeckt die Beine), was der rechte Arm hält."
     },
@@ -728,6 +730,42 @@
               "Status": "[M] Dauer"
             }
           ]
+        },
+        {
+          "columns": [
+            "Phase",
+            "Bild",
+            "Zeit",
+            "Körper",
+            "Arme / Waffe",
+            "Status"
+          ],
+          "rows": [
+            {
+              "Phase": "1 Heben",
+              "Bild": "0 → 4 (n 2940 → 2944)",
+              "Zeit": "0,00–0,07 s",
+              "Körper": "läuft weiter",
+              "Arme / Waffe": "Waffe erscheint über der rechten Schulter und dreht nach oben",
+              "Status": "[M] Marker"
+            },
+            {
+              "Phase": "2 Senkrecht",
+              "Bild": "4 → 105 (n 2944 → 3045)",
+              "Zeit": "0,07–1,75 s",
+              "Körper": "läuft weiter",
+              "Arme / Waffe": "senkrecht rechts neben dem Kopf, +85 bis +87°; Zähler voll bei n 3009 (Bild 69)",
+              "Status": "[M] Marker, [O] Form"
+            },
+            {
+              "Phase": "3 Senken",
+              "Bild": "105 → 108 (n 3045 → 3048)",
+              "Zeit": "1,75–1,80 s",
+              "Körper": "–",
+              "Arme / Waffe": "kippt nach vorn, ab Bild 108 vorn rechts (verkürzt, Lesart waagrecht)",
+              "Status": "[M] Marker, [O] Form"
+            }
+          ]
         }
       ],
       "refs": [
@@ -745,9 +783,12 @@
         "docs/repertoire.md#v-d2-kc-jb-nachladen-koerper",
         "docs/repertoire.md#v-d2-kc-tb-nachladen-leer",
         "docs/repertoire.md#v-d2-kc-tb-steil",
-        "docs/repertoire.md#v-d2-kc-tb-teil"
+        "docs/repertoire.md#v-d2-kc-tb-teil",
+        "docs/repertoire.md#v-d2-pr2-steil",
+        "docs/repertoire.md#v-d2-pr1-nachladen",
+        "docs/repertoire.md#v-d2-pr2-teil-b"
       ],
-      "gaps": "Seite (links bei H-CC, rechts bei MD4-JB und KC-TB – Kamera, Klasse oder Waffe?); wo die Hand am Magazin greift (von außen nicht lesbar, a-h-finger); Untertypen Automatik/Impuls/Scout/MP im Ego-Katalog (keine Waffennamen im Video)."
+      "gaps": "Seite (links bei H-CC, rechts bei MD4-JB, KC-TB und PR-LS – Kamera, Klasse oder Waffe?); wo die Hand am Magazin greift (von außen nicht lesbar, a-h-finger); Untertypen Automatik/Impuls/Scout/MP im Ego-Katalog (keine Waffennamen im Video)."
     },
     {
       "id": "an-d2-nachladen-pistole",
@@ -1308,7 +1349,9 @@
         "docs/wechsel.md#4-muster",
         "docs/wechsel.md#sw-h06",
         "docs/repertoire.md#v-d2-kc-tb-wechsel-hud",
-        "docs/repertoire.md#v-d2-kc-tb-wechsel-nachladen"
+        "docs/repertoire.md#v-d2-kc-tb-wechsel-nachladen",
+        "docs/repertoire.md#v-d2-pr1-wechsel",
+        "docs/repertoire.md#v-d2-pr2-wechsel"
       ],
       "gaps": "Ziehen und Wegstecken am Körper von außen (kein Fenster ohne Verdeckung)."
     },
@@ -2571,7 +2614,7 @@
     {
       "game": "Destiny 2",
       "animation": "Nachladen Schrot, Scharfschütze, Fusion, MG von außen",
-      "reason": "nicht gefunden"
+      "reason": "nicht gefunden (0.47: in zwei Glitch-Clips Spezialwaffen ohne Reserve)"
     },
     {
       "game": "Destiny 2",

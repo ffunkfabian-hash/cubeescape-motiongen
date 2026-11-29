@@ -3652,5 +3652,17 @@
     "clip": "https://www.twitch.tv/dansilverhound/clip/PrettyImpartialGazelleOpieOP",
     "source": "`twitch.tv/dansilverhound/clip/PrettyImpartialGazelleOpieOP` (DanSilverhound, 11.12.2019), 1080p ≈ 60/s",
     "timestamps": "n 0–722, 833–1388"
+  },
+  {
+    "measurement": "REF 0.47 Prowl: Destiny-2-Titan im Unterdrückungs-Glitch (Schmelztiegel) – Primärwaffe leer 101 Bilder am HUD (mit möglicher Pause), Kadenz ≈ 4,1 Bilder je Schuss, Titan-Lift-Zündung n 1279/1539 am Einzelbild, Wechsel-Blende 4 und 7 Bilder, Spezialwaffen ohne Reserve",
+    "clip": "https://www.youtube.com/watch?v=z0J5M45t_gM",
+    "source": "CARBON PULSAR (YouTube), 2022-03-19, „3RD PERSON Crucible: The glitch I discovered works in PvP too (S16)“, 1080p, echt 60/s in den Messfenstern",
+    "timestamps": "n 630–761, 1093–1149, 1266–1355, 1452–1498, 1539–1600, 1824"
+  },
+  {
+    "measurement": "REF 0.47 Prowl: Destiny 2 im Fishing-Glitch (vermutlich Warlock) – steile Nachladephase rechts neben dem Kopf 101 Bilder senkrecht (108 mit Heben/Senken), Zähler 36 Bilder vor dem Ende; Teilnachladen 79 Bilder am HUD, Kadenz 5 Bilder je Schuss, Wechsel-Blende 5 Bilder, Sprungform [O]",
+    "clip": "https://www.youtube.com/watch?v=G0strqKKb7I",
+    "source": "luke stewart (YouTube), 2023-06-02, „Third person glitch destiny 2“, 1080p, echt 60/s in den Messfenstern außer n 2640–2860 (≈ 44/s, nur Sichtzeile)",
+    "timestamps": "n 2010–2119, 2148–3116 (Sprünge), 2680–2850 (Gehen, ≈ 44/s), 2869–3048, 3166–3489"
   }
 ]}

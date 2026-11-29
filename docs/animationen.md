@@ -2,7 +2,8 @@
 
 REF 0.45 „Cadence“ (29.11.2026). Jede Beschreibung hier ist **aus vorhandenen Messzeilen von REF 0.25–0.44 zusammengesetzt** –
 keine neue Videomessung, kein Download. REF 0.46 „Killcam“ ergänzt D01, D06, D11, D18 und V12 und fügt V13 hinzu – aus den Messzeilen in
-[repertoire › 8](repertoire.md#8-ref-046-killcam--todeskamera-fishing-glitch-und-twitch). Abnehmer sind Cube Escape (`Docs/FIRST_PERSON_EQUIPMENT.md`, Isometrie-Roboter), Critic und Toolgen
+[repertoire › 8](repertoire.md#8-ref-046-killcam--todeskamera-fishing-glitch-und-twitch); REF 0.47 „Prowl“ ergänzt D06, D07, D11 und D18 aus
+[repertoire › 9](repertoire.md#9-ref-047-prowl--zwei-glitch-clips-bei-60s). Abnehmer sind Cube Escape (`Docs/FIRST_PERSON_EQUIPMENT.md`, Isometrie-Roboter), Critic und Toolgen
 (Hände, Clips): Hier steht, **was zu sehen ist**, mit Bildnummern und Zeiten aus den Messzeilen. Keyframes, Kurven und Startwerte entscheidet
 das abnehmende Repo. Maschinenlesbar: [`data/animationen.json`](../data/animationen.json) (Index mit Phasen, Ankern und Lücken).
 
@@ -198,6 +199,8 @@ Absprung → Landung **≈ 104 Bilder (1,73 s)** bzw. **≈ 160 Bilder (≈ 2,7 
   sind im Blitz die Arme vorn und der Ring ≈ 8–10 Bilder sichtbar.
 - **Bei 60/s (0.46, Glitch, [O]):** Absprung → Lift **24 Bilder**, Luftzeit **141 Bilder (2,35 s)**, Landung ohne Abfanghocke direkt im Schritt ([v-d2-kc-jb-lift2](repertoire.md#v-d2-kc-jb-lift2));
   ein Lift mit Dauerfeuer, Zündung → Landung ≈ 91 Bilder, die Arme bleiben vorn ([v-d2-kc-jb-lift1](repertoire.md#v-d2-kc-jb-lift1)). Marker sind Leuchten und Schatten, nicht der Körper.
+- **0.47, Zündung am Einzelbild (Glitch, PR-CP):** erstes Bild mit Lichtkranz um Beine und Hüfte n 1279 bzw. n 1539 [M]; Absprung → Zündung ≈ 11–13 Bilder,
+  Zündung → Landung ≈ 66–76 bzw. ≈ 55–61 Bilder [O]; Beine im Kranz gestreckt geschlossen, Landung ohne Abfanghocke (Fall 2; Fall 1 landet im Dunkeln) ([v-d2-pr1-lift](repertoire.md#v-d2-pr1-lift)).
 - **Lücken:** Gipfelhöhe und -zeit (die Kamera folgt), Armhaltung im Lift über „vorn“ hinaus, Körperzeiten bei 60/s außerhalb eines Glitches.
 
 <a id="an-d2-warlock-gleiten"></a>
@@ -214,6 +217,8 @@ Quelle H-KW (56–60/s, Glitch, Figur 8–10 % H im Gegenlicht), D-JV (57,8/s, G
 - **Schlüsselpose:** hängende Unterschenkel bei angezogenen Knien.
 - **Kurvenverlauf:** nicht gemessen.
 - **Varianten:** In MD4-JB lädt ein Warlock mit gebauschter Robe nach, vermutlich im Sprung oder Gleiten ([v-d2-nachladen-steil](repertoire.md#v-d2-nachladen-steil), [O] 30/s).
+  0.47 bei 60/s (Glitch, vermutlich Warlock): weißblauer Lichtstoß an den Beinen (2–8 Bilder), danach hängende Unterschenkel, Robe weht nach unten und hinten; fünf Fälle, keine Dauer;
+  Sprung, Gleiten oder Wasserspritzer nicht sicher getrennt ([v-d2-pr2-sprung](repertoire.md#v-d2-pr2-sprung), [O]).
 - **Lücken:** Absprung, Gleitdauer und Sinkrate (bei D-JV sind Absprung und Landung nicht getrennt), Robe gegen Beine (die Robe verdeckt die Beine), was der rechte Arm hält.
 
 <a id="an-d2-super"></a>
@@ -291,21 +296,31 @@ Ego: MP und Gewehre **1,77–3,35 s** (Median 2,39, 18 Abschnitte) bis ruhig; au
 | 4 Wieder senkrecht | 60 → 75 (n 8410–8425) | 1,00–1,25 s | – | wieder senkrecht; **Zähler voll bei n 8413** (Bild 63) | [O] Ablauf, [M] HUD |
 | 5 Zurück | → ≈ 78 (n ≈ 8428, ±3) | ≈ 1,3 s | – | schräg nach vorn-oben | [M] Dauer |
 
+**Von außen, PR-LS (Teilnachladen 46 → 50, vermutlich Warlock, Glitch, 60/s):** Bild 0 = erstes Bild mit der Waffe über der rechten Schulter, n 2940 ([v-d2-pr2-steil](repertoire.md#v-d2-pr2-steil))
+
+| Phase | Bild | Zeit | Körper | Arme / Waffe | Status |
+|---|---|---|---|---|---|
+| 1 Heben | 0 → 4 (n 2940 → 2944) | 0,00–0,07 s | läuft weiter | Waffe erscheint über der rechten Schulter und dreht nach oben | [M] Marker |
+| 2 Senkrecht | 4 → 105 (n 2944 → 3045) | 0,07–1,75 s | läuft weiter | **senkrecht rechts neben dem Kopf, +85 bis +87°**; Zähler voll bei n 3009 (Bild 69) | [M] Marker, [O] Form |
+| 3 Senken | 105 → 108 (n 3045 → 3048) | 1,75–1,80 s | – | kippt nach vorn, ab Bild 108 vorn rechts (verkürzt, Lesart waagrecht) | [M] Marker, [O] Form |
+
 - **Ego-Grundform (Kastenmagazin von unten):** Mündung steil hoch nach rechts, altes Magazin fällt, linke Hand bringt das neue von unten; 2,18 / 2,33 s (Ende groß / ruhig),
   Spanne 1,77–2,50 ([r-gewehr](repertoire.md#r-gewehr), WD-NIS n 7145 → 7285). Andere Bauformen: Rundtrommel 3,08 / 3,35 s ([r-trommel](repertoire.md#r-trommel)), Batterie im Seitenschacht 2,50 / 2,93 s ([r-batterie](repertoire.md#r-batterie)).
 - **Schlüsselpose:** die Langwaffe **steil neben dem Kopf** – H-CT senkrecht, H-CC ≈ 65–70° **links** neben dem Kopf bei n 5106–5126 (Bild 13–33 nach dem letzten Schuss n 5093),
-  MD4-JB ≈ +75 bis +85° **rechts** neben dem Kopf, KC-TB ≈ +85 bis +90° rechts ([v-d2-kc-tb-steil](repertoire.md#v-d2-kc-tb-steil), [O], erstes steiles Bild 25 Bilder nach dem letzten Schuss).
-  Im Fishing-Glitch ist keine steile Phase zu sehen ([v-d2-kc-jb-nachladen-koerper](repertoire.md#v-d2-kc-jb-nachladen-koerper)).
+  MD4-JB ≈ +75 bis +85° **rechts** neben dem Kopf, KC-TB ≈ +85 bis +90° rechts ([v-d2-kc-tb-steil](repertoire.md#v-d2-kc-tb-steil), [O], erstes steiles Bild 25 Bilder nach dem letzten Schuss),
+  PR-LS +85 bis +87° rechts (Tabelle oben). Im Fishing-Glitch von KC-JB (Titan) ist keine steile Phase zu sehen ([v-d2-kc-jb-nachladen-koerper](repertoire.md#v-d2-kc-jb-nachladen-koerper)),
+  im Fishing-Glitch von PR-LS (vermutlich Warlock) ganz – ob Klasse, Waffe oder Verdeckung den Unterschied macht, ist offen.
 - **HUD am Körper vorbei:** H-CC letzter Schuss → Zähler voll **60–61 Bilder** (n 218 → 279, n 5093 → 5153), die Figur läuft dabei weiter; H-CT 72 Bilder (n 8341 → 8413);
   MD3-IG 59, MD3-LA 51 Bilder; Scout (Night Watch) 68 Bilder ([a-h-scout-nachladen](aussenansicht.md#a-h-scout-nachladen)). In MD4-JB springt der Zähler **9–13 Bilder vor dem Ende** der steilen Phase
   (≈ 1,23 bzw. 0,87 s steil) – „Zähler voll“ ist nicht das Ende der Körperanimation. 0.46: KC-JB **65**, KC-TB **72 Bilder** ([v-d2-kc-jb-nachladen](repertoire.md#v-d2-kc-jb-nachladen),
-  [v-d2-kc-tb-nachladen-leer](repertoire.md#v-d2-kc-tb-nachladen-leer)).
-- **Kurvenverlauf:** gezählt nur die Phasengrenzen von H-CT bei 60/s (oben); innerhalb der Phasen nicht gemessen. Zwischen den Phasen 2/3 und 3/4 liegen je 3 Bilder ohne Beschreibung.
+  [v-d2-kc-tb-nachladen-leer](repertoire.md#v-d2-kc-tb-nachladen-leer)). 0.47: PR-CP leer **101 Bilder** mit möglicher Pause ([v-d2-pr1-nachladen](repertoire.md#v-d2-pr1-nachladen)), PR-LS Teilnachladen
+  11 → 50 **79 Bilder** ([v-d2-pr2-teil-b](repertoire.md#v-d2-pr2-teil-b)); in PR-LS springt der Zähler **36 Bilder vor dem Ende** der steilen Phase (Tabelle oben).
+- **Kurvenverlauf:** gezählt nur die Phasengrenzen von H-CT und PR-LS bei 60/s (oben); innerhalb der Phasen nicht gemessen. Zwischen den Phasen 2/3 und 3/4 liegen je 3 Bilder ohne Beschreibung.
 - **Varianten:** Teilnachladen H-CC n 838–878 [O]: Waffe zweimal steil (≈ 66° / 64°), dazwischen in Rückenlage ([r-d2-nachladen-aussen](repertoire.md#r-d2-nachladen-aussen)).
   Teilnachladen KC-TB [O]: rechter Arm mit der Waffe hoch über der rechten Schulter (≈ 45–55° im Bild), dann tief an der rechten Hüfte (≈ −30 bis −40°); der Zähler springt
   12 Bilder nach dem Ende der hohen Phase ([v-d2-kc-tb-teil](repertoire.md#v-d2-kc-tb-teil)).
   Destiny 1, Entwickler-Reel: Gewehr hängt an der Hüfte, schwingt aus, steht senkrecht neben dem Kopf, dann ≈ +55° an der Schulter ([v-d2-d1-hochnehmen](repertoire.md#v-d2-d1-hochnehmen), [O/B], ein Hochnehmen, kein Nachladen).
-- **Lücken:** Seite (links bei H-CC, rechts bei MD4-JB und KC-TB – Kamera, Klasse oder Waffe?); wo die Hand am Magazin greift (von außen nicht lesbar, [a-h-finger](aussenansicht.md#a-h-finger)); Untertypen
+- **Lücken:** Seite (links bei H-CC, rechts bei MD4-JB, KC-TB und PR-LS – Kamera, Klasse oder Waffe?); wo die Hand am Magazin greift (von außen nicht lesbar, [a-h-finger](aussenansicht.md#a-h-finger)); Untertypen
   Automatik/Impuls/Scout/MP im Ego-Katalog (keine Waffennamen im Video).
 
 <a id="an-d2-nachladen-pistole"></a>
@@ -473,6 +488,8 @@ Quellen Ego DFP und weitere (60/s), außen H-CT, MD3-HD/IG/LA · Messzeilen [sw-
   **21 Bilder (0,35 s ±2)** – obere Grenze fürs Ziehen, am Körper von einer Explosion verdeckt ([a-h-wechsel](aussenansicht.md#a-h-wechsel)). Werfer von außen am HUD: [D16](#an-d2-nachladen-werfer).
 - **0.46 am HUD:** Blende **4–6 Bilder** in fünf Wechseln zwischen Primär-, Spezial- und Power-Waffe ([v-d2-kc-tb-wechsel-hud](repertoire.md#v-d2-kc-tb-wechsel-hud)); Wechsel auf die leere
   Primärwaffe plus Nachladen **80 Bilder** ab Blendenbeginn ([v-d2-kc-tb-wechsel-nachladen](repertoire.md#v-d2-kc-tb-wechsel-nachladen)). Am Körper auch hier nicht abgrenzbar.
+- **0.47 am HUD:** Blende **4–7 Bilder** in vier weiteren Wechseln ([v-d2-pr1-wechsel](repertoire.md#v-d2-pr1-wechsel), [v-d2-pr2-wechsel](repertoire.md#v-d2-pr2-wechsel)); ein verstautes Rückenobjekt
+  springt einmal ein Bild vor der Blende um und bleibt dann stehen – keine Ziehbewegung.
 - **Varianten:** Schwert: Einstieg und Ausstieg sind Kamerawechsel ([D09](#an-d2-schwert), [sw-h06](wechsel.md#sw-h06)).
 - **Lücken:** Ziehen und Wegstecken **am Körper von außen** (kein Fenster ohne Verdeckung).
 
@@ -840,7 +857,7 @@ Keine Messzeile mit Bild oder Form – deshalb kein Abschnitt. Gründe und Wege 
 | Destiny 2 | Hochziehen an Kanten (Mantle) | im Spiel vorhanden, von außen nicht gefunden |
 | Destiny 2 | Sprint und Sprinthaltung von außen | vom Lauf nicht trennbar, Waffe beim Laufen meist nicht zu sehen |
 | Destiny 2 | Nahkampf ohne Schwert (Schlag, Fähigkeitsnahkampf) | keine Messzeile |
-| Destiny 2 | Nachladen Schrot, Scharfschütze, Fusion, MG **von außen** | nicht gefunden |
+| Destiny 2 | Nachladen Schrot, Scharfschütze, Fusion, MG **von außen** | nicht gefunden (0.47: in zwei Glitch-Clips Spezialwaffen ohne Reserve) |
 | Destiny 2 | Ziehen und Wegstecken am Körper von außen | verdeckt oder dunkel |
 | Destiny 2 | Finisher, Emotes, Angeln | nur Form bei 24–34/s ([repertoire › 2.2](repertoire.md#22-destiny-2--messzeilen)) |
 | The Division 2 | freies Ducken, freier Sprung, Rutschen | gibt es in keiner der Quellen als freie Bewegung |
@@ -853,7 +870,7 @@ Keine Messzeile mit Bild oder Form – deshalb kein Abschnitt. Gründe und Wege 
 ## 4. Muster über die Beschreibungen (Beobachtung)
 
 1. **Zähler ≠ Ende der Animation:** In Destiny springt der Zähler in zwei Fällen 9–13 Bilder vor dem Ende der steilen Phase ([D11](#an-d2-nachladen-primaer)), bei H-CT liegt er in der zweiten steilen Phase
-   (Bild 63 von ≈ 78); in Division ist das Ende der Körperanimation nie sichtbar ([V07](#an-dv-nachladen-magazin)). Zeiten „bis HUD“ sind keine Animationsdauern.
+   (Bild 63 von ≈ 78), in PR-LS (0.47, 60/s) 36 Bilder vor dem Ende einer 101 Bilder langen senkrechten Phase; in Division ist das Ende der Körperanimation nie sichtbar ([V07](#an-dv-nachladen-magazin)). Zeiten „bis HUD“ sind keine Animationsdauern.
 2. **Steil neben dem Kopf** ist die häufigste Nachladeform der Langwaffen beider Spiele von außen ([D11](#an-d2-nachladen-primaer), [V07](#an-dv-nachladen-magazin)). Ausnahmen bei Langwaffen: Gurt-MG
    (waagrecht, [V08](#an-dv-nachladen-gurt)), Röhrenflinte (tief, [V09](#an-dv-nachladen-einzel)), Destiny-Granatwerfer von außen (≈ waagrecht, keine steile Phase sichtbar, [D16](#an-d2-nachladen-werfer))
    und Division kniend in niedriger Deckung (≈ −30°, ein Beispiel mit Talenten, [V01](#an-dv-deckung)). Seitenwaffen in Division: im Stand steil, in der Deckung waagrecht oder tief ([V10](#an-dv-nachladen-seitenwaffe)).
@@ -872,3 +889,5 @@ Keine Messzeile mit Bild oder Form – deshalb kein Abschnitt. Gründe und Wege 
 - **Zählung:** 32 Beschreibungen (Destiny 20, Division 12), 14 Zeilen „nicht beschreibbar“; `data/animationen.json` › `animations` mit denselben 32 Einträgen.
 - **0.46 „Killcam“:** D01, D06, D11, D18 und V12 um neue Messzeilen aus [repertoire › 8](repertoire.md#8-ref-046-killcam--todeskamera-fishing-glitch-und-twitch) ergänzt, V13 neu (Grundlage ist dort jetzt eine 60/s-Messung);
   **33 Beschreibungen (Destiny 20, Division 13), 14 Zeilen „nicht beschreibbar“** (Wiederbeleben in der Division-Zeile gestrichen).
+- **0.47 „Prowl“:** D06, D07, D11 (neue Phasentabelle PR-LS) und D18 um Messzeilen aus [repertoire › 9](repertoire.md#9-ref-047-prowl--zwei-glitch-clips-bei-60s) ergänzt; Zählung unverändert
+  (33 Beschreibungen, 14 Zeilen „nicht beschreibbar“).
