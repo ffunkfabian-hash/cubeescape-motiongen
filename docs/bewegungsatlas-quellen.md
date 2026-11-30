@@ -70,7 +70,7 @@ Die [Einzelbewegungen](bewegungsatlas.md) und der [KI-Katalog](../data/bewegungs
 - [Luft und Klasse · ambushvideo](https://www.youtube.com/watch?v=QID-RwSjzx4)
 - [Luft und Klasse · dodge](https://d2.destinygamewiki.com/wiki/Dodge)
 
-## Rig- und Gestaltungsreferenzen
+## Weitere Animationsreferenzen
 
 - [Quaternius · Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html)
 - [KinemIQ · CC0-Körperbasis, Veröffentlichung v1.0](https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0)

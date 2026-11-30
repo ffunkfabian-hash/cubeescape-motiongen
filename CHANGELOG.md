@@ -2,7 +2,7 @@
 
 ## 0.49.0 „Twinframe“ – Bewegungsatlas für First und Third Person
 
-- 108 Bewegungen, Teilphasen und Varianten mit gemeinsamen Übergangsmarkern, 95 Referenzprofilen und acht Luft-Einzelfällen. [Atlas](docs/bewegungsatlas.md) · [Quellen](docs/bewegungsatlas-quellen.md)
+- 108 Bewegungen, Teilphasen und Varianten mit Belegen für beide Perspektiven, 95 Referenzprofilen und acht Luft-Einzelfällen. [Atlas](docs/bewegungsatlas.md) · [Quellen](docs/bewegungsatlas-quellen.md)
 - Rutschen am Außenclip nachgeprüft, Laufbogen und seitliches Umsetzen ergänzt. [Versionsbericht](docs/versions/0.md#v-twinframe)
 
 ## 0.48.0 „Fieldwork“ – Division 2 aus drei 60/s-Clips: Nachladen in Deckung und Bewegung, Langwaffenwechsel, Fähigkeiten, Leiter

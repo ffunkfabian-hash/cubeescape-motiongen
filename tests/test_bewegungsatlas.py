@@ -16,18 +16,26 @@ class BewegungsatlasTests(unittest.TestCase):
         ids = [action['id'] for action in self.actions]
         self.assertEqual(len(ids), len(set(ids)))
         self.assertIn('d2-ground-slide-travel', ids)
-        clips = {clip['bewegung'] for clip in self.atlas['beispielclips']}
         for action in self.actions:
             with self.subTest(action=action['id']):
-                self.assertTrue(action['gemeinsamer_marker'])
                 for side in ('first_person', 'third_person'):
-                    self.assertTrue(action[side]['uebertragung'])
+                    self.assertIsInstance(action[side]['belegprofile'], list)
                     for profile in action[side]['belegprofile']:
                         self.assertEqual(self.atlas['referenzprofile'][profile]['id'], profile)
                 for code in action['projektbestand']:
                     self.assertIn(code, self.atlas['bestandssteckbriefe'])
-                if action['beispielclip'] is not None:
-                    self.assertIn(action['beispielclip'], clips)
+
+    def test_published_reference_contains_only_portable_observations(self):
+        for action in self.actions:
+            self.assertNotIn('beispielclip', action)
+            for side in ('first_person', 'third_person'):
+                self.assertNotIn('uebertragung', action[side])
+        for profile in self.atlas['referenzprofile'].values():
+            self.assertTrue(profile['status'])
+            self.assertTrue(profile['notes'])
+            self.assertNotIn('acceptance', profile)
+            if profile['source_url'] is not None:
+                self.assertTrue(profile['source_url'].startswith('https://'))
 
     def test_air_instance_links_and_existing_source_anchors(self):
         instances = {case['instance_id'] for case in self.atlas['luft_einzelfaelle']}
