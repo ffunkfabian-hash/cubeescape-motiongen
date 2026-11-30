@@ -377,6 +377,14 @@ und Sprint als eindeutig getrennte Aktion, Ladehaltung/-zeit der kurzen Fusion, 
 Ego-Inspect und isolierte Rocket-Rückstellzeit. Die 77 älteren Sichtungen sind ein historischer Stand und werden nicht als neue Sichtungen gezählt.
 
 
+### Perspektivvergleich REF 0.49
+
+| Vorgang | Aufnahme | Suchfenster | Beobachtung |
+|---|---|---|---|
+| **Rutschen vom Absenken bis aufrecht** <a id="z-twin-rutschen"></a> | Notacounterterorist, 11.09.2024, „3rd person glitch“, https://www.youtube.com/watch?v=StvGHilGzq8 | n 2293–2326, ca. 38,26–38,81 s | ≈ 33 Bilder (0,551 s) bei 60000/1001 Bildern/s, ±4 Bilder aus zwei unsicheren Markern. PvP-Bugkamera, Normaltempo offen. |
+| **Laufbogen und seitliches Umsetzen** <a id="z-twin-laufbogen"></a> | Roel Guerra, 10.11.2021, „Destiny 2: Third-Person Shooter Edition“, https://www.youtube.com/watch?v=mK3KsrZW_nQ | 16,016–17,017 und 27,027–30,030 s | [O] Lauf vor dem Sprung gekrümmt, später seitliche Beine bei vergleichsweise stabiler Brust. Eingaberichtung und isolierter Fußkontakt offen. |
+| **Trapper’s Ambush nach Umbau** <a id="z-twin-ambush"></a> | Destiny 2, 29.05.2026, offizielle Vorschau, https://www.youtube.com/watch?v=QID-RwSjzx4 | 00:03–00:05 | [O] Kamerawechsel, Anheben, Drehung, Abstieg und violetter Einschlag im Vorschauclip. 30/s, Zeitfenster zum Auffinden. |
+
 ### Sichtungsprotokoll des PvE-Nachtrags (18.10.2026)
 **Nachtrag Sightline (18.10.2026 spät):** sechs Clips aus diesem Protokoll nachgeladen und bei 60/s vermessen (Oryx-Handfeuerwaffe, Crota-Schrot, Lightfall-Scout/Bogen, Aztecross-Handfeuerwaffe, Mactics-Bogen, Warpriest-Fusion) – Zeilen in › 2; Sweatcicle „CleverSneakyDragonflyNinjaGrumpy“ (1600 × 900) zeigt einen Automatikgewehr-Reload hinter Effekten, nicht vermessen; Crota-Schrot (mountainDUWE 01.09.2023) ist zwischen Supers und Blenden nicht sauber messbar.
 
@@ -601,6 +609,8 @@ gesammelt in Cube Escape `Docs/FIRST_PERSON_EQUIPMENT.md` › 18 (nicht angewend
 Ego-Inspect, klassische Schrot-/Scharfschützen-/Fusion-Reloads und isolierte Rocket-Rückstellung. Ein vollständiger Gewehr-Reload ist nun belegt;
 sein HUD-Marker ist nicht mit Ende oder Feuerbereitschaft gleichzusetzen. Ein weiteres Rocket-Visier ist belegt, dessen Ziehen direkt ins ADS
 aber keine isolierte Hüfte→ADS-Kennlinie liefert. Keine zusätzlichen Schlüsse oder Startwerte für Cube Escape wurden abgeleitet.
+
+**Steckbrief-Ergänzung 0.49 – Rutschen.** Von außen tiefes Becken, ein Bein vorn, zweites Bein unter dem Körper. Die Handkanone ist hier nur am HUD identifiziert. In einer separaten Egoaufnahme verlässt sie die hohe Sprinttrage. [Außenbefund](#z-twin-rutschen) · [Vergleich beider Ansichten](bewegungsatlas.md)
 
 ### Fadenkreuz-Katalog – Stand nach dem PvE-Nachtrag
 

@@ -2,6 +2,7 @@
 
 Nur wiederkehrende Dauer-Fallen. Alle Lehren im Wortlaut (auch Einzelfälle der Versionen): [LESSONS-lang.md](LESSONS-lang.md), per `rg -n` durchsuchen.
 
+- Ein Waffenhochpunkt und ein Fußaufsatz aus verschiedenen Aufnahmen belegen keine gemeinsame Schrittphase. [Beispiel](bewegungsatlas.md)
 - Messwerte sind Beispiele eines Clips, keine Archetyp-Mittelwerte ([Regeln](../AGENTS.md)).
 - Stabile benannte Anker verwenden; Zeilennummern verschieben sich ([Regeln](../AGENTS.md)).
 - Keine fremden Videos oder privaten Daten ins öffentliche Repo übernehmen ([Regeln](../AGENTS.md)).

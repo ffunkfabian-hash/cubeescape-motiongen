@@ -3682,5 +3682,23 @@
     "clip": "https://www.youtube.com/watch?v=oLfOl6bNMfc",
     "source": "HOOT (YouTube), 2024-01-18, „The Division 2- Shredding the enemy 4k settings no HUD max UI removed gameplay“, 1080p, echt 57–60/s ab 90 s",
     "timestamps": "n 7805–7879, 9469–9558, 15427–15467, 15540–15628, 15847–15948, 18261–18298"
-  }
+  },
+    {
+      "measurement": "REF 0.49 Twinframe: Destiny 2 – Rutschen vom Absenken bis aufrecht. ≈ 33 Bilder (0,551 s) bei 60000/1001 Bildern/s, ±4 Bilder aus zwei unsicheren Markern. PvP-Bugkamera, Normaltempo offen.",
+      "clip": "https://www.youtube.com/watch?v=StvGHilGzq8",
+      "source": "Notacounterterorist, 11.09.2024, „3rd person glitch“",
+      "timestamps": "n 2293–2326, ca. 38,26–38,81 s"
+    },
+    {
+      "measurement": "REF 0.49 Twinframe: Destiny 2 – Laufbogen und seitliches Umsetzen. [O] Lauf vor dem Sprung gekrümmt, später seitliche Beine bei vergleichsweise stabiler Brust. Eingaberichtung und isolierter Fußkontakt offen.",
+      "clip": "https://www.youtube.com/watch?v=mK3KsrZW_nQ",
+      "source": "Roel Guerra, 10.11.2021, „Destiny 2: Third-Person Shooter Edition“",
+      "timestamps": "16,016–17,017 und 27,027–30,030 s"
+    },
+    {
+      "measurement": "REF 0.49 Twinframe: Destiny 2 – Trapper’s Ambush nach Umbau. [O] Kamerawechsel, Anheben, Drehung, Abstieg und violetter Einschlag im Vorschauclip. 30/s, Zeitfenster zum Auffinden.",
+      "clip": "https://www.youtube.com/watch?v=QID-RwSjzx4",
+      "source": "Destiny 2, 29.05.2026, offizielle Vorschau",
+      "timestamps": "00:03–00:05"
+    }
 ]}
